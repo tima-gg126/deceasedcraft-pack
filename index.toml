@@ -81,8 +81,16 @@ file = "config/ftbquests/quests/reward_tables/lunchbox.snbt"
 hash = "ca3ba0de9937102430dc419ca6657c68dcc3af81e88f069592e75da8768e2d79"
 
 [[files]]
+file = "config/mckit/theme-pack.zip"
+hash = "d7c8ec9b6ac9d84bfe85c0914aa0680d9ef80e25bfd923f855359b042695de83"
+
+[[files]]
+file = "config/mckit/theme.json"
+hash = "d60d81ec4c017fa0147a88cc678ab3444c1f19155338947dcafd2d195bc0de52"
+
+[[files]]
 file = "deceased-version.txt"
-hash = "80447316529fc62014fbaa047fb67c51ac30e32830cda370405349d8d66d196c"
+hash = "297b50f08386d3521f8fdaf2f78eb8d9d0acdf452d2e61596905fba37208c792"
 
 [[files]]
 file = "mods/1-20-1-securitycraft-v1-9-12.pw.toml"
@@ -1013,6 +1021,10 @@ metafile = true
 file = "mods/mcjtylib-1-20-8-0-7.pw.toml"
 hash = "66bfd5676af9e60fa6d8ed38f75ed32859136c5771087fa22d6ad92b9a91fc58"
 metafile = true
+
+[[files]]
+file = "mods/mckit-0.1.0.jar"
+hash = "474989cadb314fc2987d0c81ccb3543bc3c0c8397200702eb82358af3c3e6d65"
 
 [[files]]
 file = "mods/mcreatormemfix-1-0-4.pw.toml"

@@ -1,0 +1,66 @@
+{
+  "_": "[Claude 2026-12-10] DeceasedCraft look: charcoal + amber (same colours as the launcher). Read by mc-kit (KitTheme in game, ui/theme_pack.py for the art).",
+  "buttons": true,
+  "tooltips": true,
+  "colors": {
+    "button_edge": "#3a3836",
+    "button_edge_hover": "#7a5a30",
+    "button_top": "#2a2a2e",
+    "button_bottom": "#1e1e22",
+    "button_top_hover": "#3a3128",
+    "button_bottom_hover": "#2a231c",
+    "text": "#d6d0c4",
+    "text_hover": "#ffe8c4",
+    "text_off": "#6c6a66",
+    "accent": "#ffa032",
+    "tooltip_bg": "#f0121215",
+    "tooltip_border_top": "#c0ffa032",
+    "tooltip_border_bottom": "#50ffa032"
+  },
+  "label": "#d6d0c4",
+  "label_screens": [
+    "net.minecraft.client.gui.screens.inventory."
+  ],
+  "pack": "theme-pack.zip",
+  "pack_ramp": [
+    [
+      0,
+      "#060607"
+    ],
+    [
+      40,
+      "#0d0d0f"
+    ],
+    [
+      70,
+      "#151517"
+    ],
+    [
+      110,
+      "#1d1d20"
+    ],
+    [
+      160,
+      "#2a292c"
+    ],
+    [
+      205,
+      "#3a3836"
+    ],
+    [
+      255,
+      "#6e6050"
+    ]
+  ],
+  "pack_files": [
+    "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+    "assets/legendarytabs/textures/gui/tab_menu_buttons.png",
+    "assets/trashslot/textures/gui/slot.png",
+    "assets/jei/textures/jei/atlas/gui/button_disabled.png",
+    "assets/jei/textures/jei/atlas/gui/button_enabled.png",
+    "assets/jei/textures/jei/atlas/gui/button_highlight.png",
+    "assets/jei/textures/jei/atlas/gui/button_pressed.png",
+    "assets/jei/textures/jei/atlas/gui/button_pressed_highlight.png",
+    "assets/jei/textures/jei/atlas/gui/search_background.png"
+  ]
+}
