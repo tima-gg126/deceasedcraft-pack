@@ -133,7 +133,7 @@ key_key.togglecleanview:key.keyboard.unknown
 key_key.scholar.toggle_book_tools:key.keyboard.f1
 key_key.scholar.import_book:key.keyboard.unknown
 key_key.scholar.export_book:key.keyboard.unknown
-key_key.push_to_talk:key.keyboard.unknown
+key_key.push_to_talk:key.keyboard.caps.lock
 key_key.whisper:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.comma
 key_key.disable_voice_chat:key.keyboard.period

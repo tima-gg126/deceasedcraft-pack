@@ -1,4 +1,4 @@
-id=keys-standard-1+2e07caba+shader-1
+id=keys-standard-2+143cc69f+shader-1+voice-1
 [options.txt]
 key_key.carry.desc:key.keyboard.c
 key_key.chat:key.keyboard.enter
@@ -7,6 +7,7 @@ key_key.parcool.Crawl:key.keyboard.z
 key_key.parcool.FastRun:key.keyboard.left.shift
 key_key.parcool.HideInBlock:key.keyboard.unknown
 key_key.playerlist:key.keyboard.grave.accent
+key_key.push_to_talk:key.keyboard.caps.lock
 key_key.sneak:key.keyboard.c
 key_key.sprint:key.keyboard.left.shift
 key_key.tacz.crawl.desc:key.keyboard.unknown
@@ -18,3 +19,6 @@ key_quark.keybind.change_hotbar:key.keyboard.unknown
 [config/oculus.properties]
 shaderPack=ComplementaryUnbound_r5.6.1 + Clrwl_1.0.3.zip
 enableShaders=true
+[config/voicechat/voicechat-client.properties]
+onboarding_finished=true
+microphone_activation_type=VOICE
