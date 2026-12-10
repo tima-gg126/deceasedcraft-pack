@@ -1,0 +1,13 @@
+name = "extragore-1.20.1-5.2.3.1"
+filename = "extragore-1.20.1-5.2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5398/532/extragore-1.20.1-5.2.3.1.jar"
+hash-format = "sha1"
+hash = "54efacc6db27a314284ba29bb176ca089e20a18b"
+
+[update]
+[update.curseforge]
+file-id = 5398532
+project-id = 937006

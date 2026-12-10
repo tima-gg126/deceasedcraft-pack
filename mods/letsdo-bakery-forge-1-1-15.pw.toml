@@ -1,0 +1,13 @@
+name = "letsdo-bakery-forge-1.1.15"
+filename = "letsdo-bakery-forge-1.1.15.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5567/132/letsdo-bakery-forge-1.1.15.jar"
+hash-format = "sha1"
+hash = "c5cd44088089fca03f3291b851dcb0d00018fecb"
+
+[update]
+[update.curseforge]
+file-id = 5567132
+project-id = 886559

@@ -1,0 +1,13 @@
+name = "smoothchunk-1.20.1-4.1"
+filename = "smoothchunk-1.20.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6296/598/smoothchunk-1.20.1-4.1.jar"
+hash-format = "sha1"
+hash = "3e142e4a2e12db1c9a3777879cc021aff49da088"
+
+[update]
+[update.curseforge]
+file-id = 6296598
+project-id = 582327

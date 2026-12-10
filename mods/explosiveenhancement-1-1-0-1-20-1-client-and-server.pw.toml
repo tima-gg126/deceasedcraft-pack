@@ -1,0 +1,13 @@
+name = "explosiveenhancement-1.1.0-1.20.1-client-and-server"
+filename = "explosiveenhancement-1.1.0-1.20.1-client-and-server.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5960/819/explosiveenhancement-1.1.0-1.20.1-client-and-server.jar"
+hash-format = "sha1"
+hash = "cd88ace6193c3704d46a5ee8fc7d0063d2e687f6"
+
+[update]
+[update.curseforge]
+file-id = 5960819
+project-id = 1036246

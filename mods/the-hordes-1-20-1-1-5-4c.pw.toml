@@ -1,0 +1,13 @@
+name = "The-Hordes-1.20.1-1.5.4c"
+filename = "The-Hordes-1.20.1-1.5.4c.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6718/502/The-Hordes-1.20.1-1.5.4c.jar"
+hash-format = "sha1"
+hash = "43c4dfe11ed5d890572996c3c7ebddf9891f5bc2"
+
+[update]
+[update.curseforge]
+file-id = 6718502
+project-id = 485779

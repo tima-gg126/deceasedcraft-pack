@@ -1,0 +1,13 @@
+name = "LAP_1.20.1_0.5CSM"
+filename = "LAP_1.20.1_0.5CSM.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6945/690/LAP_1.20.1_0.5CSM.zip"
+hash-format = "sha1"
+hash = "6fa54fa8d2404bed170802489b969457aa438df7"
+
+[update]
+[update.curseforge]
+file-id = 6945690
+project-id = 1292554

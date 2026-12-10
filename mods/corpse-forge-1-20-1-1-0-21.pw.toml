@@ -1,0 +1,13 @@
+name = "corpse-forge-1.20.1-1.0.21"
+filename = "corpse-forge-1.20.1-1.0.21.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6624/394/corpse-forge-1.20.1-1.0.21.jar"
+hash-format = "sha1"
+hash = "fb68fba706e0a41f1e46492e0d54fde4945b8a05"
+
+[update]
+[update.curseforge]
+file-id = 6624394
+project-id = 316582

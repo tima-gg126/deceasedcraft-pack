@@ -1,0 +1,13 @@
+name = "spore_2.1.5c_1.20.1"
+filename = "spore_2.1.5c_1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6788/610/spore_2.1.5c_1.20.1.jar"
+hash-format = "sha1"
+hash = "58d8b5d83b1c38f02cc050e10e996fc667282759"
+
+[update]
+[update.curseforge]
+file-id = 6788610
+project-id = 678295

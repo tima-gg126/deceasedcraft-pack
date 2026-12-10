@@ -1,0 +1,13 @@
+name = "entityjs-0.5.9-1.20.1"
+filename = "entityjs-0.5.9-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6721/220/entityjs-0.5.9-1.20.1.jar"
+hash-format = "sha1"
+hash = "663b39919117e26fd96b90e0b2b96b462e6b03ae"
+
+[update]
+[update.curseforge]
+file-id = 6721220
+project-id = 967617

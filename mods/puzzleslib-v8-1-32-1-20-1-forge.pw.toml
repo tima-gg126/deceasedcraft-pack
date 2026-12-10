@@ -1,0 +1,13 @@
+name = "PuzzlesLib-v8.1.32-1.20.1-Forge"
+filename = "PuzzlesLib-v8.1.32-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6387/81/PuzzlesLib-v8.1.32-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "1f24a25582fa6bb2569e32401a232ee90d34cc1a"
+
+[update]
+[update.curseforge]
+file-id = 6387081
+project-id = 495476

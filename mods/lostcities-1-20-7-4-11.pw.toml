@@ -1,0 +1,13 @@
+name = "lostcities-1.20-7.4.11"
+filename = "lostcities-1.20-7.4.11.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7432/706/lostcities-1.20-7.4.11.jar"
+hash-format = "sha1"
+hash = "4609cbaa8cf3c2b1abb55e88444d5d6c208bcf45"
+
+[update]
+[update.curseforge]
+file-id = 7432706
+project-id = 269024

@@ -1,0 +1,13 @@
+name = "shotsfired-1.20.1-0.2.2"
+filename = "shotsfired-1.20.1-0.2.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7257/693/shotsfired-1.20.1-0.2.2.jar"
+hash-format = "sha1"
+hash = "f5ba631f02cd9df539417b0be4393a81e00ed0e0"
+
+[update]
+[update.curseforge]
+file-id = 7257693
+project-id = 1185268

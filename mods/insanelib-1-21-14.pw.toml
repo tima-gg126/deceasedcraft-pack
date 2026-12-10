@@ -1,0 +1,13 @@
+name = "insanelib-1.21.14"
+filename = "insanelib-1.21.14.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6751/966/insanelib-1.21.14.jar"
+hash-format = "sha1"
+hash = "5b461b75a304fcad4dcb17d27a1465fa0c56ab46"
+
+[update]
+[update.curseforge]
+file-id = 6751966
+project-id = 465109

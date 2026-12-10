@@ -1,0 +1,13 @@
+name = "ItemPhysicLite_FORGE_v1.6.6_mc1.20.1"
+filename = "ItemPhysicLite_FORGE_v1.6.6_mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6045/994/ItemPhysicLite_FORGE_v1.6.6_mc1.20.1.jar"
+hash-format = "sha1"
+hash = "4fc87af53afb8610e77710b30340783fc6bd0ccf"
+
+[update]
+[update.curseforge]
+file-id = 6045994
+project-id = 270441

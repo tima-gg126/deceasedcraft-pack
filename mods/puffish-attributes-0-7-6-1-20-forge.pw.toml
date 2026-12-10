@@ -1,0 +1,13 @@
+name = "puffish_attributes-0.7.6-1.20-forge"
+filename = "puffish_attributes-0.7.6-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6820/672/puffish_attributes-0.7.6-1.20-forge.jar"
+hash-format = "sha1"
+hash = "225674326c50043f86606539e8d4cdc5521329ba"
+
+[update]
+[update.curseforge]
+file-id = 6820672
+project-id = 991341

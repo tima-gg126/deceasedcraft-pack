@@ -1,0 +1,13 @@
+name = "ResistanceBalancer-(NEO)FORGE-1.0.0"
+filename = "ResistanceBalancer-(NEO)FORGE-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5810/495/ResistanceBalancer-%28NEO%29FORGE-1.0.0.jar"
+hash-format = "sha1"
+hash = "27b3324e87e6609ebcca72657ddd3f6f8b776ec1"
+
+[update]
+[update.curseforge]
+file-id = 5810495
+project-id = 1121234

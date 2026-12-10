@@ -1,0 +1,13 @@
+name = "FastWorkbench-1.20.1-8.0.4"
+filename = "FastWorkbench-1.20.1-8.0.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5101/229/FastWorkbench-1.20.1-8.0.4.jar"
+hash-format = "sha1"
+hash = "1a322a85e7c7024b8a0715c12d27b5ed0930d729"
+
+[update]
+[update.curseforge]
+file-id = 5101229
+project-id = 288885

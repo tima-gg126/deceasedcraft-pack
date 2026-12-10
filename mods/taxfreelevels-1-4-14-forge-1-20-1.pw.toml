@@ -1,0 +1,13 @@
+name = "TaxFreeLevels-1.4.14-forge-1.20.1"
+filename = "TaxFreeLevels-1.4.14-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7136/524/TaxFreeLevels-1.4.14-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "ba81d423314678c4d5c76b0c7f1af5aeb6a7b84a"
+
+[update]
+[update.curseforge]
+file-id = 7136524
+project-id = 462128

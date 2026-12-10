@@ -1,0 +1,13 @@
+name = "THEUNDEADREVAMPED_1.9O_1.20.1"
+filename = "THEUNDEADREVAMPED_1.9O_1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7446/558/THEUNDEADREVAMPED_1.9O_1.20.1.jar"
+hash-format = "sha1"
+hash = "728dc425bfec30115c96993697924db8976d5f76"
+
+[update]
+[update.curseforge]
+file-id = 7446558
+project-id = 479710

@@ -1,0 +1,13 @@
+name = "createstuffadditionsfix-forge-1.20.1-0.0.0.1"
+filename = "createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5278/566/createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar"
+hash-format = "sha1"
+hash = "68e0c745c48f73e0815a90b1bbfccb69efc17c8e"
+
+[update]
+[update.curseforge]
+file-id = 5278566
+project-id = 1006676

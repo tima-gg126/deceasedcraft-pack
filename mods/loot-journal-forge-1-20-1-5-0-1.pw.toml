@@ -1,0 +1,13 @@
+name = "Loot Journal-forge-1.20.1-5.0.1"
+filename = "Loot Journal-forge-1.20.1-5.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6998/294/Loot%20Journal-forge-1.20.1-5.0.1.jar"
+hash-format = "sha1"
+hash = "8e7ccadf53cd18cd092b58f72f781bed7211bf04"
+
+[update]
+[update.curseforge]
+file-id = 6998294
+project-id = 700723

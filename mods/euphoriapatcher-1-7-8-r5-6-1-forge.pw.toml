@@ -1,0 +1,13 @@
+name = "EuphoriaPatcher-1.7.8-r5.6.1-forge"
+filename = "EuphoriaPatcher-1.7.8-r5.6.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7236/772/EuphoriaPatcher-1.7.8-r5.6.1-forge.jar"
+hash-format = "sha1"
+hash = "641fe3d45531371214d3e8601cb22188aa9bc203"
+
+[update]
+[update.curseforge]
+file-id = 7236772
+project-id = 915902

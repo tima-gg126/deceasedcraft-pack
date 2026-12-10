@@ -1,0 +1,13 @@
+name = "displaydelight-1.1.0"
+filename = "displaydelight-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5937/909/displaydelight-1.1.0.jar"
+hash-format = "sha1"
+hash = "4d6c91cc6a12f17412d116fe5a9c91ec9e1ab1db"
+
+[update]
+[update.curseforge]
+file-id = 5937909
+project-id = 1144296

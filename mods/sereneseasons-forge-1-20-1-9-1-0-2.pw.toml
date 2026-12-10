@@ -1,0 +1,13 @@
+name = "SereneSeasons-forge-1.20.1-9.1.0.2"
+filename = "SereneSeasons-forge-1.20.1-9.1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6398/227/SereneSeasons-forge-1.20.1-9.1.0.2.jar"
+hash-format = "sha1"
+hash = "706d3eaf79ce5b33a30f3ad1aaa88a2a4483abf6"
+
+[update]
+[update.curseforge]
+file-id = 6398227
+project-id = 291874

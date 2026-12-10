@@ -1,0 +1,13 @@
+name = "ftb-quests-forge-2001.4.16"
+filename = "ftb-quests-forge-2001.4.16.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7232/23/ftb-quests-forge-2001.4.16.jar"
+hash-format = "sha1"
+hash = "ce4d88a10a5d601ff56553c1c717c3959ef696aa"
+
+[update]
+[update.curseforge]
+file-id = 7232023
+project-id = 289412

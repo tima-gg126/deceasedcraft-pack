@@ -1,0 +1,13 @@
+name = "particular-1.20.1-Forge-1.2.7"
+filename = "particular-1.20.1-Forge-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6916/904/particular-1.20.1-Forge-1.2.7.jar"
+hash-format = "sha1"
+hash = "db04a6b14b7fb219701c50907986384bca363298"
+
+[update]
+[update.curseforge]
+file-id = 6916904
+project-id = 1219053

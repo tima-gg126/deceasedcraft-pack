@@ -1,0 +1,13 @@
+name = "fabric-api-0.92.6+1.11.14+1.20.1"
+filename = "fabric-api-0.92.6+1.11.14+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6885/853/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "285c22b2567b9fdf98ef9808eceb5557de9611d3"
+
+[update]
+[update.curseforge]
+file-id = 6885853
+project-id = 889079

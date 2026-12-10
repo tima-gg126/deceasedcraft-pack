@@ -1,0 +1,13 @@
+name = "immersivefixes-1.0.3-all"
+filename = "immersivefixes-1.0.3-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7119/124/immersivefixes-1.0.3-all.jar"
+hash-format = "sha1"
+hash = "e9db8df6d62eedbd49ef0c03cb9d6f71f909be67"
+
+[update]
+[update.curseforge]
+file-id = 7119124
+project-id = 1326199

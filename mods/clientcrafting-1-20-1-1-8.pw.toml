@@ -1,0 +1,13 @@
+name = "clientcrafting-1.20.1-1.8"
+filename = "clientcrafting-1.20.1-1.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5097/9/clientcrafting-1.20.1-1.8.jar"
+hash-format = "sha1"
+hash = "2cd821e69e88d3eda2c144b268c25b361ded3d9a"
+
+[update]
+[update.curseforge]
+file-id = 5097009
+project-id = 888790

@@ -1,0 +1,13 @@
+name = "MCT-RS-Mixin-1.20.1-1.0.0-b400-release"
+filename = "MCT-RS-Mixin-1.20.1-1.0.0-b400-release.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7544/101/MCT-RS-Mixin-1.20.1-1.0.0-b400-release.jar"
+hash-format = "sha1"
+hash = "e5fcaa67c9e00c78293fc718716f630e8d561ad7"
+
+[update]
+[update.curseforge]
+file-id = 7544101
+project-id = 1431536

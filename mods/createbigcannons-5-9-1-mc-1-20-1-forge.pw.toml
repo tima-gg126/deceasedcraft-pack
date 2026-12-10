@@ -1,0 +1,13 @@
+name = "createbigcannons-5.9.1-mc.1.20.1-forge"
+filename = "createbigcannons-5.9.1-mc.1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6696/635/createbigcannons-5.9.1-mc.1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "44b3861ad412a25b3b5ed29cc16ff331677706d6"
+
+[update]
+[update.curseforge]
+file-id = 6696635
+project-id = 646668

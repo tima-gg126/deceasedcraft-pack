@@ -1,0 +1,10 @@
+{
+ "version": "0.1.0",
+ "minecraft": "1.20.1",
+ "forge": "47.4.0",
+ "server": null,
+ "base_id": "8448820",
+ "base_url": "https://mediafilez.forgecdn.net/files/8448/820/DeceasedCraft_Beta-5.10.17.zip",
+ "base_sha1": "386d8ff2aad539a8132d287167e07396f0567677",
+ "base_size": 119821527
+}

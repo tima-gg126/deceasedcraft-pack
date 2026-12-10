@@ -1,0 +1,13 @@
+name = "eh1.3.1-1.20.1"
+filename = "eh1.3.1-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5565/963/eh1.3.1-1.20.1.jar"
+hash-format = "sha1"
+hash = "bbc21837fb1fee893f7f99c7799fcdc5960e3d04"
+
+[update]
+[update.curseforge]
+file-id = 5565963
+project-id = 899308

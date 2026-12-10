@@ -1,0 +1,13 @@
+name = "vanilla_music_discs-1.6-forge-1.20.1"
+filename = "vanilla_music_discs-1.6-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6617/475/vanilla_music_discs-1.6-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "5a641cb47c9952223cca2bbe582d2e242eeaa4c6"
+
+[update]
+[update.curseforge]
+file-id = 6617475
+project-id = 1217037

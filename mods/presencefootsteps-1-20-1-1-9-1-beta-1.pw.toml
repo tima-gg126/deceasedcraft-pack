@@ -1,0 +1,13 @@
+name = "PresenceFootsteps-1.20.1-1.9.1-beta.1"
+filename = "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar"
+hash-format = "sha1"
+hash = "6ccb76043763f929a11f1857a57b41bb70ab7512"
+
+[update]
+[update.curseforge]
+file-id = 5015286
+project-id = 433068

@@ -1,0 +1,13 @@
+name = "modelfix-1.15"
+filename = "modelfix-1.15.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5200/949/modelfix-1.15.jar"
+hash-format = "sha1"
+hash = "5bdda0781bf9dfb5f992a7aa2bee64d5d3fe0b84"
+
+[update]
+[update.curseforge]
+file-id = 5200949
+project-id = 676136

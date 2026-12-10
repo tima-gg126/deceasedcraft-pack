@@ -1,0 +1,13 @@
+name = "Engineers Delight 1.20.1 B.1.4"
+filename = "Engineers Delight 1.20.1 B.1.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5522/764/Engineers%20Delight%201.20.1%20B.1.4.jar"
+hash-format = "sha1"
+hash = "9e10c79c3d1075fb4dcfebfc45582af656b55a90"
+
+[update]
+[update.curseforge]
+file-id = 5522764
+project-id = 861437

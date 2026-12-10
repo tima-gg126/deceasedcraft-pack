@@ -1,0 +1,13 @@
+name = "enhancedai-2.6.8"
+filename = "enhancedai-2.6.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6708/316/enhancedai-2.6.8.jar"
+hash-format = "sha1"
+hash = "8cb76d453a296a6f7c371b8a3d41f2e181a819bf"
+
+[update]
+[update.curseforge]
+file-id = 6708316
+project-id = 515276

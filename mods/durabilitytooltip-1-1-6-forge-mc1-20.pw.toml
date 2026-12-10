@@ -1,0 +1,13 @@
+name = "durabilitytooltip-1.1.6-forge-mc1.20"
+filename = "durabilitytooltip-1.1.6-forge-mc1.20.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6833/215/durabilitytooltip-1.1.6-forge-mc1.20.jar"
+hash-format = "sha1"
+hash = "e2ad1faa1f9764cf444851d6e4b700d1cc5f6ead"
+
+[update]
+[update.curseforge]
+file-id = 6833215
+project-id = 511040

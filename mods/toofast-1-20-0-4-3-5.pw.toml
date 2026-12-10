@@ -1,0 +1,13 @@
+name = "toofast-1.20-0.4.3.5"
+filename = "toofast-1.20-0.4.3.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4627/738/toofast-1.20-0.4.3.5.jar"
+hash-format = "sha1"
+hash = "a6163b39827b483fb2976c916d99fce6cbf247a9"
+
+[update]
+[update.curseforge]
+file-id = 4627738
+project-id = 550678

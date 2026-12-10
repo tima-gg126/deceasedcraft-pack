@@ -1,0 +1,13 @@
+name = "wormhole-1.1.16-forge-mc1.20"
+filename = "wormhole-1.1.16-forge-mc1.20.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5301/768/wormhole-1.1.16-forge-mc1.20.jar"
+hash-format = "sha1"
+hash = "0b17ccf1128f5d7593aa53d2ad61c20deb3c5c46"
+
+[update]
+[update.curseforge]
+file-id = 5301768
+project-id = 396803

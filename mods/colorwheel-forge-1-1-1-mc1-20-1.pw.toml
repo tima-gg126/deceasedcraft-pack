@@ -1,0 +1,13 @@
+name = "colorwheel-forge-1.1.1+mc1.20.1"
+filename = "colorwheel-forge-1.1.1+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7152/24/colorwheel-forge-1.1.1%2Bmc1.20.1.jar"
+hash-format = "sha1"
+hash = "8ae48d07db5b42a55906e81f86e9eaffc6db0777"
+
+[update]
+[update.curseforge]
+file-id = 7152024
+project-id = 1254143

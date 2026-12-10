@@ -1,0 +1,13 @@
+name = "Spooklementary_v2.0.2"
+filename = "Spooklementary_v2.0.2.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7188/659/Spooklementary_v2.0.2.zip"
+hash-format = "sha1"
+hash = "bb06012ea4788d62d22dfe5f7f389003dca2a157"
+
+[update]
+[update.curseforge]
+file-id = 7188659
+project-id = 921717

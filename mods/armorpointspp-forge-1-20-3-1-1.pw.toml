@@ -1,0 +1,13 @@
+name = "armorpointspp-forge-1.20-3.1.1"
+filename = "armorpointspp-forge-1.20-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4613/606/armorpointspp-forge-1.20-3.1.1.jar"
+hash-format = "sha1"
+hash = "d64226d008c10562e27b4b4b3d85f76146311563"
+
+[update]
+[update.curseforge]
+file-id = 4613606
+project-id = 396094

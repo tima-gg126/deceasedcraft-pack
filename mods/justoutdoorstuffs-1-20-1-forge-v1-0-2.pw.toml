@@ -1,0 +1,13 @@
+name = "JustOutdoorStuffs-1.20.1-forge-v1.0.2"
+filename = "JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4693/390/JustOutdoorStuffs-1.20.1-forge-v1.0.2.jar"
+hash-format = "sha1"
+hash = "e628b555ed05a71dc92ec6e24056661188f89cfa"
+
+[update]
+[update.curseforge]
+file-id = 4693390
+project-id = 896219

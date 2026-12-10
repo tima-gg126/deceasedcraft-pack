@@ -1,0 +1,13 @@
+name = "trashcans-1.0.18b-forge-mc1.20"
+filename = "trashcans-1.0.18b-forge-mc1.20.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4712/179/trashcans-1.0.18b-forge-mc1.20.jar"
+hash-format = "sha1"
+hash = "4bc991b861a981921d06b731368239ce6ea571d3"
+
+[update]
+[update.curseforge]
+file-id = 4712179
+project-id = 394535

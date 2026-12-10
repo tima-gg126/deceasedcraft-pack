@@ -1,0 +1,13 @@
+name = "Itsme64's no potion particles [1.5.1]"
+filename = "Itsme64's no potion particles [1.5.1].zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4607/236/Itsme64%27s%20no%20potion%20particles%20%5B1.5.1%5D.zip"
+hash-format = "sha1"
+hash = "db3f1098ff60468118607ff456890ad6f88f93f4"
+
+[update]
+[update.curseforge]
+file-id = 4607236
+project-id = 740007

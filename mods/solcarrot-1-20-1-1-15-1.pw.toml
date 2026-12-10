@@ -1,0 +1,13 @@
+name = "solcarrot-1.20.1-1.15.1"
+filename = "solcarrot-1.20.1-1.15.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar"
+hash-format = "sha1"
+hash = "f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0"
+
+[update]
+[update.curseforge]
+file-id = 4888575
+project-id = 277616

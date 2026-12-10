@@ -1,0 +1,13 @@
+name = "TexelsPaintings-forge-1.20.1-10.3.1"
+filename = "TexelsPaintings-forge-1.20.1-10.3.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6173/398/TexelsPaintings-forge-1.20.1-10.3.1.jar"
+hash-format = "sha1"
+hash = "540307e58bac54a0535f3b58173fac9fc537a221"
+
+[update]
+[update.curseforge]
+file-id = 6173398
+project-id = 749675

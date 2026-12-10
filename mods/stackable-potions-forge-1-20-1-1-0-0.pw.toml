@@ -1,0 +1,13 @@
+name = "Stackable Potions-forge-1.20.1-1.0.0"
+filename = "Stackable Potions-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4627/634/Stackable%20Potions-forge-1.20.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "dafaeba2507ffc8b301f62569044536e795b8404"
+
+[update]
+[update.curseforge]
+file-id = 4627634
+project-id = 599436

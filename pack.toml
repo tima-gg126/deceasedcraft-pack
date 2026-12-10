@@ -1,0 +1,13 @@
+name = "DeceasedCraft KR"
+author = "DeceasedCraft KR"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "84465ca64d778b5d3feced12e56f1b645eec35da7188679d66ac7f2cba958a9e"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.0"

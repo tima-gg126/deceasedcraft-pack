@@ -1,0 +1,13 @@
+name = "StorageDrawers-1.20.1-12.9.14"
+filename = "StorageDrawers-1.20.1-12.9.14.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6549/483/StorageDrawers-1.20.1-12.9.14.jar"
+hash-format = "sha1"
+hash = "0f96a4f409515d660ed7fb206edb2fd998bfbf29"
+
+[update]
+[update.curseforge]
+file-id = 6549483
+project-id = 223852

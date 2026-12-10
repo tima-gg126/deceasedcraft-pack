@@ -1,0 +1,13 @@
+name = "framework-forge-1.20.1-0.7.15"
+filename = "framework-forge-1.20.1-0.7.15.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6531/428/framework-forge-1.20.1-0.7.15.jar"
+hash-format = "sha1"
+hash = "0963ba5c19634030dbf1358b5c5f5fb341fede73"
+
+[update]
+[update.curseforge]
+file-id = 6531428
+project-id = 549225

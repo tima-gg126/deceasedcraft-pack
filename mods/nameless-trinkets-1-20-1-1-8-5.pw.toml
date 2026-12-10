@@ -1,0 +1,13 @@
+name = "Nameless Trinkets-1.20.1-1.8.5"
+filename = "Nameless Trinkets-1.20.1-1.8.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6281/700/Nameless%20Trinkets-1.20.1-1.8.5.jar"
+hash-format = "sha1"
+hash = "608ef1e9c32a0741895f07a87da1a9004f261ad3"
+
+[update]
+[update.curseforge]
+file-id = 6281700
+project-id = 541466

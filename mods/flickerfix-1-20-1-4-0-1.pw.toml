@@ -1,0 +1,13 @@
+name = "flickerfix-1.20.1-4.0.1"
+filename = "flickerfix-1.20.1-4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4731/559/flickerfix-1.20.1-4.0.1.jar"
+hash-format = "sha1"
+hash = "ffcf6207d71ba069a8baf18f6ac4ee8668376490"
+
+[update]
+[update.curseforge]
+file-id = 4731559
+project-id = 431430

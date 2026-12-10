@@ -1,0 +1,13 @@
+name = "gamediscs-0.3.2-forge"
+filename = "gamediscs-0.3.2-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6469/886/gamediscs-0.3.2-forge.jar"
+hash-format = "sha1"
+hash = "1403f1b7c70ed6cf4d95cbb8580fcc8f5432535a"
+
+[update]
+[update.curseforge]
+file-id = 6469886
+project-id = 1099059

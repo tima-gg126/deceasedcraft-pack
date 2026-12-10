@@ -1,0 +1,13 @@
+name = "Bliss_v2.1.2_(Chocapic13_Shaders_edit)"
+filename = "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7251/787/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+hash-format = "sha1"
+hash = "ded6c8a98305f8aff90ef781e7585b33b8452cfd"
+
+[update]
+[update.curseforge]
+file-id = 7251787
+project-id = 610844

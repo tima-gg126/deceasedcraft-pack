@@ -1,0 +1,13 @@
+name = "DeceasedCraft Chinese Translation Resource"
+filename = "DeceasedCraft Chinese Translation Resource.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7384/272/DeceasedCraft%20Chinese%20Translation%20Resource.zip"
+hash-format = "sha1"
+hash = "fcd6edfd13c4a4fc3a34a8d411d129a1b9e70acc"
+
+[update]
+[update.curseforge]
+file-id = 7384272
+project-id = 1413753

@@ -1,0 +1,13 @@
+name = "photon_v1.2a"
+filename = "photon_v1.2a.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6803/741/photon_v1.2a.zip"
+hash-format = "sha1"
+hash = "6ad7e57f22ceb5530b168d077414abc8387c9b04"
+
+[update]
+[update.curseforge]
+file-id = 6803741
+project-id = 1312687

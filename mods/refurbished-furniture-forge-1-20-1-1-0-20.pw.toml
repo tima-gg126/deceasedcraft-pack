@@ -1,0 +1,13 @@
+name = "refurbished_furniture-forge-1.20.1-1.0.20"
+filename = "refurbished_furniture-forge-1.20.1-1.0.20.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar"
+hash-format = "sha1"
+hash = "ffb68135b88bdbb25224378c76daf922c3f4c322"
+
+[update]
+[update.curseforge]
+file-id = 7110922
+project-id = 897116

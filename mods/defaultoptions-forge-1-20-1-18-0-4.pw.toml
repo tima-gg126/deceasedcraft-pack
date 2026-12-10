@@ -1,0 +1,13 @@
+name = "defaultoptions-forge-1.20.1-18.0.4"
+filename = "defaultoptions-forge-1.20.1-18.0.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6972/483/defaultoptions-forge-1.20.1-18.0.4.jar"
+hash-format = "sha1"
+hash = "37ef64d3ae7fda292c882ee949a0280bf6c7f033"
+
+[update]
+[update.curseforge]
+file-id = 6972483
+project-id = 232131

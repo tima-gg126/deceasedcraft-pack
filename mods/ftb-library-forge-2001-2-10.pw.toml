@@ -1,0 +1,13 @@
+name = "ftb-library-forge-2001.2.10"
+filename = "ftb-library-forge-2001.2.10.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6807/424/ftb-library-forge-2001.2.10.jar"
+hash-format = "sha1"
+hash = "9472bb30d0e38cb774b9cc7852bdd8dbf845622b"
+
+[update]
+[update.curseforge]
+file-id = 6807424
+project-id = 404465

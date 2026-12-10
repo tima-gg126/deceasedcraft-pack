@@ -1,0 +1,13 @@
+name = "Xaeros_Minimap_25.2.10_Forge_1.20"
+filename = "Xaeros_Minimap_25.2.10_Forge_1.20.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6778/28/Xaeros_Minimap_25.2.10_Forge_1.20.jar"
+hash-format = "sha1"
+hash = "1f23df114da3a8603dbe4781c07e8acf20f6d1ce"
+
+[update]
+[update.curseforge]
+file-id = 6778028
+project-id = 263420

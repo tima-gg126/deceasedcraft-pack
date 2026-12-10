@@ -1,0 +1,13 @@
+name = "almanac-1.20.x-forge-1.0.2"
+filename = "almanac-1.20.x-forge-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5803/518/almanac-1.20.x-forge-1.0.2.jar"
+hash-format = "sha1"
+hash = "f0b711df59cd589b088e536ca4134c5e6e73fd58"
+
+[update]
+[update.curseforge]
+file-id = 5803518
+project-id = 1115285

@@ -1,0 +1,13 @@
+name = "artifacts-forge-9.5.16"
+filename = "artifacts-forge-9.5.16.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6399/828/artifacts-forge-9.5.16.jar"
+hash-format = "sha1"
+hash = "41b0751ec3f1410f1bee668f4e68e4c5c43f8fac"
+
+[update]
+[update.curseforge]
+file-id = 6399828
+project-id = 312353

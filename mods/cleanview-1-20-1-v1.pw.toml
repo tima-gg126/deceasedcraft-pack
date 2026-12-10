@@ -1,0 +1,13 @@
+name = "cleanview-1.20.1-v1"
+filename = "cleanview-1.20.1-v1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4592/948/cleanview-1.20.1-v1.jar"
+hash-format = "sha1"
+hash = "77dc8aa112b1610a5c127bb91aeaca52e82a84ef"
+
+[update]
+[update.curseforge]
+file-id = 4592948
+project-id = 226889

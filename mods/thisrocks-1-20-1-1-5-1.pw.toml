@@ -1,0 +1,13 @@
+name = "ThisRocks-1.20.1-1.5.1"
+filename = "ThisRocks-1.20.1-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4640/536/ThisRocks-1.20.1-1.5.1.jar"
+hash-format = "sha1"
+hash = "2436df16a5e8c400506695abac9cc3d257c5c93e"
+
+[update]
+[update.curseforge]
+file-id = 4640536
+project-id = 558126

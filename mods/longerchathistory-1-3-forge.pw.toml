@@ -1,0 +1,13 @@
+name = "LongerChatHistory-1.3-Forge"
+filename = "LongerChatHistory-1.3-Forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/4766/550/LongerChatHistory-1.3-Forge.jar"
+hash-format = "sha1"
+hash = "717d1e68336519f97b7676322c98c9afe72651a0"
+
+[update]
+[update.curseforge]
+file-id = 4766550
+project-id = 913234

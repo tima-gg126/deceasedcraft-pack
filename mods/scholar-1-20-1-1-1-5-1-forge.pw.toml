@@ -1,0 +1,13 @@
+name = "scholar-1.20.1-1.1.5.1-forge"
+filename = "scholar-1.20.1-1.1.5.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6534/456/scholar-1.20.1-1.1.5.1-forge.jar"
+hash-format = "sha1"
+hash = "a87fcf7627abc5f13380558bafa4f621b149105f"
+
+[update]
+[update.curseforge]
+file-id = 6534456
+project-id = 961802

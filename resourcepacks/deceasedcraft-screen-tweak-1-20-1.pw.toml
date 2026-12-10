@@ -1,0 +1,13 @@
+name = "Deceasedcraft Screen Tweak 1.20.1"
+filename = "Deceasedcraft Screen Tweak 1.20.1.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7194/89/Deceasedcraft%20Screen%20Tweak%201.20.1.zip"
+hash-format = "sha1"
+hash = "718105ddb8a095c1d561c61e378accd4512da333"
+
+[update]
+[update.curseforge]
+file-id = 7194089
+project-id = 1379982

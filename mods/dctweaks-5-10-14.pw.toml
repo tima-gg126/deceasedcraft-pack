@@ -1,0 +1,13 @@
+name = "DCTweaks_5.10.14"
+filename = "DCTweaks_5.10.14.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7411/25/DCTweaks_5.10.14.jar"
+hash-format = "sha1"
+hash = "ec74b5e1429a28b9a2fec5d5fc39967b09efca78"
+
+[update]
+[update.curseforge]
+file-id = 7411025
+project-id = 1400238

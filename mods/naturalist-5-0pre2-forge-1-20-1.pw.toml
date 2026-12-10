@@ -1,0 +1,13 @@
+name = "naturalist-5.0pre2+forge-1.20.1"
+filename = "naturalist-5.0pre2+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6322/818/naturalist-5.0pre2%2Bforge-1.20.1.jar"
+hash-format = "sha1"
+hash = "e0ddee72643c92f2b4754fa4d24c16d79eba343a"
+
+[update]
+[update.curseforge]
+file-id = 6322818
+project-id = 627986

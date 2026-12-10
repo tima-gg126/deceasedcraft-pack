@@ -1,0 +1,13 @@
+name = "ExtremeReactors2-1.20.1-2.0.94"
+filename = "ExtremeReactors2-1.20.1-2.0.94.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7028/980/ExtremeReactors2-1.20.1-2.0.94.jar"
+hash-format = "sha1"
+hash = "0a79ea6b39ead2e65a8867161a3bcbd085808e20"
+
+[update]
+[update.curseforge]
+file-id = 7028980
+project-id = 250277
