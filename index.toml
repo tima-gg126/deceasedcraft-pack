@@ -82,11 +82,11 @@ hash = "ca3ba0de9937102430dc419ca6657c68dcc3af81e88f069592e75da8768e2d79"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "02a658d0d5cfe1d5e10ac54eb1376e08628290ee443661b3f7d51fe1d15a0beb"
+hash = "4a7fe1930e8004134030e6a5f767b042a41a3f73a97593091b852a5c1613a9fc"
 
 [[files]]
 file = "config/mckit/theme.json"
-hash = "d60d81ec4c017fa0147a88cc678ab3444c1f19155338947dcafd2d195bc0de52"
+hash = "9795762927839b90621076b5a9c1c0795ac92ca0cd794997ccb8830fc7dff802"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -99,7 +99,7 @@ preserve = true
 
 [[files]]
 file = "deceased-version.txt"
-hash = "800cf1c0392b24de7c0a1c6ea6778ecb433dec71c49a150bce96a98477527b2f"
+hash = "1f2110568627307becae713f8b808f3d9d912d4b2a24ed6a78605f03f7437d3c"
 
 [[files]]
 file = "mods/1-20-1-securitycraft-v1-9-12.pw.toml"
@@ -1032,8 +1032,8 @@ hash = "66bfd5676af9e60fa6d8ed38f75ed32859136c5771087fa22d6ad92b9a91fc58"
 metafile = true
 
 [[files]]
-file = "mods/mckit-0.5.0.jar"
-hash = "18f7310f36db14fe79feeeeef32bbb2cbcd88ddfe831d83132021a9e82279e25"
+file = "mods/mckit-0.5.1.jar"
+hash = "d3d23ba2fdb7a55cbe1a175bdb2de65a86cd256ce1304945a4827da651642632"
 
 [[files]]
 file = "mods/mcreatormemfix-1-0-4.pw.toml"
