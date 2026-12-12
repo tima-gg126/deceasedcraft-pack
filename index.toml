@@ -82,7 +82,7 @@ hash = "ca3ba0de9937102430dc419ca6657c68dcc3af81e88f069592e75da8768e2d79"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "37ae2e5f4986441e92154b552107d608a64ef8b22be9fb83c65ed78e33e91d5b"
+hash = "2ab968f2887e84b07e4d35d1057af5227753e913bd5da21f687668b95d8a28c6"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -1033,7 +1033,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.5.0.jar"
-hash = "6e684f1fe659e78673b38954846f6e1b92f8923c6062901ddec3a3aa91c9c85e"
+hash = "18f7310f36db14fe79feeeeef32bbb2cbcd88ddfe831d83132021a9e82279e25"
 
 [[files]]
 file = "mods/mcreatormemfix-1-0-4.pw.toml"
