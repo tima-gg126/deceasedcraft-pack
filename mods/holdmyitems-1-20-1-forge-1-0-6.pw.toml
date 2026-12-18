@@ -1,0 +1,13 @@
+name = "holdmyitems-1.20.1-Forge-1.0.6"
+filename = "holdmyitems-1.20.1-Forge-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7003/335/holdmyitems-1.20.1-Forge-1.0.6.jar"
+hash-format = "sha1"
+hash = "8220d562b2bf67934a9cd4050f60541d7ce5487e"
+
+[update]
+[update.curseforge]
+file-id = 7003335
+project-id = 1254817

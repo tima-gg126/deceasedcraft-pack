@@ -1,0 +1,13 @@
+name = "create_compatible_storage-2.14.0-mc1.20.1-forge-all"
+filename = "create_compatible_storage-2.14.0-mc1.20.1-forge-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9250/202/create_compatible_storage-2.14.0-mc1.20.1-forge-all.jar"
+hash-format = "sha1"
+hash = "14932b4fae176dcc80705b33eef98af1f50df294"
+
+[update]
+[update.curseforge]
+file-id = 9250202
+project-id = 1247573

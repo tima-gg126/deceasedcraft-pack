@@ -1,0 +1,13 @@
+name = "byepregen-1.20.1-1.1.3.3-all"
+filename = "byepregen-1.20.1-1.1.3.3-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9206/737/byepregen-1.20.1-1.1.3.3-all.jar"
+hash-format = "sha1"
+hash = "f76932bd3e185b19dcb09c76a159335b45d23259"
+
+[update]
+[update.curseforge]
+file-id = 9206737
+project-id = 1567378

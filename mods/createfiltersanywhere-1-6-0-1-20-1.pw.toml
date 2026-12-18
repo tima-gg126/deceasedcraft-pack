@@ -1,0 +1,13 @@
+name = "createfiltersanywhere-1.6.0-1.20.1"
+filename = "createfiltersanywhere-1.6.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7157/85/createfiltersanywhere-1.6.0-1.20.1.jar"
+hash-format = "sha1"
+hash = "76fb6155c093847786f4457f8c3ea51d48a4d3cd"
+
+[update]
+[update.curseforge]
+file-id = 7157085
+project-id = 1212722

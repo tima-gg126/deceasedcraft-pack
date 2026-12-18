@@ -1,0 +1,13 @@
+name = "compressedengineering-1.4.12"
+filename = "compressedengineering-1.4.12.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9724/587/compressedengineering-1.4.12.jar"
+hash-format = "sha1"
+hash = "a1f84a1504f47712ed991dd2c8df2bc311ccbd82"
+
+[update]
+[update.curseforge]
+file-id = 9724587
+project-id = 1052457

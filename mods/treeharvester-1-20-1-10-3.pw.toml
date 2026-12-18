@@ -1,0 +1,13 @@
+name = "treeharvester-1.20.1-10.3"
+filename = "treeharvester-1.20.1-10.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9222/783/treeharvester-1.20.1-10.3.jar"
+hash-format = "sha1"
+hash = "d2dc3fe2d368af3635ac3a4cedf7d232220ffeff"
+
+[update]
+[update.curseforge]
+file-id = 9222783
+project-id = 367178

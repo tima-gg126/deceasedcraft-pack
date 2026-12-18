@@ -1,0 +1,13 @@
+name = "OAmP-1.20.1-V4"
+filename = "OAmP-1.20.1-V4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10156/541/OAmP-1.20.1-V4.jar"
+hash-format = "sha1"
+hash = "53b066647063292243861368fdd4098a18ce8426"
+
+[update]
+[update.curseforge]
+file-id = 10156541
+project-id = 1387229

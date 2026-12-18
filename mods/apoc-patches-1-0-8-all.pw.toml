@@ -1,0 +1,13 @@
+name = "apoc_patches-1.0.8-all"
+filename = "apoc_patches-1.0.8-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8430/16/apoc_patches-1.0.8-all.jar"
+hash-format = "sha1"
+hash = "f60a9c20a5bba3298b01958fb913117de902906b"
+
+[update]
+[update.curseforge]
+file-id = 8430016
+project-id = 1348482

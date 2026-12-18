@@ -1,0 +1,13 @@
+name = "gnetum-2.5.2-1.20.1-forge"
+filename = "gnetum-2.5.2-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9643/834/gnetum-2.5.2-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "63d79aa2f1bdc3a869299a6a6379cb5057798cae"
+
+[update]
+[update.curseforge]
+file-id = 9643834
+project-id = 1220460

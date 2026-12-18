@@ -1,0 +1,13 @@
+name = "ExtremeReactors2-CreateCompat-1.20.1-1.0.4"
+filename = "ExtremeReactors2-CreateCompat-1.20.1-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6637/299/ExtremeReactors2-CreateCompat-1.20.1-1.0.4.jar"
+hash-format = "sha1"
+hash = "dfa0bd2376c2116e1647c8a99312da891acb21b1"
+
+[update]
+[update.curseforge]
+file-id = 6637299
+project-id = 934731

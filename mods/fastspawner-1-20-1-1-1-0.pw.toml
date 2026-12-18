@@ -1,0 +1,13 @@
+name = "fastspawner-1.20.1-1.1.0"
+filename = "fastspawner-1.20.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7488/350/fastspawner-1.20.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "0b67889e9bef25065e0f5b5bd30e3f88d302e4e8"
+
+[update]
+[update.curseforge]
+file-id = 7488350
+project-id = 1310318

@@ -1,0 +1,13 @@
+name = "gml-4.0.11-all"
+filename = "gml-4.0.11-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6434/243/gml-4.0.11-all.jar"
+hash-format = "sha1"
+hash = "1b8899ea5a9fd45f2adf8bbb25651a0a95dc6020"
+
+[update]
+[update.curseforge]
+file-id = 6434243
+project-id = 661517

@@ -1,0 +1,13 @@
+name = "legendarysurvivaladdon-1.3.2"
+filename = "legendarysurvivaladdon-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8536/729/legendarysurvivaladdon-1.3.2.jar"
+hash-format = "sha1"
+hash = "eaf766cb4c57ee1fec6b867b719e4da85e2871c8"
+
+[update]
+[update.curseforge]
+file-id = 8536729
+project-id = 1197707

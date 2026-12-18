@@ -1,0 +1,13 @@
+name = "diegesis-forge-1.20.1-1.0.0-beta.22"
+filename = "diegesis-forge-1.20.1-1.0.0-beta.22.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10047/862/diegesis-forge-1.20.1-1.0.0-beta.22.jar"
+hash-format = "sha1"
+hash = "28cbae14a83e53d4872f54f6eaa1c237967f5af3"
+
+[update]
+[update.curseforge]
+file-id = 10047862
+project-id = 1790227

@@ -1,0 +1,13 @@
+name = "eh2.0-forge1.20.1"
+filename = "eh2.0-forge1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8362/601/eh2.0-forge1.20.1.jar"
+hash-format = "sha1"
+hash = "3bcc0609965bb082764f43c75020b33e95bdda88"
+
+[update]
+[update.curseforge]
+file-id = 8362601
+project-id = 899308

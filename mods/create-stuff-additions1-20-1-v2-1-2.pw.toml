@@ -1,0 +1,13 @@
+name = "create-stuff-additions1.20.1_v2.1.2"
+filename = "create-stuff-additions1.20.1_v2.1.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7957/778/create-stuff-additions1.20.1_v2.1.2.jar"
+hash-format = "sha1"
+hash = "8c0bd41a7e97ade5342af72b35cc60242fe0cb45"
+
+[update]
+[update.curseforge]
+file-id = 7957778
+project-id = 466792

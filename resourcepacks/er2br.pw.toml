@@ -1,0 +1,13 @@
+name = "ER2BR"
+filename = "ER2BR.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7673/280/ER2BR.zip"
+hash-format = "sha1"
+hash = "f938bc1c7d03331ad1d49e7e04133004cd781dca"
+
+[update]
+[update.curseforge]
+file-id = 7673280
+project-id = 1470995

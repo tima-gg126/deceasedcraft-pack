@@ -1,0 +1,13 @@
+name = "starcatcher-3.1.4.6-FORGE-1.20.1"
+filename = "starcatcher-3.1.4.6-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8984/702/starcatcher-3.1.4.6-FORGE-1.20.1.jar"
+hash-format = "sha1"
+hash = "2f8627ce54878f4e12e25f828f6c59f8c4d7e848"
+
+[update]
+[update.curseforge]
+file-id = 8984702
+project-id = 1357603

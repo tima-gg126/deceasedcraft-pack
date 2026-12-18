@@ -1,0 +1,13 @@
+name = "fancytrinkets-1.20-3.0.7"
+filename = "fancytrinkets-1.20-3.0.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10130/265/fancytrinkets-1.20-3.0.7.jar"
+hash-format = "sha1"
+hash = "bdd4cbec13dbdfcecab20643acba123d3be81f1e"
+
+[update]
+[update.curseforge]
+file-id = 10130265
+project-id = 725568

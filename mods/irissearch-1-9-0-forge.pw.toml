@@ -1,0 +1,13 @@
+name = "IrisSearch-1.9.0-forge"
+filename = "IrisSearch-1.9.0-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10161/63/IrisSearch-1.9.0-forge.jar"
+hash-format = "sha1"
+hash = "84466e293ce5604593b7628fd3f2eae69839ff15"
+
+[update]
+[update.curseforge]
+file-id = 10161063
+project-id = 1583035

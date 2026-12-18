@@ -1,0 +1,13 @@
+name = "tacz_dynamic_bulletholes-1.20.1-forge-1.2.0"
+filename = "tacz_dynamic_bulletholes-1.20.1-forge-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9525/37/tacz_dynamic_bulletholes-1.20.1-forge-1.2.0.jar"
+hash-format = "sha1"
+hash = "9c64cb2cdf1d8e6f361de37946a15ef4c34fd802"
+
+[update]
+[update.curseforge]
+file-id = 9525037
+project-id = 1627077

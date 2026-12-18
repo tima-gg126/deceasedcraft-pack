@@ -1,0 +1,13 @@
+name = "fism+1.20.1-forge-1.0.6"
+filename = "fism+1.20.1-forge-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8292/757/fism%2B1.20.1-forge-1.0.6.jar"
+hash-format = "sha1"
+hash = "a238c42a59c45fca01a7122a0092aa0e6768b15f"
+
+[update]
+[update.curseforge]
+file-id = 8292757
+project-id = 1571926

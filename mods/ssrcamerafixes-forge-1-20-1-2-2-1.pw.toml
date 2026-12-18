@@ -1,0 +1,13 @@
+name = "ssrcamerafixes-forge-1.20.1-2.2.1"
+filename = "ssrcamerafixes-forge-1.20.1-2.2.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9947/221/ssrcamerafixes-forge-1.20.1-2.2.1.jar"
+hash-format = "sha1"
+hash = "a2fec58d7b16c43db5fb774c3f976832c274d65d"
+
+[update]
+[update.curseforge]
+file-id = 9947221
+project-id = 1531224

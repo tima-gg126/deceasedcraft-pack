@@ -1,0 +1,13 @@
+name = "Explosion-Overhaul-0.2.3.0-forge-"
+filename = "Explosion-Overhaul-0.2.3.0-forge-.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7659/431/Explosion-Overhaul-0.2.3.0-forge-.jar"
+hash-format = "sha1"
+hash = "cc9476ceb1c76d40e25322bcb32f568833d6866f"
+
+[update]
+[update.curseforge]
+file-id = 7659431
+project-id = 1296203

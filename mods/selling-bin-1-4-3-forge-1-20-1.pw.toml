@@ -1,0 +1,13 @@
+name = "selling_bin-1.4.3-FORGE-1.20.1"
+filename = "selling_bin-1.4.3-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8215/905/selling_bin-1.4.3-FORGE-1.20.1.jar"
+hash-format = "sha1"
+hash = "c35be092a9bc4e06933cd78835935722c1636639"
+
+[update]
+[update.curseforge]
+file-id = 8215905
+project-id = 1483881

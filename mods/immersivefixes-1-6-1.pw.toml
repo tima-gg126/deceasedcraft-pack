@@ -1,0 +1,13 @@
+name = "immersivefixes-1.6.1"
+filename = "immersivefixes-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8494/332/immersivefixes-1.6.1.jar"
+hash-format = "sha1"
+hash = "acae8554a8cd9c5088ef581fcae71d3ceecb555b"
+
+[update]
+[update.curseforge]
+file-id = 8494332
+project-id = 1326199

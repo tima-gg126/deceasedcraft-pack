@@ -1,0 +1,13 @@
+name = "soundofrain-0.6.0"
+filename = "soundofrain-0.6.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7869/389/soundofrain-0.6.0.jar"
+hash-format = "sha1"
+hash = "5388588e5210ccbf3d42a372542e09e22545b6ee"
+
+[update]
+[update.curseforge]
+file-id = 7869389
+project-id = 1302230

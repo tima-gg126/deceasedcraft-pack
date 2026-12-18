@@ -1,0 +1,13 @@
+name = "PatPat_Unofficial_Port-Forge-1.20.1-1.0.8"
+filename = "PatPat_Unofficial_Port-Forge-1.20.1-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8507/214/PatPat_Unofficial_Port-Forge-1.20.1-1.0.8.jar"
+hash-format = "sha1"
+hash = "366667b15ef1ba9f656411d51cdf819d0d7dc302"
+
+[update]
+[update.curseforge]
+file-id = 8507214
+project-id = 1510007

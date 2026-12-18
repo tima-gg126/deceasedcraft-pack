@@ -1,0 +1,13 @@
+name = "slotmachinemod-1.2.2"
+filename = "slotmachinemod-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8915/101/slotmachinemod-1.2.2.jar"
+hash-format = "sha1"
+hash = "9c369aa6ffe120dedbf1227f730e15fb90747b40"
+
+[update]
+[update.curseforge]
+file-id = 8915101
+project-id = 1009453

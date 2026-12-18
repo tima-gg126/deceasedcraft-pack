@@ -1,0 +1,13 @@
+name = "eatinganimation-1.20.1-5.1.0"
+filename = "eatinganimation-1.20.1-5.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5567/578/eatinganimation-1.20.1-5.1.0.jar"
+hash-format = "sha1"
+hash = "d80502ca23195814f245bb8a4bffcb778ea4c02a"
+
+[update]
+[update.curseforge]
+file-id = 5567578
+project-id = 570544

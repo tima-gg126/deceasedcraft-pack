@@ -1,0 +1,13 @@
+name = "apocalypsenow-3.0.5NS-forge-1.20.1"
+filename = "apocalypsenow-3.0.5NS-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6364/583/apocalypsenow-3.0.5NS-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "40ceb110a9ab516e7a80f44ce9fcc6948abfb9b3"
+
+[update]
+[update.curseforge]
+file-id = 6364583
+project-id = 448410

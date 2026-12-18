@@ -1,0 +1,13 @@
+name = "emberlens-mc1.20.1-1.8.12"
+filename = "emberlens-mc1.20.1-1.8.12.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9939/498/emberlens-mc1.20.1-1.8.12.jar"
+hash-format = "sha1"
+hash = "a42fe60d8eb8e56f104521c23cba107abe6982e1"
+
+[update]
+[update.curseforge]
+file-id = 9939498
+project-id = 1688083

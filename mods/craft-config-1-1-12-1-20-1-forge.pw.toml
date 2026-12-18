@@ -1,0 +1,13 @@
+name = "craft_config-1.1.12+1.20.1-forge"
+filename = "craft_config-1.1.12+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8300/328/craft_config-1.1.12%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "b8845bb93dac44e12db275c85c8db0d568f7faaf"
+
+[update]
+[update.curseforge]
+file-id = 8300328
+project-id = 1530219

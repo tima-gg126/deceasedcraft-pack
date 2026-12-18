@@ -1,0 +1,13 @@
+name = "spawnertweaks-1.5.0"
+filename = "spawnertweaks-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8861/628/spawnertweaks-1.5.0.jar"
+hash-format = "sha1"
+hash = "3861ac4eb6c31b03bf7bdf0d334219486b5d42f2"
+
+[update]
+[update.curseforge]
+file-id = 8861628
+project-id = 1673258

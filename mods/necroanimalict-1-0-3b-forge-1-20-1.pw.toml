@@ -1,0 +1,13 @@
+name = "necroanimalict-1.0.3b-forge-1.20.1"
+filename = "necroanimalict-1.0.3b-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9747/935/necroanimalict-1.0.3b-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "e44aed232cf7f47d26995158be8b6fc8b780c151"
+
+[update]
+[update.curseforge]
+file-id = 9747935
+project-id = 1575498

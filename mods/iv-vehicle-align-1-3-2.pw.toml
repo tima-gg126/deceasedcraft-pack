@@ -1,0 +1,13 @@
+name = "IV Vehicle Align-1.3.2"
+filename = "IV Vehicle Align-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9065/857/IV%20Vehicle%20Align-1.3.2.jar"
+hash-format = "sha1"
+hash = "c1f9e5d2cec1fd09ae0590aaab509eec5244ac0b"
+
+[update]
+[update.curseforge]
+file-id = 9065857
+project-id = 1720914

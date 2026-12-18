@@ -1,0 +1,13 @@
+name = "refueled-1.20.1-3.0.1-alpha-all"
+filename = "refueled-1.20.1-3.0.1-alpha-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9933/146/refueled-1.20.1-3.0.1-alpha-all.jar"
+hash-format = "sha1"
+hash = "27039eeca567069bcf59e6d1432122bf879cd5c6"
+
+[update]
+[update.curseforge]
+file-id = 9933146
+project-id = 1144170

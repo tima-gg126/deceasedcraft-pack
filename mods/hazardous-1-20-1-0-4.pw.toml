@@ -1,0 +1,13 @@
+name = "hazardous-1.20-1.0.4"
+filename = "hazardous-1.20-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10051/80/hazardous-1.20-1.0.4.jar"
+hash-format = "sha1"
+hash = "5b4162ead7721b0cfc48bedcc36e77fbb9070942"
+
+[update]
+[update.curseforge]
+file-id = 10051080
+project-id = 1513956

@@ -1,0 +1,13 @@
+name = "better_tab-2.2.1+1.20.1-forge"
+filename = "better_tab-2.2.1+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8443/29/better_tab-2.2.1%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "ddb8bab718c4c44552cdca405b3ada7270e6627e"
+
+[update]
+[update.curseforge]
+file-id = 8443029
+project-id = 1420609

@@ -1,0 +1,13 @@
+name = "fastnbt-1.20-26.9.1-forge"
+filename = "fastnbt-1.20-26.9.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8924/380/fastnbt-1.20-26.9.1-forge.jar"
+hash-format = "sha1"
+hash = "a03c9413abbe9001001c2c524c5b5f3cc6f32836"
+
+[update]
+[update.curseforge]
+file-id = 8924380
+project-id = 1417466

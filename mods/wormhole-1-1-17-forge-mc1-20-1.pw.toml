@@ -1,0 +1,13 @@
+name = "wormhole-1.1.17-forge-mc1.20.1"
+filename = "wormhole-1.1.17-forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8718/83/wormhole-1.1.17-forge-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "6025050c97d76902437e47b6dacd671e29ba8707"
+
+[update]
+[update.curseforge]
+file-id = 8718083
+project-id = 396803

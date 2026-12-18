@@ -1,0 +1,13 @@
+name = "observable-4.4.2"
+filename = "observable-4.4.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5643/37/observable-4.4.2.jar"
+hash-format = "sha1"
+hash = "c8a0ae25512d0cedef478df411c87e43703ae237"
+
+[update]
+[update.curseforge]
+file-id = 5643037
+project-id = 509575

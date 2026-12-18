@@ -1,0 +1,13 @@
+name = "displaydelight-0.0.3-lite"
+filename = "displaydelight-0.0.3-lite.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8242/914/displaydelight-0.0.3-lite.jar"
+hash-format = "sha1"
+hash = "8c13c6688ad248bfc411077c82658dd73386c66c"
+
+[update]
+[update.curseforge]
+file-id = 8242914
+project-id = 1144296

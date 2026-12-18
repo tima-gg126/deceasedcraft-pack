@@ -1,0 +1,13 @@
+name = "mcjtylib-1.20-8.0.12"
+filename = "mcjtylib-1.20-8.0.12.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9809/93/mcjtylib-1.20-8.0.12.jar"
+hash-format = "sha1"
+hash = "b1348111c7f5d9a32c445d67cbea981cd49bbe34"
+
+[update]
+[update.curseforge]
+file-id = 9809093
+project-id = 233105

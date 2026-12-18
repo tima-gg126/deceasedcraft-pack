@@ -1,0 +1,13 @@
+name = "lostsouls-1.20-4.1.7"
+filename = "lostsouls-1.20-4.1.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8639/995/lostsouls-1.20-4.1.7.jar"
+hash-format = "sha1"
+hash = "4a61177679fa395f98b3f25b8a7d6be432afb1ce"
+
+[update]
+[update.curseforge]
+file-id = 8639995
+project-id = 271998

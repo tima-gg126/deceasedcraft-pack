@@ -1,0 +1,13 @@
+name = "raws_crop_growth_balance-1.20.1-0.0.9"
+filename = "raws_crop_growth_balance-1.20.1-0.0.9.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7393/228/raws_crop_growth_balance-1.20.1-0.0.9.jar"
+hash-format = "sha1"
+hash = "1fb5bfd68f880cbe1f75ec6601b578a4ca549ebe"
+
+[update]
+[update.curseforge]
+file-id = 7393228
+project-id = 1416006

@@ -1,0 +1,13 @@
+name = "EnchantmentDescriptions-Forge-1.20.1-17.1.21"
+filename = "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7612/607/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar"
+hash-format = "sha1"
+hash = "0328a8350cf0a6d1c44265367a077649088b354b"
+
+[update]
+[update.curseforge]
+file-id = 7612607
+project-id = 250419

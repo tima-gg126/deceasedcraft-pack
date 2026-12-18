@@ -1,0 +1,13 @@
+name = "CMGSS-2.0.1-forge-C6"
+filename = "CMGSS-2.0.1-forge-C6.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10321/357/CMGSS-2.0.1-forge-C6.zip"
+hash-format = "sha1"
+hash = "dc3de2cdc67493d942eafd237482447bcc934b19"
+
+[update]
+[update.curseforge]
+file-id = 10321357
+project-id = 1360027

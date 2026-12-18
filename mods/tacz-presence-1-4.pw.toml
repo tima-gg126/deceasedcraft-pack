@@ -1,0 +1,13 @@
+name = "tacz_presence-1.4"
+filename = "tacz_presence-1.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7882/246/tacz_presence-1.4.jar"
+hash-format = "sha1"
+hash = "ac2fdc4c0445e2f1b693de2f77cf0563d7c158f1"
+
+[update]
+[update.curseforge]
+file-id = 7882246
+project-id = 1435817

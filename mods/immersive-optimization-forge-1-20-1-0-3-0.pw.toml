@@ -1,0 +1,13 @@
+name = "immersive_optimization-forge-1.20.1-0.3.0"
+filename = "immersive_optimization-forge-1.20.1-0.3.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9779/491/immersive_optimization-forge-1.20.1-0.3.0.jar"
+hash-format = "sha1"
+hash = "da5f2c86ffbf02cf6cb42b3b4d1766909d3e24af"
+
+[update]
+[update.curseforge]
+file-id = 9779491
+project-id = 1163206

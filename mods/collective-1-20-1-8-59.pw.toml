@@ -1,0 +1,13 @@
+name = "collective-1.20.1-8.59"
+filename = "collective-1.20.1-8.59.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9260/738/collective-1.20.1-8.59.jar"
+hash-format = "sha1"
+hash = "5f676424d9316e3eb56e44e7d67c93a269b4db85"
+
+[update]
+[update.curseforge]
+file-id = 9260738
+project-id = 342584

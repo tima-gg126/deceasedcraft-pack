@@ -1,0 +1,13 @@
+name = "FastItemFrames-v20.1.5-1.20.1-Forge"
+filename = "FastItemFrames-v20.1.5-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6963/16/FastItemFrames-v20.1.5-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "5ab6e361d3a68159ac0d5d252c6558d355e564af"
+
+[update]
+[update.curseforge]
+file-id = 6963016
+project-id = 1210171

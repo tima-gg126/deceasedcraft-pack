@@ -1,0 +1,13 @@
+name = "createvinery-1.0.0"
+filename = "createvinery-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6639/358/createvinery-1.0.0.jar"
+hash-format = "sha1"
+hash = "2e10692cadbe6c5e5bf39fb6fcf822190dd5c3c5"
+
+[update]
+[update.curseforge]
+file-id = 6639358
+project-id = 1284488

@@ -1,0 +1,13 @@
+name = "tool_fixes-1.0.1"
+filename = "tool_fixes-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9759/519/tool_fixes-1.0.1.jar"
+hash-format = "sha1"
+hash = "b0bec47a98b6c6080d7552c1dc162d0940f91e9d"
+
+[update]
+[update.curseforge]
+file-id = 9759519
+project-id = 1822071

@@ -1,0 +1,13 @@
+name = "SimpleBackups-1.20.1-3.1.18"
+filename = "SimpleBackups-1.20.1-3.1.18.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7151/898/SimpleBackups-1.20.1-3.1.18.jar"
+hash-format = "sha1"
+hash = "43c4193d7e57cefcb920922c899baa47d9ad032c"
+
+[update]
+[update.curseforge]
+file-id = 7151898
+project-id = 583228

@@ -1,0 +1,13 @@
+name = "DeceasedBeast0.8E"
+filename = "DeceasedBeast0.8E.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9748/703/DeceasedBeast0.8E.jar"
+hash-format = "sha1"
+hash = "4b6e5f8d01f38ad33e6cda19935fc13d01ddf4a6"
+
+[update]
+[update.curseforge]
+file-id = 9748703
+project-id = 1426968

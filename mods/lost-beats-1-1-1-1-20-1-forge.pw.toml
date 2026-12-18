@@ -1,0 +1,13 @@
+name = "lost_beats-1.1.1-1.20.1-forge"
+filename = "lost_beats-1.1.1-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9423/762/lost_beats-1.1.1-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "a161699e2befa3f86511415de2bcb754173e460b"
+
+[update]
+[update.curseforge]
+file-id = 9423762
+project-id = 1652480

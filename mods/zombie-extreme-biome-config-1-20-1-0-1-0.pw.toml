@@ -1,0 +1,13 @@
+name = "Zombie-Extreme-Biome-Config-1.20.1-0.1.0"
+filename = "Zombie-Extreme-Biome-Config-1.20.1-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7636/286/Zombie-Extreme-Biome-Config-1.20.1-0.1.0.jar"
+hash-format = "sha1"
+hash = "9baea3dd9525235a0b34563b6e0e03f2f41ccd6c"
+
+[update]
+[update.curseforge]
+file-id = 7636286
+project-id = 1464308

@@ -1,0 +1,13 @@
+name = "lrtactical-forge-1.20.1-0.4.4"
+filename = "lrtactical-forge-1.20.1-0.4.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9522/293/lrtactical-forge-1.20.1-0.4.4.jar"
+hash-format = "sha1"
+hash = "d70294302315d94c71b245f88d3e46b6ecab1c83"
+
+[update]
+[update.curseforge]
+file-id = 9522293
+project-id = 1273094

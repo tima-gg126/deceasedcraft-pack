@@ -1,0 +1,13 @@
+name = "jasione-1.0.9+1.20.1-forge"
+filename = "jasione-1.0.9+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9036/7/jasione-1.0.9%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "fbd7566cd62d92cc60f3bdbc7c917196e8a28b5c"
+
+[update]
+[update.curseforge]
+file-id = 9036007
+project-id = 1595495

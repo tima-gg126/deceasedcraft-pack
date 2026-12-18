@@ -1,0 +1,13 @@
+name = "cosmeticcorpsecompat-1.20.1-Forge-4.0.1"
+filename = "cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7891/803/cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar"
+hash-format = "sha1"
+hash = "138cc2174d5912b2e582cc9485d68f36579a7ca7"
+
+[update]
+[update.curseforge]
+file-id = 7891803
+project-id = 1208436

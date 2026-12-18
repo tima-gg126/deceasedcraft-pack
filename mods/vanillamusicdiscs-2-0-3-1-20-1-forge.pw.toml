@@ -1,0 +1,13 @@
+name = "vanillamusicdiscs-2.0.3-1.20.1-forge"
+filename = "vanillamusicdiscs-2.0.3-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8029/114/vanillamusicdiscs-2.0.3-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "c00cc90814ce1842a06dada1094c932fa133abcc"
+
+[update]
+[update.curseforge]
+file-id = 8029114
+project-id = 1217037

@@ -1,0 +1,13 @@
+name = "DeceasedBackpack"
+filename = "DeceasedBackpack.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8077/114/DeceasedBackpack.zip"
+hash-format = "sha1"
+hash = "352563fef8204e0e71ee9de9e27cd16c8e77a5e3"
+
+[update]
+[update.curseforge]
+file-id = 8077114
+project-id = 1541029

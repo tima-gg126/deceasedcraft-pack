@@ -1,0 +1,13 @@
+name = "bettercombat-forge-1.9.0+1.20.1"
+filename = "bettercombat-forge-1.9.0+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7287/334/bettercombat-forge-1.9.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "ea7e7247132cb3acacadd96b2b6b635c4cc63a74"
+
+[update]
+[update.curseforge]
+file-id = 7287334
+project-id = 639842

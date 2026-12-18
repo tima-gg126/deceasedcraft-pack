@@ -1,0 +1,13 @@
+name = "refined_ammo_box-0.2.1"
+filename = "refined_ammo_box-0.2.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7667/147/refined_ammo_box-0.2.1.jar"
+hash-format = "sha1"
+hash = "4b50ae651114d57a8941bb4cc9d7f3c5b5524058"
+
+[update]
+[update.curseforge]
+file-id = 7667147
+project-id = 1465706

@@ -1,0 +1,13 @@
+name = "scholar-1.20.1-1.2.11-forge"
+filename = "scholar-1.20.1-1.2.11-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9745/294/scholar-1.20.1-1.2.11-forge.jar"
+hash-format = "sha1"
+hash = "9356ca2991f5a439de2216c9da98e60f10d48d9c"
+
+[update]
+[update.curseforge]
+file-id = 9745294
+project-id = 961802

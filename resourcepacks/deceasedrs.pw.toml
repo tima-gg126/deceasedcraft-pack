@@ -1,0 +1,13 @@
+name = "DeceasedRS"
+filename = "DeceasedRS.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8098/302/DeceasedRS.zip"
+hash-format = "sha1"
+hash = "dedfb17e4aa41b0269a40d8fec1e85af6ad9beab"
+
+[update]
+[update.curseforge]
+file-id = 8098302
+project-id = 1544731

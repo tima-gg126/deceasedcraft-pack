@@ -1,0 +1,13 @@
+name = "§eEatingAnimationsMoreCompat1.20-26.x"
+filename = "§eEatingAnimationsMoreCompat1.20-26.x.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8993/407/%C2%A7eEatingAnimationsMoreCompat1.20-26.x.zip"
+hash-format = "sha1"
+hash = "03db2e71a6407ca4ab450949f062310ce30d209d"
+
+[update]
+[update.curseforge]
+file-id = 8993407
+project-id = 1223426

@@ -1,0 +1,13 @@
+name = "chloride-FORGE-mc1.20.1-v1.8.1"
+filename = "chloride-FORGE-mc1.20.1-v1.8.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8462/759/chloride-FORGE-mc1.20.1-v1.8.1.jar"
+hash-format = "sha1"
+hash = "b42ae912055a962aeae80b97f08ee3517542026a"
+
+[update]
+[update.curseforge]
+file-id = 8462759
+project-id = 931925

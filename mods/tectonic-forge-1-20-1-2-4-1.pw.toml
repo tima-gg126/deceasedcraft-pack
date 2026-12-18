@@ -1,0 +1,13 @@
+name = "tectonic-forge-1.20.1-2.4.1"
+filename = "tectonic-forge-1.20.1-2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5676/419/tectonic-forge-1.20.1-2.4.1.jar"
+hash-format = "sha1"
+hash = "55412e1b8ef36cd8eabef83d47f9377e78904f65"
+
+[update]
+[update.curseforge]
+file-id = 5676419
+project-id = 686836

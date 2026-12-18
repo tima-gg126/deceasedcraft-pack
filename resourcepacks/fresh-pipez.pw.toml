@@ -1,0 +1,13 @@
+name = "Fresh Pipez"
+filename = "Fresh Pipez.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9096/555/Fresh%20Pipez.zip"
+hash-format = "sha1"
+hash = "8d7f1a140941aff40220054f747a2f6fda10d2ff"
+
+[update]
+[update.curseforge]
+file-id = 9096555
+project-id = 1666778

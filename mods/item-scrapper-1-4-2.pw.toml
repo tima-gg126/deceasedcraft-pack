@@ -1,0 +1,13 @@
+name = "item_scrapper-1.4.2"
+filename = "item_scrapper-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8738/734/item_scrapper-1.4.2.jar"
+hash-format = "sha1"
+hash = "14f975e116a3ed1e3b33acb9ac1412f90dc4a1d9"
+
+[update]
+[update.curseforge]
+file-id = 8738734
+project-id = 1163529

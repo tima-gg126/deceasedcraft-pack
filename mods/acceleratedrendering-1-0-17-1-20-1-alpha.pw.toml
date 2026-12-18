@@ -1,0 +1,13 @@
+name = "acceleratedrendering-1.0.17-1.20.1-alpha"
+filename = "acceleratedrendering-1.0.17-1.20.1-alpha.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9944/364/acceleratedrendering-1.0.17-1.20.1-alpha.jar"
+hash-format = "sha1"
+hash = "1805c52ac50234541db8acf6e48ac7a5bcbc2818"
+
+[update]
+[update.curseforge]
+file-id = 9944364
+project-id = 1314021

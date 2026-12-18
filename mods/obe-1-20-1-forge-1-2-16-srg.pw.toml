@@ -1,0 +1,13 @@
+name = "obe-1.20.1-forge-1.2.16-srg"
+filename = "obe-1.20.1-forge-1.2.16-srg.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9868/773/obe-1.20.1-forge-1.2.16-srg.jar"
+hash-format = "sha1"
+hash = "9a25b896df659bb042f5da068adcc2d0a452aff1"
+
+[update]
+[update.curseforge]
+file-id = 9868773
+project-id = 1575743

@@ -1,0 +1,13 @@
+name = "libtooltips-2.3.2-FORGE-1.20.1"
+filename = "libtooltips-2.3.2-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9204/323/libtooltips-2.3.2-FORGE-1.20.1.jar"
+hash-format = "sha1"
+hash = "446c8e26b37c6d6151bf5f21dd2bca7bf53a216b"
+
+[update]
+[update.curseforge]
+file-id = 9204323
+project-id = 1370245

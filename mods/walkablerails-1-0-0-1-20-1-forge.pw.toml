@@ -1,0 +1,13 @@
+name = "walkablerails-1.0.0+1.20.1-forge"
+filename = "walkablerails-1.0.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7606/173/walkablerails-1.0.0%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "94a01fd4da8bece922ece5f11ec50bddf37b41c2"
+
+[update]
+[update.curseforge]
+file-id = 7606173
+project-id = 1459386

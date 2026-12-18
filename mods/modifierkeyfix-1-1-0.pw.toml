@@ -1,0 +1,13 @@
+name = "ModifierKeyFix-1.1.0"
+filename = "ModifierKeyFix-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5093/809/ModifierKeyFix-1.1.0.jar"
+hash-format = "sha1"
+hash = "ae640cb8da1156af8e3b670b924b184af4baa252"
+
+[update]
+[update.curseforge]
+file-id = 5093809
+project-id = 413256

@@ -1,0 +1,13 @@
+name = "Zombie Extreme Sound Fix"
+filename = "Zombie Extreme Sound Fix.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5911/755/Zombie%20Extreme%20Sound%20Fix.zip"
+hash-format = "sha1"
+hash = "227d7e89a4d0c1474809ec4ec7331a74b86952ee"
+
+[update]
+[update.curseforge]
+file-id = 5911755
+project-id = 1142810

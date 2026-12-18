@@ -1,0 +1,13 @@
+name = "super_early-1.2.0-1.20.1-forge"
+filename = "super_early-1.2.0-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10354/444/super_early-1.2.0-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "634e9e00013e3d2d8f6bb0d5ba382f52fabe5818"
+
+[update]
+[update.curseforge]
+file-id = 10354444
+project-id = 1844210

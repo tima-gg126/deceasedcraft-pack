@@ -1,0 +1,13 @@
+name = "theoneprobe-1.20.1-10.0.6"
+filename = "theoneprobe-1.20.1-10.0.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10078/620/theoneprobe-1.20.1-10.0.6.jar"
+hash-format = "sha1"
+hash = "baf5f329d358d9d9d8b5ed1ae1fee73c8894080b"
+
+[update]
+[update.curseforge]
+file-id = 10078620
+project-id = 245211

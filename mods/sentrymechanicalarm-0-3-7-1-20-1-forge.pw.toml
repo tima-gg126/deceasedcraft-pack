@@ -1,0 +1,13 @@
+name = "sentrymechanicalarm-0.3.7-1.20.1-Forge"
+filename = "sentrymechanicalarm-0.3.7-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9773/926/sentrymechanicalarm-0.3.7-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "4e413cf21e080a4f1872063704453e8d37cb5648"
+
+[update]
+[update.curseforge]
+file-id = 9773926
+project-id = 1411575

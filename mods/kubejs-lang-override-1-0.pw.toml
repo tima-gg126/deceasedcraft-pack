@@ -1,0 +1,13 @@
+name = "kubejs_lang_override-1.0"
+filename = "kubejs_lang_override-1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8712/360/kubejs_lang_override-1.0.jar"
+hash-format = "sha1"
+hash = "3e44fde7ea5c104488b506f0bdaf38b641cdb10c"
+
+[update]
+[update.curseforge]
+file-id = 8712360
+project-id = 1664775

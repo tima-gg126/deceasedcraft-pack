@@ -1,0 +1,13 @@
+name = "MTS-Official-Pack-1.20.1-V30"
+filename = "MTS-Official-Pack-1.20.1-V30.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10156/199/MTS-Official-Pack-1.20.1-V30.jar"
+hash-format = "sha1"
+hash = "9264296571367147d4201ae44aa161701e8fd946"
+
+[update]
+[update.curseforge]
+file-id = 10156199
+project-id = 292217

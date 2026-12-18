@@ -1,0 +1,13 @@
+name = "tacz-tweaks-2.15.0-all"
+filename = "tacz-tweaks-2.15.0-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9491/756/tacz-tweaks-2.15.0-all.jar"
+hash-format = "sha1"
+hash = "0258ceacce8435d929877cbdac43e853d956729b"
+
+[update]
+[update.curseforge]
+file-id = 9491756
+project-id = 1193263

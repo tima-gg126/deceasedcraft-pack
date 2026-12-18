@@ -1,0 +1,13 @@
+name = "DeceasedGUI_1.3"
+filename = "DeceasedGUI_1.3.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9946/561/DeceasedGUI_1.3.zip"
+hash-format = "sha1"
+hash = "f056179ca2360989ae7d95872df1f88d7908be1b"
+
+[update]
+[update.curseforge]
+file-id = 9946561
+project-id = 1542051

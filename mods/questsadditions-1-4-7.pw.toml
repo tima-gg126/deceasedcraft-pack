@@ -1,0 +1,13 @@
+name = "questsadditions-1.4.7"
+filename = "questsadditions-1.4.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6004/490/questsadditions-1.4.7.jar"
+hash-format = "sha1"
+hash = "789aeefff75e389bd311cff9ccfe422493dfe694"
+
+[update]
+[update.curseforge]
+file-id = 6004490
+project-id = 580129

@@ -1,0 +1,13 @@
+name = "DeceasedCompass"
+filename = "DeceasedCompass.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8077/115/DeceasedCompass.zip"
+hash-format = "sha1"
+hash = "80f39ee12910e92fed904034fcea308596975aa1"
+
+[update]
+[update.curseforge]
+file-id = 8077115
+project-id = 1541031

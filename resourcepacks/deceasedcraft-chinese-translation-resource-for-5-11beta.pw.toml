@@ -1,0 +1,13 @@
+name = "DeceasedCraft-Chinese-Translation-Resource-for-5.11beta"
+filename = "DeceasedCraft-Chinese-Translation-Resource-for-5.11beta.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10270/795/DeceasedCraft-Chinese-Translation-Resource-for-5.11beta.zip"
+hash-format = "sha1"
+hash = "4c001d733404e469e391d95732b25729b03df860"
+
+[update]
+[update.curseforge]
+file-id = 10270795
+project-id = 1413753

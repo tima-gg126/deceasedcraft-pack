@@ -1,0 +1,13 @@
+name = "physics-mod-3.0.20-mc-1.20.1-forge"
+filename = "physics-mod-3.0.20-mc-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8427/46/physics-mod-3.0.20-mc-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "ab3e2588e3cf8598e9f48b9f58f4590f9805b746"
+
+[update]
+[update.curseforge]
+file-id = 8427046
+project-id = 442735

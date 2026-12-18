@@ -1,0 +1,13 @@
+name = "UniLib-1.2.1+1.20.1-forge"
+filename = "UniLib-1.2.1+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7703/340/UniLib-1.2.1%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "bf4bd0346650ad95dcd13867793da99a639f31fa"
+
+[update]
+[update.curseforge]
+file-id = 7703340
+project-id = 1056812

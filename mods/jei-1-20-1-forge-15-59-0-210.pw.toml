@@ -1,0 +1,13 @@
+name = "jei-1.20.1-forge-15.59.0.210"
+filename = "jei-1.20.1-forge-15.59.0.210.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8851/9/jei-1.20.1-forge-15.59.0.210.jar"
+hash-format = "sha1"
+hash = "3bbb49d85ee2f6a236f279816a62f0501d032db3"
+
+[update]
+[update.curseforge]
+file-id = 8851009
+project-id = 238222

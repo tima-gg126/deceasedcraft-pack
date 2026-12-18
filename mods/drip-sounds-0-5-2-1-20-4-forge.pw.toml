@@ -1,0 +1,13 @@
+name = "Drip Sounds-0.5.2+1.20.4-Forge"
+filename = "Drip Sounds-0.5.2+1.20.4-Forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7251/810/Drip%20Sounds-0.5.2%2B1.20.4-Forge.jar"
+hash-format = "sha1"
+hash = "c6b00675129667e15357f4a3457163a715915eb6"
+
+[update]
+[update.curseforge]
+file-id = 7251810
+project-id = 448311

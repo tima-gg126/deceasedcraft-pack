@@ -1,10 +1,11 @@
 {
- "version": "0.1.6",
+ "version": "0.2.0",
  "minecraft": "1.20.1",
- "forge": "47.4.0",
+ "forge": "47.4.10",
+ "memory": 7168,
  "server": null,
- "base_id": "8448820",
- "base_url": "https://mediafilez.forgecdn.net/files/8448/820/DeceasedCraft_Beta-5.10.17.zip",
- "base_sha1": "386d8ff2aad539a8132d287167e07396f0567677",
- "base_size": 119821527
+ "base_id": "10354656",
+ "base_url": "https://mediafilez.forgecdn.net/files/10354/656/DeceasedCraft_Beta_5.11.22.zip",
+ "base_sha1": "f32e338ca98f620d75c4b4bf36a10ec1c0b698a0",
+ "base_size": 179499822
 }

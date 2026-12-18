@@ -1,0 +1,13 @@
+name = "default-server-properties-forge-20.0.1"
+filename = "default-server-properties-forge-20.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8598/425/default-server-properties-forge-20.0.1.jar"
+hash-format = "sha1"
+hash = "272f5f381551ec40c4d46984fd8a29c889f9aa91"
+
+[update]
+[update.curseforge]
+file-id = 8598425
+project-id = 676811

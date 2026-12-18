@@ -1,0 +1,13 @@
+name = "Bookshelf-Forge-1.20.1-20.2.15"
+filename = "Bookshelf-Forge-1.20.1-20.2.15.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7612/389/Bookshelf-Forge-1.20.1-20.2.15.jar"
+hash-format = "sha1"
+hash = "9df4908f606c6dc62a358b3e04e3fdedba59a12c"
+
+[update]
+[update.curseforge]
+file-id = 7612389
+project-id = 228525

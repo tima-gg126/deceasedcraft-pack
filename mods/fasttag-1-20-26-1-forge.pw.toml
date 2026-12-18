@@ -1,0 +1,13 @@
+name = "fasttag-1.20-26.1-forge"
+filename = "fasttag-1.20-26.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8097/646/fasttag-1.20-26.1-forge.jar"
+hash-format = "sha1"
+hash = "2607fb587af43f8accae57f5296c53f67b62f8d2"
+
+[update]
+[update.curseforge]
+file-id = 8097646
+project-id = 1542745

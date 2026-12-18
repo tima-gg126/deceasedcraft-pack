@@ -1,0 +1,13 @@
+name = "curios_for_ammo_box-1.20.1-1.2.2"
+filename = "curios_for_ammo_box-1.20.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9527/336/curios_for_ammo_box-1.20.1-1.2.2.jar"
+hash-format = "sha1"
+hash = "768ee89dd61926604323c29d06706d709bd39869"
+
+[update]
+[update.curseforge]
+file-id = 9527336
+project-id = 1339813

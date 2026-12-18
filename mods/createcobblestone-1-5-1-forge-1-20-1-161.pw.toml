@@ -1,0 +1,13 @@
+name = "createcobblestone-1.5.1+forge-1.20.1-161"
+filename = "createcobblestone-1.5.1+forge-1.20.1-161.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9323/641/createcobblestone-1.5.1%2Bforge-1.20.1-161.jar"
+hash-format = "sha1"
+hash = "8fb91a7d52f81ce948b7659e7b4d304c9b1161de"
+
+[update]
+[update.curseforge]
+file-id = 9323641
+project-id = 1023532

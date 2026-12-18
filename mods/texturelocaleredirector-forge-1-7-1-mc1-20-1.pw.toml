@@ -1,0 +1,13 @@
+name = "texturelocaleredirector-forge-1.7.1+mc1.20.1"
+filename = "texturelocaleredirector-forge-1.7.1+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9105/233/texturelocaleredirector-forge-1.7.1%2Bmc1.20.1.jar"
+hash-format = "sha1"
+hash = "85bc44a2dcbc60d20cb99994f5cd5feccff264bb"
+
+[update]
+[update.curseforge]
+file-id = 9105233
+project-id = 1323738

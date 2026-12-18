@@ -1,0 +1,13 @@
+name = "nowheel-2.1.1+1.20.1forge"
+filename = "nowheel-2.1.1+1.20.1forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8942/572/nowheel-2.1.1%2B1.20.1forge.jar"
+hash-format = "sha1"
+hash = "f94b655c8aad2f8c62c64e5bec3ba01742842e84"
+
+[update]
+[update.curseforge]
+file-id = 8942572
+project-id = 1544167

@@ -1,0 +1,13 @@
+name = "dcsharp-1.6.13-1.20.1-forge"
+filename = "dcsharp-1.6.13-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10326/721/dcsharp-1.6.13-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "593031c56d141c7ff80481e0aaa94cec184986da"
+
+[update]
+[update.curseforge]
+file-id = 10326721
+project-id = 1844189

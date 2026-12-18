@@ -1,0 +1,13 @@
+name = "entityjs-forge-0.7.5"
+filename = "entityjs-forge-0.7.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9021/961/entityjs-forge-0.7.5.jar"
+hash-format = "sha1"
+hash = "503eeda3a05c445400c9a8dc731785e9c4bce63c"
+
+[update]
+[update.curseforge]
+file-id = 9021961
+project-id = 967617

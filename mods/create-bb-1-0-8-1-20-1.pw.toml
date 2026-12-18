@@ -1,0 +1,13 @@
+name = "create_bb-1.0.8-1.20.1"
+filename = "create_bb-1.0.8-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8723/462/create_bb-1.0.8-1.20.1.jar"
+hash-format = "sha1"
+hash = "27c37c423a257cf0f59924b6a5562e5f6b0ddba7"
+
+[update]
+[update.curseforge]
+file-id = 8723462
+project-id = 1317252

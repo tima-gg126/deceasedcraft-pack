@@ -1,0 +1,13 @@
+name = "gbf-1.0.2"
+filename = "gbf-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8448/863/gbf-1.0.2.jar"
+hash-format = "sha1"
+hash = "abd3c369756db290c14bf8facbca212b1e960b97"
+
+[update]
+[update.curseforge]
+file-id = 8448863
+project-id = 1455983

@@ -1,0 +1,13 @@
+name = "item_scrapper_automation-1.0.1"
+filename = "item_scrapper_automation-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8821/835/item_scrapper_automation-1.0.1.jar"
+hash-format = "sha1"
+hash = "d48f4c6ee2422d199a752f8a963e81e395b7e4d1"
+
+[update]
+[update.curseforge]
+file-id = 8821835
+project-id = 1565840

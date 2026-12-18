@@ -1,0 +1,13 @@
+name = "TaCZ-Dual-Wield-MC1.20.1-Optimization-Forge-NeoForge"
+filename = "TaCZ-Dual-Wield-MC1.20.1-Optimization-Forge-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10009/973/TaCZ-Dual-Wield-MC1.20.1-Optimization-Forge-NeoForge.jar"
+hash-format = "sha1"
+hash = "d0aaae08aeaf1784619a04233274386a653c0715"
+
+[update]
+[update.curseforge]
+file-id = 10009973
+project-id = 1678777

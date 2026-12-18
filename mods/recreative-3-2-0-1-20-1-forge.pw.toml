@@ -1,0 +1,13 @@
+name = "recreative-3.2.0-1.20.1-forge"
+filename = "recreative-3.2.0-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9765/169/recreative-3.2.0-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "a7487baa464184b393f6f8d87453178479310834"
+
+[update]
+[update.curseforge]
+file-id = 9765169
+project-id = 1513300

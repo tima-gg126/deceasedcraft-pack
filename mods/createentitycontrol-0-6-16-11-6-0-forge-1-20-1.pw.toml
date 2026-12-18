@@ -1,0 +1,13 @@
+name = "CreateEntityControl-0.6.16.11-6.0-forge-1.20.1"
+filename = "CreateEntityControl-0.6.16.11-6.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9865/915/CreateEntityControl-0.6.16.11-6.0-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "572b2fdf9849ed5916b408cdf4cc227fa9ce808c"
+
+[update]
+[update.curseforge]
+file-id = 9865915
+project-id = 1256076

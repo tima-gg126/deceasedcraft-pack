@@ -1,0 +1,13 @@
+name = "Zombie Extreme 1.20.1 0.2.6.5"
+filename = "Zombie Extreme 1.20.1 0.2.6.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7014/500/Zombie%20Extreme%201.20.1%200.2.6.5.jar"
+hash-format = "sha1"
+hash = "564dad0f062f23756ec75b3f66cd7faa72a624bf"
+
+[update]
+[update.curseforge]
+file-id = 7014500
+project-id = 392809

@@ -1,0 +1,13 @@
+name = "DeceasedJEI_1.0"
+filename = "DeceasedJEI_1.0.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8099/643/DeceasedJEI_1.0.zip"
+hash-format = "sha1"
+hash = "41c512ad1ba109d4b09ec3caa98c883c1125be66"
+
+[update]
+[update.curseforge]
+file-id = 8099643
+project-id = 1542055

@@ -1,0 +1,13 @@
+name = "biomebeats-forge-1.20-2.1.1"
+filename = "biomebeats-forge-1.20-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8888/960/biomebeats-forge-1.20-2.1.1.jar"
+hash-format = "sha1"
+hash = "e16ac321d9d0cfa704bce68fa9d87148ec61d853"
+
+[update]
+[update.curseforge]
+file-id = 8888960
+project-id = 921811

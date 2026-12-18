@@ -1,0 +1,13 @@
+name = "fragmentum-5.5.0-1.20.1-forge-lite"
+filename = "fragmentum-5.5.0-1.20.1-forge-lite.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9938/77/fragmentum-5.5.0-1.20.1-forge-lite.jar"
+hash-format = "sha1"
+hash = "33dca3ebd61ec940324b242390e0eb9ab890ec83"
+
+[update]
+[update.curseforge]
+file-id = 9938077
+project-id = 1123970

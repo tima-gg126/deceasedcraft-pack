@@ -1,0 +1,13 @@
+name = "fastrecipesearch-1.20.1-26.8.4-forge"
+filename = "fastrecipesearch-1.20.1-26.8.4-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8737/25/fastrecipesearch-1.20.1-26.8.4-forge.jar"
+hash-format = "sha1"
+hash = "3a61263d84e0843901627569c62f79a258a58acd"
+
+[update]
+[update.curseforge]
+file-id = 8737025
+project-id = 1406509

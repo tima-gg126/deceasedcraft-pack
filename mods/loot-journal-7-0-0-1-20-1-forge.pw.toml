@@ -1,0 +1,13 @@
+name = "loot_journal-7.0.0-1.20.1-forge"
+filename = "loot_journal-7.0.0-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9938/458/loot_journal-7.0.0-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "186d90f00ead8def8cea2039061a2cee63395b32"
+
+[update]
+[update.curseforge]
+file-id = 9938458
+project-id = 700723

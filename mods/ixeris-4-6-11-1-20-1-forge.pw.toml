@@ -1,0 +1,13 @@
+name = "Ixeris-4.6.11-1.20.1-forge"
+filename = "Ixeris-4.6.11-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9381/66/Ixeris-4.6.11-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "a5d41e10dca66e01ca6fcf425b70762ff7f9475b"
+
+[update]
+[update.curseforge]
+file-id = 9381066
+project-id = 1285307

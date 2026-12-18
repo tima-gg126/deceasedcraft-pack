@@ -1,0 +1,13 @@
+name = "fastchunkgen-0.47-all"
+filename = "fastchunkgen-0.47-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9939/469/fastchunkgen-0.47-all.jar"
+hash-format = "sha1"
+hash = "6b86f76e46b983cd4fbf7ae7ba4b2346465a2f63"
+
+[update]
+[update.curseforge]
+file-id = 9939469
+project-id = 1628827

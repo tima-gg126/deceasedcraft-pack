@@ -1,0 +1,13 @@
+name = "dochi_rpg_maker-0.3.5-1.20.1-forge"
+filename = "dochi_rpg_maker-0.3.5-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10033/914/dochi_rpg_maker-0.3.5-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "060b92b561659d002944c5aa68896aa603246631"
+
+[update]
+[update.curseforge]
+file-id = 10033914
+project-id = 1575859

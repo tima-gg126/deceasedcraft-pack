@@ -1,0 +1,13 @@
+name = "iepowerpackfix-1.0.0"
+filename = "iepowerpackfix-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8463/105/iepowerpackfix-1.0.0.jar"
+hash-format = "sha1"
+hash = "43823a19a9af57444449ebd6fa46027b0427d112"
+
+[update]
+[update.curseforge]
+file-id = 8463105
+project-id = 1616250

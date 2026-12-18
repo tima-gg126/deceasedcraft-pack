@@ -1,0 +1,13 @@
+name = "opacbonusclaims-1.2.0-1.20.1"
+filename = "opacbonusclaims-1.2.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7270/19/opacbonusclaims-1.2.0-1.20.1.jar"
+hash-format = "sha1"
+hash = "e17142590bd61130bc7b179ea73a5f1e7cb8b779"
+
+[update]
+[update.curseforge]
+file-id = 7270019
+project-id = 1365663
