@@ -406,7 +406,7 @@ key_fancytrinkets.key.toggle8:key.keyboard.unknown
 key_Open configuration screen:key.keyboard.p
 key_Import Packs (Developers Only):key.keyboard.unknown
 key_key.ivvehiclealign.align:key.mouse.middle
-key_key.ivvehiclealign.auto_hover:key.keyboard.z
+key_key.ivvehiclealign.auto_hover:key.keyboard.k
 key_key.raws_visual_keybinder.open_screen:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_1:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_2:key.keyboard.unknown

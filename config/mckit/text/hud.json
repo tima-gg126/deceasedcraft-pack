@@ -1,0 +1,13 @@
+{
+"hud": {
+"Axe": "도끼",
+"Harvestable": "캘 수 있음",
+"Hoe": "괭이",
+"No tool": "도구 필요 없음",
+"Not harvestable": "캘 수 없음",
+"Pickaxe": "곡괭이",
+"Shears": "가위",
+"Shovel": "삽",
+"Sword": "검"
+}
+}

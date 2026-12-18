@@ -1,0 +1,34 @@
+{
+ "screens": [
+  "com.mrcrayfish.configured",
+  "org.violetmoon.zeta.client.config",
+  "org.violetmoon.quark.base.client.config",
+  "com.simibubi.create.foundation.config",
+  "net.createmod.catnip.config",
+  "me.shedaniel.clothconfig2",
+  "me.shedaniel.autoconfig",
+  "dev.isxander.yacl3",
+  "dev.shadowsoffire.placebo.config",
+  "com.natamus.collective_common_forge.config",
+  "net.tricube.CraftConfig.gui",
+  "dev.obscuria.fragmentum",
+  "dev.ftb.mods.ftblibrary.config.ui",
+  "me.fzzyhmstrs.fzzy_config.screen",
+  "traben.tconfig.gui",
+  "traben.entity_texture_features.config",
+  "fr.madu59.obe.client.config",
+  "com.faboslav.structurify.common.config.client.gui",
+  "net.mehvahdjukaar.moonlight.api.integration.configured",
+  "dlovin.inventoryhud.gui.config",
+  "net.diebuddies.physics.settings",
+  "mcjty.theoneprobe.config",
+  "immersive_aircraft.config",
+  "com.leclowndu93150.baguettelib.config",
+  "io.github.lgatodu47.screenshot_viewer.config"
+ ],
+ "texts": [
+  "com.mrcrayfish.catalogue",
+  "net.minecraftforge.client.gui.ModListScreen"
+ ],
+ "collect": false
+}
