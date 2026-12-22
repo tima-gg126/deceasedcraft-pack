@@ -259,7 +259,7 @@ key_key.tacz.refit.desc:key.keyboard.t:NONE
 key_key.tacz.open_config.desc:key.keyboard.unknown:NONE
 key_key.tacz.shoot.desc:key.mouse.left:NONE
 key_key.tacz_dual_wield.toggle_mode:key.keyboard.b:NONE
-key_key.tacz_dual_wield.quick_draw:key.keyboard.g:NONE
+key_key.tacz_dual_wield.quick_draw:key.keyboard.g:ALT
 key_key.tacz_dual_wield.offhand_fire_select:key.keyboard.j:NONE
 key_key.tacz_dual_wield.offhand_ammo_select:key.keyboard.u:NONE
 key_key.tacz_dual_wield.focus_aim:key.keyboard.v:NONE

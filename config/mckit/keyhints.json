@@ -1,0 +1,117 @@
+{
+ "columns": [
+  [
+   {
+    "rows": [
+     [
+      "key.inventory",
+      "인벤"
+     ],
+     [
+      "key.sophisticatedbackpacks.open_backpack",
+      "배낭"
+     ],
+     [
+      "key.ftbquests.quests",
+      "퀘스트"
+     ],
+     [
+      "gui.xaero_open_map",
+      "지도"
+     ],
+     [
+      "key.puffish_skills.open",
+      "기술"
+     ],
+     [
+      "key.legendarysurvivaloverhaul.body_health",
+      "몸 상태"
+     ]
+    ]
+   },
+   {
+    "rows": [
+     [
+      "key.chat",
+      "채팅"
+     ],
+     [
+      "key.push_to_talk",
+      "마이크"
+     ],
+     [
+      "key.mckit.emote",
+      "이모트"
+     ],
+     [
+      "key.pingwheel.ping_location",
+      "위치 표시"
+     ],
+     [
+      "key.playerlist",
+      "접속자"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "when": "item:tacz:modern_kinetic_gun",
+    "rows": [
+     [
+      "key.tacz.reload.desc",
+      "재장전"
+     ],
+     [
+      "key.tacz.fire_select.desc",
+      "사격 모드"
+     ],
+     [
+      "key.tacz.melee.desc",
+      "근접 공격"
+     ],
+     [
+      "key.tacz.refit.desc",
+      "총 개조"
+     ]
+    ]
+   },
+   {
+    "rows": [
+     [
+      "key.sprint",
+      "달리기"
+     ],
+     [
+      "key.sneak",
+      "웅크리기"
+     ],
+     [
+      "key.parcool.Crawl",
+      "엎드리기"
+     ],
+     [
+      "key.parcool.Dodge",
+      "구르기"
+     ]
+    ]
+   },
+   {
+    "rows": [
+     [
+      "key.carry.desc",
+      "들기 (+우클릭)"
+     ],
+     [
+      "key.handheldmoon.lamp_switch.desc",
+      "손전등"
+     ],
+     [
+      "key.swapOffhand",
+      "손 바꾸기"
+     ]
+    ]
+   }
+  ]
+ ]
+}

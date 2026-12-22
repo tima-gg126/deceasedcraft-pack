@@ -345,7 +345,7 @@ key_key.tacz.refit.desc:key.keyboard.t
 key_key.tacz.open_config.desc:key.keyboard.unknown
 key_key.tacz.shoot.desc:key.mouse.left
 key_key.tacz_dual_wield.toggle_mode:key.keyboard.unknown
-key_key.tacz_dual_wield.quick_draw:key.keyboard.unknown
+key_key.tacz_dual_wield.quick_draw:key.keyboard.g:ALT
 key_key.tacz_dual_wield.offhand_fire_select:key.keyboard.unknown
 key_key.tacz_dual_wield.offhand_ammo_select:key.keyboard.unknown
 key_key.tacz_dual_wield.focus_aim:key.keyboard.unknown
@@ -466,3 +466,8 @@ menuBackgroundBlurriness:5
 skipMultiplayerWarning:true
 joinedFirstServer:true
 onboardAccessibility:false
+key_key.emotecraft.debug:key.keyboard.unknown
+key_key.emotecraft.fastchoose:key.keyboard.unknown
+key_key.emotecraft.stop:key.keyboard.unknown
+key_key.mckit.emote:key.keyboard.g
+key_key.mckit.hints:key.keyboard.f4

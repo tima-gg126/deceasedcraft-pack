@@ -6,7 +6,7 @@ hash = "6909cda8802cc5388b2f8c1556841281b57176b75f9757ce72db22bb55b40556"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "6d2c1834f43b8b7873ddc97be67cdc41737fdf6f68f299f159572145bab36a33"
+hash = "47bd4fa09ef700543c6390e693e0afc60c30a082de553f151d22fab3581459a8"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
@@ -19,6 +19,18 @@ hash = "2c8a5a124aa0f962d668a9c5bea9d4773df828ee4509bc1692d79d22589541a2"
 [[files]]
 file = "config/jei/jei-mod-id-format.ini"
 hash = "d698291ac62a57ff69e7362a2cc41572525729cf464637ea7f59738774efb8ad"
+
+[[files]]
+file = "config/mckit/emotes.json"
+hash = "01e7b333773c9070592214cd2c69f4d377e5c8b6e1067c7c1ec6391a7948bf0c"
+
+[[files]]
+file = "config/mckit/keyhints.json"
+hash = "1f9fba979f32c182dfac69559ec9568f3e23826856ec8c292bc94b9b97139b2c"
+
+[[files]]
+file = "config/mckit/parts.txt"
+hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
 
 [[files]]
 file = "config/mckit/text.json"
@@ -38,7 +50,7 @@ hash = "e27995c0fe114001590cb0211a38f6d41a8adada6c276024177a4f4d1f6bd671"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "ac8f6ab35310006028ef069fad92c88957ca8de330160bb76d9c2fdbf89e0d89"
+hash = "f9bc958495c3dff7ba39cc9eb0d865b17ea19125ef4817796a6a6f6416a4eb0d"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -67,7 +79,7 @@ preserve = true
 
 [[files]]
 file = "deceased-version.txt"
-hash = "998f6b887ed7a6ef44e84210d0237b715bed42ea7254f48dc418afec0a484103"
+hash = "d915cc95d6ca8f47ae297713ed46d4e5c5d99ddd29fc3c61e263bdf305f2b5b0"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -647,6 +659,11 @@ metafile = true
 [[files]]
 file = "mods/emberlens-mc1-20-1-1-8-12.pw.toml"
 hash = "074b140bf0ce5dde25513efd02cc0c6047beb37d191cabc187f0a1949d5ec458"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "820c05e30bad804bcb2cd055e6f580991cf0a72f8088da127157febbef64f8f6"
 metafile = true
 
 [[files]]
@@ -1280,8 +1297,8 @@ hash = "7ca58e509c5798520e84cffbd8a4a6d629c811e16656761eea2d9055b73fa21a"
 metafile = true
 
 [[files]]
-file = "mods/mckit-0.7.10.jar"
-hash = "5b8262faef6b4711857b4dbd6e42f62fbeda1295f7d6e12d3531bc8bb5610311"
+file = "mods/mckit-0.8.0.jar"
+hash = "d7bb7db731a5fe66952f5ddff966dfc67d6da761d7ca8a97400e2fe67d790185"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2130,7 +2147,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7af08da11de3e85d2a068d4e5ad5ea1d8a49933df5870151805dbac70f211601"
+hash = "a3b3be3a3e56521408d880c3c72bfedbeb01549eab8cd106a3cb3569587c7958"
 preserve = true
 
 [[files]]
@@ -2145,7 +2162,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "1ec7cfd7ed09c156bd4b6bce905763650bf999f774ff452de224ec9be1a58258"
+hash = "f3ab65c85d95e42b0e0e349743dc05979017a3e5f96b68f1a93d10585a4e8513"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

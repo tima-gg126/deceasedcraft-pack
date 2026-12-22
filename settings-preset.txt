@@ -1,4 +1,4 @@
-id=keys-standard-2+e316f790+packs-82dfec78+opts-c69f793a+shader-1+voice-1
+id=keys-standard-2+6c827f0d+packs-82dfec78+opts-c69f793a+shader-1+voice-1
 [options.txt]
 guiScale:2
 resourcePacks:["serilum_mod_translations","vanilla","tacz_resources","mod_resources","Moonlight Mods Dynamic Assets","fabric","generated/fragmentum_layer","file/§6No Enchant Glint 1.20.1.zip","file/Better Spiders.zip","file/Itsme64's no potion particles [1.5.1].zip","eatinganimations_compat","file/Create Immersive Aircrafts Resource Pack 1.20.1 - 3.0.zip","file/DeceasedBackpack.zip","file/DeceasedCompass.zip","file/DeceasedRS.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","builtin/create_repair_asset_overrides","hordes-config","file/Zombie Extreme Sound Fix.zip","file/§eEatingAnimationsMoreCompat1.20-26.x.zip","file/ER2BR.zip","file/Fresh Pipez.zip","file/DeceasedJEI_1.0.zip","file/DeceasedGUI_1.3.zip","file/TZP_1.20.1_2.7.zip","file/LAP_1.20.1_0.7CSM.zip","file/Deceasedcraft-Screen-Tweak-v2.zip","file/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip","file/DeceasedCraft-Chinese-Translation-Resource-for-5.11beta.zip","file/DeceasedCraft-Korean.zip"]
@@ -6,9 +6,14 @@ incompatibleResourcePacks:[]
 key_gui.xaero_minimap_settings:key.keyboard.unknown
 key_key.carry.desc:key.keyboard.c
 key_key.chat:key.keyboard.enter
+key_key.emotecraft.debug:key.keyboard.unknown
+key_key.emotecraft.fastchoose:key.keyboard.unknown
+key_key.emotecraft.stop:key.keyboard.unknown
 key_key.incontrol.debug_mob:key.keyboard.unknown
 key_key.inventory:key.keyboard.tab
 key_key.ivvehiclealign.auto_hover:key.keyboard.k
+key_key.mckit.emote:key.keyboard.g
+key_key.mckit.hints:key.keyboard.f4
 key_key.parcool.Crawl:key.keyboard.z
 key_key.parcool.FastRun:key.keyboard.left.shift
 key_key.parcool.HideInBlock:key.keyboard.unknown
@@ -20,6 +25,7 @@ key_key.starcatcher.expand_tournament:key.keyboard.semicolon
 key_key.tacz.fire_select.desc:key.keyboard.e
 key_key.tacz.inspect.desc:key.keyboard.i
 key_key.tacz.refit.desc:key.keyboard.t
+key_key.tacz_dual_wield.quick_draw:key.keyboard.g:ALT
 key_key.voice_chat_group:key.keyboard.unknown
 key_quark.keybind.change_hotbar:key.keyboard.unknown
 key_weaponthrow.throw:key.keyboard.y
