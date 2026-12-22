@@ -2,6 +2,8 @@
 # Hides non-performance pages and options from the Sodium settings screen (for modpack makers)
 modpackMode = false
 
+# [Claude 2026-12-21] HolyMoly lesson: exclusive fullscreen (F11) is not captured by Discord screen share. F11 = borderless
+# window over the monitor instead (REPLACE), 1px taller so drivers do not turn it back into exclusive fullscreen.
 [fullscreen]
   # Fullscreen and borderless window behavior
   # Window mode applied at boot and by the fullscreen option
@@ -9,11 +11,11 @@ modpackMode = false
   mode = "WINDOWED"
 
   # Adds 1px to the borderless window height, avoiding driver-level exclusive fullscreen optimizations
-  disableBorderlessOptimizations = false
+  disableBorderlessOptimizations = true
 
   # Which window modes the F11 key cycles through
   # Accepted values are: [ATTACH, REPLACE, OFF]
-  attachModeF11 = "ATTACH"
+  attachModeF11 = "REPLACE"
 
 [fpsDisplay]
   # FPS and system details overlay

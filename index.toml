@@ -2,7 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/chloride-client.toml"
-hash = "ac906b1be837a26dd5945cccbc40867deb546956bcf0b8ee1253c14ad8765c75"
+hash = "6909cda8802cc5388b2f8c1556841281b57176b75f9757ce72db22bb55b40556"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "6d2c1834f43b8b7873ddc97be67cdc41737fdf6f68f299f159572145bab36a33"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
@@ -13,12 +17,16 @@ file = "config/fancymenu/customization/title_screen_layout.txt"
 hash = "2c8a5a124aa0f962d668a9c5bea9d4773df828ee4509bc1692d79d22589541a2"
 
 [[files]]
+file = "config/jei/jei-mod-id-format.ini"
+hash = "d698291ac62a57ff69e7362a2cc41572525729cf464637ea7f59738774efb8ad"
+
+[[files]]
 file = "config/mckit/text.json"
-hash = "235d10f029024a40a69eb4e46ef82b337f476355e30680bba0cd1f4cae6d5dae"
+hash = "45fb2f182c737a2dafe3a516fce10cbec786ead944945b62f8c4c3c745a09428"
 
 [[files]]
 file = "config/mckit/text/hud.json"
-hash = "1dcf9709d4e3438a979f604e05dece0aed5b37328b5faa9c4177bde5cc4fbaa7"
+hash = "517bc59d6106f275de98219429fd09f04a4bfe79df470c80ac4827a989bca3bc"
 
 [[files]]
 file = "config/mckit/text/mods.json"
@@ -30,7 +38,7 @@ hash = "e27995c0fe114001590cb0211a38f6d41a8adada6c276024177a4f4d1f6bd671"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "34ff52ecccebe7aa1534eeeac6912d4b89dac6b9285dc35294a1505a6e9e34a5"
+hash = "ac8f6ab35310006028ef069fad92c88957ca8de330160bb76d9c2fdbf89e0d89"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -41,8 +49,16 @@ file = "config/mckit/voice.json"
 hash = "fa16119800ed4a9d3541fa29a131e268affa9619284abf52bb21b1bd6a5729f1"
 
 [[files]]
+file = "config/quark-common.toml"
+hash = "2766ebcb47c06bdbaf855556c0142119ac8573048bbf0a841c71e5c3332e6d9e"
+
+[[files]]
 file = "config/sodiumextras-client.toml"
 hash = "3f9588bfcc6f058ed8865f800fac8f92eda86b8af75fd735b4dd67bc70ecea89"
+
+[[files]]
+file = "config/theoneprobe-client.toml"
+hash = "4f071b146dde667aca736e38f717e982209ef4d7f6b099a5ef21af45e031818a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
@@ -51,7 +67,7 @@ preserve = true
 
 [[files]]
 file = "deceased-version.txt"
-hash = "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
+hash = "998f6b887ed7a6ef44e84210d0237b715bed42ea7254f48dc418afec0a484103"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1264,8 +1280,8 @@ hash = "7ca58e509c5798520e84cffbd8a4a6d629c811e16656761eea2d9055b73fa21a"
 metafile = true
 
 [[files]]
-file = "mods/mckit-0.7.0.jar"
-hash = "db624e2190c83a8c145d88c4f0a21250f2dfeb29b5bdca98b1f870c01770da90"
+file = "mods/mckit-0.7.10.jar"
+hash = "5b8262faef6b4711857b4dbd6e42f62fbeda1295f7d6e12d3531bc8bb5610311"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2114,7 +2130,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "69a525985611612a86fa693b89b22f5f4276ad5de17074e3c92be1f9af9506f1"
+hash = "7af08da11de3e85d2a068d4e5ad5ea1d8a49933df5870151805dbac70f211601"
 preserve = true
 
 [[files]]
@@ -2129,7 +2145,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "96e6ecb23d003b785ac6d0cfaebfc40e0c447f0735af6b185ef2327576781808"
+hash = "1ec7cfd7ed09c156bd4b6bce905763650bf999f774ff452de224ec9be1a58258"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

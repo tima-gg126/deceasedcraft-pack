@@ -30,5 +30,6 @@
   "com.mrcrayfish.catalogue",
   "net.minecraftforge.client.gui.ModListScreen"
  ],
- "collect": false
+ "collect": false,
+ "collect_all": false
 }
