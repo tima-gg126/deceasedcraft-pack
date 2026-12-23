@@ -1,0 +1,296 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Ford_shop",
+  "title": "Ford's Garage",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money",
+  "currencyItem": "apocalypsenow:money",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "iron_ingot",
+      "item": "minecraft:iron_ingot",
+      "count": 1,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ingot_lead",
+      "item": "immersiveengineering:ingot_lead",
+      "count": 1,
+      "price": 16,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "copper_ingot",
+      "item": "minecraft:copper_ingot",
+      "count": 1,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ingot_nickel",
+      "item": "immersiveengineering:ingot_nickel",
+      "count": 1,
+      "price": 16,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "zinc_ingot",
+      "item": "create:zinc_ingot",
+      "count": 1,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "andesite_alloy",
+      "item": "create:andesite_alloy",
+      "count": 12,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "brass_ingot",
+      "item": "create:brass_ingot",
+      "count": 1,
+      "price": 15,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ingot_aluminum",
+      "item": "immersiveengineering:ingot_aluminum",
+      "count": 1,
+      "price": 2,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "ingot_steel",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 1,
+      "price": 3,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "quartz",
+      "item": "minecraft:quartz",
+      "count": 1,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "mtsofficialpack_screws",
+      "item": "mts:mtsofficialpack.screws",
+      "count": 16,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "recoil_spring",
+      "item": "createbigcannons:recoil_spring",
+      "count": 2,
+      "price": 1,
+      "stock": 12,
+      "action": "",
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "amount": 12,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "mtsofficialpack_wheelmedium",
+      "item": "mts:mtsofficialpack.wheelmedium",
+      "count": 1,
+      "price": 6,
+      "stock": 12,
+      "action": "",
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "amount": 12,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "mtsofficialpack_wheellarge",
+      "item": "mts:mtsofficialpack.wheellarge",
+      "count": 1,
+      "price": 8,
+      "stock": 12,
+      "action": "",
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "amount": 12,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "gasoline_bucket",
+      "item": "createdieselgenerators:gasoline_bucket",
+      "count": 1,
+      "price": 2,
+      "stock": 10,
+      "action": "",
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "amount": 10,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "mtsofficialpack_enginemercedesm102",
+      "item": "mts:mtsofficialpack.enginemercedesm102",
+      "count": 1,
+      "price": 24,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "oamp_engineescargoti6",
+      "item": "mts:oamp.engineescargoti6",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    }
+  ],
+  "sellItems": [],
+  "restockTimeMode": "real_ticks"
+}

@@ -1,0 +1,296 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Dr.Tyberghein_shop",
+  "title": "Dr. Tyberghein's Shop",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money",
+  "currencyItem": "apocalypsenow:money",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "cloth",
+      "item": "apocalypsenow:cloth",
+      "count": 6,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "cold_string",
+      "item": "legendarysurvivaloverhaul:cold_string",
+      "count": 1,
+      "price": 3,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "warm_string",
+      "item": "legendarysurvivaloverhaul:warm_string",
+      "count": 1,
+      "price": 3,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "blaze_rod",
+      "item": "minecraft:blaze_rod",
+      "count": 1,
+      "price": 32,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "healing_herbs",
+      "item": "legendarysurvivaloverhaul:healing_herbs",
+      "count": 1,
+      "price": 6,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "bandage",
+      "item": "legendarysurvivaloverhaul:bandage",
+      "count": 1,
+      "price": 10,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "tonic",
+      "item": "legendarysurvivaloverhaul:tonic",
+      "count": 1,
+      "price": 16,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "medkit",
+      "item": "legendarysurvivaloverhaul:medkit",
+      "count": 1,
+      "price": 32,
+      "stock": 16,
+      "action": "",
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "morphine",
+      "item": "legendarysurvivaloverhaul:morphine",
+      "count": 1,
+      "price": 16,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "heart_container",
+      "item": "legendarysurvivaloverhaul:heart_container",
+      "count": 1,
+      "price": 16,
+      "stock": 5,
+      "action": "",
+      "maxStock": 5,
+      "restock": {
+        "enabled": true,
+        "amount": 5,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "heat_resistance_ring",
+      "item": "legendarysurvivaloverhaul:heat_resistance_ring",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "cold_resistance_ring",
+      "item": "legendarysurvivaloverhaul:cold_resistance_ring",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "sun_fern_seeds",
+      "item": "legendarysurvivaloverhaul:sun_fern_seeds",
+      "count": 1,
+      "price": 8,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "ice_fern_seeds",
+      "item": "legendarysurvivaloverhaul:ice_fern_seeds",
+      "count": 1,
+      "price": 8,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "basic_armor_component",
+      "item": "deceasedcraft:basic_armor_component",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "basic_armor_component_blueprint",
+      "item": "deceasedcraft:basic_armor_component_blueprint",
+      "count": 1,
+      "price": 16,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    }
+  ],
+  "sellItems": []
+}

@@ -4,12 +4,12 @@
    {
     "rows": [
      [
-      "key.inventory",
-      "인벤"
-     ],
-     [
       "key.sophisticatedbackpacks.open_backpack",
       "배낭"
+     ],
+     [
+      "key.inventory",
+      "인벤"
      ],
      [
       "key.ftbquests.quests",
@@ -56,6 +56,140 @@
   ],
   [
    {
+    "when": "vehicle:car",
+    "rows": [
+     [
+      "mts:CAR_GAS",
+      "출발·가속"
+     ],
+     [
+      "mts:CAR_BRAKE",
+      "멈춤·후진"
+     ],
+     [
+      "mts:CAR_TURN_L CAR_TURN_R",
+      "방향"
+     ],
+     [
+      "mts:CAR_SHIFT_U CAR_SHIFT_D",
+      "기어 (수동 차)"
+     ],
+     [
+      "mts:CAR_PARK",
+      "주차 브레이크"
+     ],
+     [
+      "key.sneak",
+      "내리기"
+     ]
+    ]
+   },
+   {
+    "when": "vehicle:car",
+    "rows": [
+     [
+      "mts:CAR_LIGHTS",
+      "전조등"
+     ],
+     [
+      "mts:CAR_HORN",
+      "경적"
+     ],
+     [
+      "mts:CAR_PANEL",
+      "계기 패널"
+     ],
+     [
+      "mts:CAR_CHANGEVIEW",
+      "시점"
+     ]
+    ]
+   },
+   {
+    "when": "vehicle:aircraft",
+    "rows": [
+     [
+      "mts:AIRCRAFT_THROTTLE_U AIRCRAFT_THROTTLE_D",
+      "출력"
+     ],
+     [
+      "mts:AIRCRAFT_PITCH_U AIRCRAFT_PITCH_D",
+      "기수"
+     ],
+     [
+      "mts:AIRCRAFT_ROLL_L AIRCRAFT_ROLL_R",
+      "기울기"
+     ],
+     [
+      "mts:AIRCRAFT_YAW_L AIRCRAFT_YAW_R",
+      "방향"
+     ],
+     [
+      "mts:AIRCRAFT_FLAPS_U AIRCRAFT_FLAPS_D",
+      "플랩"
+     ],
+     [
+      "mts:AIRCRAFT_BRAKE",
+      "브레이크"
+     ],
+     [
+      "key.sneak",
+      "내리기"
+     ]
+    ]
+   },
+   {
+    "when": "vehicle:aircraft",
+    "rows": [
+     [
+      "mts:AIRCRAFT_PANEL",
+      "계기 패널"
+     ],
+     [
+      "mts:AIRCRAFT_ARCADE",
+      "쉬운 조종"
+     ],
+     [
+      "mts:AIRCRAFT_CHANGEVIEW",
+      "시점"
+     ]
+    ]
+   },
+   {
+    "when": "vehicle:airship",
+    "rows": [
+     [
+      "mts:AIRSHIP_FORWARD AIRSHIP_BRAKE",
+      "전진·멈춤"
+     ],
+     [
+      "mts:AIRSHIP_TURN_L AIRSHIP_TURN_R",
+      "방향"
+     ],
+     [
+      "mts:AIRSHIP_HEIGHT_U AIRSHIP_HEIGHT_D",
+      "높이"
+     ],
+     [
+      "mts:AIRSHIP_PANEL",
+      "계기 패널"
+     ],
+     [
+      "key.sneak",
+      "내리기"
+     ]
+    ]
+   },
+   {
+    "when": "vehicle:passenger",
+    "rows": [
+     [
+      "key.sneak",
+      "내리기"
+     ]
+    ]
+   },
+   {
     "when": "item:tacz:modern_kinetic_gun",
     "rows": [
      [
@@ -94,7 +228,8 @@
       "key.parcool.Dodge",
       "구르기"
      ]
-    ]
+    ],
+    "when": "!vehicle:"
    },
    {
     "rows": [
@@ -110,7 +245,8 @@
       "key.swapOffhand",
       "손 바꾸기"
      ]
-    ]
+    ],
+    "when": "!vehicle:"
    }
   ]
  ]

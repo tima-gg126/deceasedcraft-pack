@@ -1,0 +1,274 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "GrampsBartley_shop",
+  "title": "Gramps's Shop",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:beer",
+  "currencyItem": "apocalypsenow:beer",
+  "currencyType": "item",
+  "currencyId": "",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "ammo",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 1,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:9mm\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_2",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 1,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:45acp\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_3",
+      "item": "tacz:ammo",
+      "count": 2,
+      "price": 1,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:2,tag:{AmmoId:\"tacz:12g\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_4",
+      "item": "tacz:ammo",
+      "count": 2,
+      "price": 1,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:2,tag:{AmmoId:\"tacz:357mag\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "cream_cracker",
+      "item": "apocalypsenow:cream_cracker",
+      "count": 2,
+      "price": 1,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "item_14",
+      "item": "apocalypsenow:cereal",
+      "count": 1,
+      "price": 8,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "plaster",
+      "item": "legendarysurvivaloverhaul:plaster",
+      "count": 2,
+      "price": 2,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "bandage",
+      "item": "legendarysurvivaloverhaul:bandage",
+      "count": 1,
+      "price": 6,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "potion",
+      "item": "minecraft:potion",
+      "count": 1,
+      "price": 5,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 16
+      },
+      "nbt": "{id:\"minecraft:potion\",Count:1,tag:{Potion:\"minecraft:healing\"}}",
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "purified_water_bottle",
+      "item": "legendarysurvivaloverhaul:purified_water_bottle",
+      "count": 2,
+      "price": 1,
+      "stock": 64,
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 64
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "gunpowder",
+      "item": "minecraft:gunpowder",
+      "count": 1,
+      "price": 1,
+      "stock": 128,
+      "maxStock": 128,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 128
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ingot_lead",
+      "item": "immersiveengineering:ingot_lead",
+      "count": 1,
+      "price": 1,
+      "stock": 128,
+      "maxStock": 128,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 128
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "pistol_assembly_parts",
+      "item": "deceasedcraft:pistol_assembly_parts",
+      "count": 1,
+      "price": 2,
+      "stock": 12,
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 12
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "pistol_assembly_parts_blueprint",
+      "item": "deceasedcraft:pistol_assembly_parts_blueprint",
+      "count": 1,
+      "price": 4,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 4
+      },
+      "action": "",
+      "currencyType": "inherit"
+    }
+  ],
+  "sellItems": []
+}

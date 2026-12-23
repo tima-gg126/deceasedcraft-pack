@@ -1,0 +1,403 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Charlie_shop",
+  "title": "Charlie's Shop",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money",
+  "currencyItem": "apocalypsenow:money",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "ammo",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 15,
+      "name": "9mm Ammo",
+      "nameTranslationKey": false,
+      "stock": -1,
+      "action": "",
+      "description": "Original Charlie trader item. Original trader output: 15x tacz:ammo tacz:9mm. Original trader price: 15x apocalypsenow:money.",
+      "descriptionTranslationKey": false,
+      "nbt": "{id:\"tacz:ammo\",Count:15,tag:{AmmoId:\"tacz:9mm\"}}",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ammo_3",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 15,
+      "stock": -1,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:15,tag:{AmmoId:\"tacz:45acp\"}}",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ammo_2",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 15,
+      "stock": 40,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:5,tag:{AmmoId:\"tacz:12g\"}}",
+      "maxStock": 40,
+      "restock": {
+        "enabled": true,
+        "amount": 40,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ammo_4",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 15,
+      "stock": 40,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:5,tag:{AmmoId:\"tacz:357mag\"}}",
+      "maxStock": 40,
+      "restock": {
+        "enabled": true,
+        "amount": 40,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ammo_5",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 15,
+      "stock": 40,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:5,tag:{AmmoId:\"tacz:50ae\"}}",
+      "maxStock": 40,
+      "restock": {
+        "enabled": true,
+        "amount": 40,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ammo_6",
+      "item": "tacz:ammo",
+      "count": 10,
+      "price": 15,
+      "stock": 60,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:556x45\"}}",
+      "maxStock": 60,
+      "restock": {
+        "enabled": true,
+        "amount": 60,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_7",
+      "item": "tacz:ammo",
+      "count": 10,
+      "price": 15,
+      "stock": 60,
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:762x39\"}}",
+      "maxStock": 60,
+      "restock": {
+        "enabled": true,
+        "amount": 60,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_20",
+      "item": "tacz:ammo",
+      "count": 10,
+      "price": 10,
+      "stock": 60,
+      "maxStock": 60,
+      "restock": {
+        "enabled": true,
+        "amount": 60,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:58x42\"}}",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "geiger_counter",
+      "item": "hazardous:geiger_counter",
+      "count": 1,
+      "price": 10,
+      "stock": 6,
+      "action": "",
+      "maxStock": 6,
+      "restock": {
+        "enabled": true,
+        "amount": 6,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "item_19",
+      "item": "hazardous:dosimeter",
+      "count": 1,
+      "price": 10,
+      "stock": 6,
+      "maxStock": 6,
+      "restock": {
+        "enabled": true,
+        "amount": 6,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "intermediate_armor_component",
+      "item": "deceasedcraft:intermediate_armor_component",
+      "count": 1,
+      "price": 20,
+      "stock": 16,
+      "action": "",
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 20,
+      "name": "Sasg 12",
+      "nameTranslationKey": false,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:7,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"gz:sasg_12\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_2",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 12,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:4,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"bf1:obrez\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_3",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 20,
+      "name": "Spr15hb",
+      "nameTranslationKey": false,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:15,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:spr15hb\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_4",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 12,
+      "name": "Timeless50",
+      "nameTranslationKey": false,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:8,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:timeless50\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_5",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 32,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:8,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"rebel:hsp\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:highvaluemoneyblock"
+    },
+    {
+      "productId": "modern_kinetic_gun_6",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 12,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:40,HasBulletInBarrel:1,Damage:0,GunFireMode:\"AUTO\",GunId:\"bf1:vp1915\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_7",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 12,
+      "stock": 2,
+      "action": "",
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:80,HasBulletInBarrel:1,Damage:0,GunFireMode:\"AUTO\",GunId:\"bf1:smg0818\"}}",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "item_21",
+      "item": "deceasedcraft:rifle_assembly_parts",
+      "count": 1,
+      "price": 10,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "gas_mask_blueprint",
+      "item": "deceasedcraft:gas_mask_blueprint",
+      "count": 1,
+      "price": 24,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "rifle_assembly_parts_blueprint",
+      "item": "deceasedcraft:rifle_assembly_parts_blueprint",
+      "count": 1,
+      "price": 48,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money_block"
+    }
+  ],
+  "sellItems": []
+}

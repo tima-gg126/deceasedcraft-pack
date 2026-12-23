@@ -1,110 +1,525 @@
 {
-  "_": "[Claude 2026-12-10] DeceasedCraft look: charcoal + amber (same colours as the launcher). Read by mc-kit (KitTheme in game, ui/theme_pack.py for the art).",
-  "buttons": true,
-  "tooltips": true,
-  "colors": {
-    "button_edge": "#3a3836",
-    "button_edge_hover": "#7a5a30",
-    "button_top": "#2a2a2e",
-    "button_bottom": "#1e1e22",
-    "button_top_hover": "#3a3128",
-    "button_bottom_hover": "#2a231c",
-    "text": "#d6d0c4",
-    "text_hover": "#ffe8c4",
-    "text_off": "#6c6a66",
-    "accent": "#ffa032",
-    "tooltip_bg": "#f0121215",
-    "tooltip_border_top": "#c0ffa032",
-    "tooltip_border_bottom": "#50ffa032"
-  },
-  "label": "#d6d0c4",
-  "label_screens": [
-    "net.minecraft.client.gui.screens.inventory."
+ "_": "[Claude 2026-12-10] DeceasedCraft look: charcoal + amber (same colours as the launcher). Read by mc-kit (KitTheme in game, ui/theme_pack.py for the art).",
+ "buttons": true,
+ "tooltips": true,
+ "colors": {
+  "button_edge": "#3a3836",
+  "button_edge_hover": "#7a5a30",
+  "button_top": "#2a2a2e",
+  "button_bottom": "#1e1e22",
+  "button_top_hover": "#3a3128",
+  "button_bottom_hover": "#2a231c",
+  "text": "#d6d0c4",
+  "text_hover": "#ffe8c4",
+  "text_off": "#6c6a66",
+  "accent": "#ffa032",
+  "tooltip_bg": "#f0121215",
+  "tooltip_border_top": "#c0ffa032",
+  "tooltip_border_bottom": "#50ffa032"
+ },
+ "label": "#d6d0c4",
+ "label_tag": "#1e1708",
+ "label_tag_screens": [
+  "CraftingScreen",
+  "FurnaceScreen",
+  "BlastFurnaceScreen",
+  "SmokerScreen",
+  "AnvilScreen",
+  "SmithingScreen",
+  "GrindstoneScreen",
+  "StonecutterScreen",
+  "LoomScreen",
+  "BrewingStandScreen",
+  "HopperScreen",
+  "DispenserScreen",
+  "ContainerScreen",
+  "ShulkerBoxScreen",
+  "InventoryScreen",
+  "CreativeModeInventoryScreen"
+ ],
+ "label_screens": [
+  "net.minecraft.client.gui.screens.inventory.",
+  "com.illusivesoulworks.diet.client.screen.",
+  "lv.id.bonne.animalpen.client.screens.",
+  "net.satisfy.bakery.client.gui.BakingStation",
+  "net.satisfy.bakery.client.gui.CraftingBowl",
+  "com.mrcrayfish.furniture.client.gui.screen.inventory.FreezerScreen",
+  "com.mrcrayfish.furniture.client.gui.screen.inventory.PostBoxScreen",
+  "com.mrcrayfish.furniture.client.gui.screen.MailBoxSettingsScreen",
+  "dev.tr3ymix.cfm_wap.client.gui.screen.",
+  "io.github.mortuusars.chalk.client.gui.",
+  "de.maxhenkel.corpse.gui.",
+  "tv.mapper.embellishcraft.furniture.client.gui.",
+  "io.github.mortuusars.exposure.gui.screen.",
+  "com.mcjty.fancytrinkets.modules.xpcrafter.client.",
+  "vectorwing.farmersdelight.client.gui.",
+  "sfiomn.legendarysurvivaloverhaul.client.screens.CoolerScreen",
+  "sfiomn.legendarysurvivaloverhaul.client.screens.HeaterScreen",
+  "net.subthy.plushie_buddies.",
+  "net.mcreator.protectionpixel.client.gui.",
+  "org.violetmoon.quark.content.automation.client.screen.",
+  "org.violetmoon.quark.addons.oddities.client.screen.",
+  "bogdan.refueled.client.gui.",
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.",
+  "net.geforcemods.securitycraft.screen.",
+  "net.micaxs.slotmachine.screen.",
+  "com.wdiscute.starcatcher.rod.",
+  "com.jaquadro.minecraft.storagedrawers.client.gui.",
+  "net.rybastefek.vanillamusicdiscs.screen.",
+  "net.satisfy.vinery.client.gui.ApplePress",
+  "net.satisfy.vinery.client.gui.Basket",
+  "de.maxhenkel.voicechat.gui.",
+  "com.wdiscute.sellingbin.",
+  "com.supermartijn642.trashcans.screen.",
+  "zombie_extreme.client.gui.BirdsnestGUI",
+  "zombie_extreme.client.gui.CupboardGUI",
+  "com.Harbinger.Spore.Screens.CabinetScreen",
+  "com.tynoxs.buildersdelight.content.gui.screens.",
+  "immersive_aircraft.client.gui.VehicleScreen",
+  "com.ffsupver.securityCraftBlockExtend.screen.",
+  "io.github.bonsaistudi0s.crittersandcompanions.client.gui.",
+  "dev.latvian.mods.itemfilters.gui.",
+  "net.mcreator.undeadrevamp.client.gui.BlackpetalblockScreen",
+  "com.supermartijn642.wormhole.",
+  "com.Harbinger.Spore.Screens.ContainerScreen",
+  "noppes.npcs.client.gui.player."
+ ],
+ "pack": "theme-pack.zip",
+ "pack_ramp": [
+  [
+   0,
+   "#060607"
   ],
-  "pack": "theme-pack.zip",
-  "pack_ramp": [
-    [
-      0,
-      "#060607"
-    ],
-    [
-      40,
-      "#0d0d0f"
-    ],
-    [
-      70,
-      "#151517"
-    ],
-    [
-      110,
-      "#1d1d20"
-    ],
-    [
-      160,
-      "#2a292c"
-    ],
-    [
-      205,
-      "#3a3836"
-    ],
-    [
-      255,
-      "#6e6050"
-    ]
+  [
+   40,
+   "#0d0d0f"
   ],
-  "pack_files": [
-    "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
-    "assets/legendarytabs/textures/gui/tab_menu_buttons.png",
-    "assets/trashslot/textures/gui/slot.png",
-    "assets/jei/textures/jei/atlas/gui/button_disabled.png",
-    "assets/jei/textures/jei/atlas/gui/button_enabled.png",
-    "assets/jei/textures/jei/atlas/gui/button_highlight.png",
-    "assets/jei/textures/jei/atlas/gui/button_pressed.png",
-    "assets/jei/textures/jei/atlas/gui/button_pressed_highlight.png",
-    "assets/jei/textures/jei/atlas/gui/search_background.png"
+  [
+   70,
+   "#151517"
   ],
-  "canvas": {
-    "_": "[Claude 2026-12-13] our windows (KitCanvas) in the same charcoal + amber as buttons and the launcher",
-    "panel_top": "#f71c1b1d",
-    "panel_bottom": "#f7121213",
-    "edge": "#ff34312e",
-    "header_top": "#ff2e2a26",
-    "header_bottom": "#ff221f1c",
-    "inset": "#ff111012",
-    "inset_edge": "#ff282522",
-    "row": "#ff1c1b1c",
-    "row_edge": "#ff302d2a",
-    "row_hover": "#ff262320",
-    "row_selected": "#ff2f2a24",
-    "row_hover_edge": "#ff6e6050",
-    "row_selected_edge": "#ffc8883c",
-    "text": "#ffc8c2b6",
-    "text_hi": "#ffeee6d8",
-    "text_row": "#ffd6d0c4",
-    "text_dim": "#ff8a8378",
-    "stat": "#ffb0a99c",
-    "accent": "#ffe89a3c",
-    "red": "#ffd88a7a",
-    "green": "#ff9fd08a",
-    "button_top": "#ff2a2a2e",
-    "button_bottom": "#ff1e1e22",
-    "button_edge": "#ff3a3836",
-    "button_top_hover": "#ff3a3128",
-    "button_bottom_hover": "#ff2a231c",
-    "button_edge_hover": "#ff7a5a30",
-    "button_off_top": "#ff1c1c20",
-    "button_off_bottom": "#ff17171a",
-    "button_off_edge": "#ff2a2a2e",
-    "button_text": "#ffd6d0c4",
-    "button_text_hover": "#ffffe8c4",
-    "button_text_off": "#ff6c6a66",
-    "key": "#ff3a3633",
-    "key_hover": "#ff52473a",
-    "key_text": "#ffece4d6",
-    "bar_off": "#ff4a4642",
-    "tint": "#5a4630",
-    "tint_line": "#c89a60",
-    "frame": "#e8c8a0",
-    "art": "#e0c098"
-  }
+  [
+   110,
+   "#1d1d20"
+  ],
+  [
+   160,
+   "#2a292c"
+  ],
+  [
+   205,
+   "#3a3836"
+  ],
+  [
+   255,
+   "#6e6050"
+  ]
+ ],
+ "pack_files": [
+  "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+  "assets/minecraft/textures/gui/demo_background.png",
+  "assets/animal_pen/textures/gui/config_screen.png",
+  "assets/cfm/textures/gui/container/freezer.png",
+  "assets/cfm/textures/gui/container/post_box.png",
+  "assets/cfm/textures/gui/mail_box_settings.png",
+  "assets/cfm_wap/textures/gui/container/circuit_breaker.png",
+  "assets/chalk/textures/gui/chalk_box.png",
+  "assets/corpse/textures/gui/gui_corpse.png",
+  "assets/corpse/textures/gui/gui_death_history.png",
+  "assets/corpse/textures/gui/inventory_corpse.png",
+  "assets/embellishcraft/textures/gui/crate.png",
+  "assets/exposure/textures/gui/camera_attachments.png",
+  "assets/exposure/textures/gui/lightroom.png",
+  "assets/fancytrinkets/textures/gui/experience_crafter.png",
+  "assets/farmersdelight/textures/gui/cooking_pot.png",
+  "assets/bakery/textures/gui/baking_station.png",
+  "assets/bakery/textures/gui/crafting_bowl.png",
+  "assets/vinery/textures/gui/apple_press_gui.png",
+  "assets/vinery/textures/gui/basket.png",
+  "assets/plushie_buddies/textures/gui/container/workbench.png",
+  "assets/protection_pixel/textures/screens/chestgui.png",
+  "assets/protection_pixel/textures/screens/complete.png",
+  "assets/protection_pixel/textures/screens/footgui.png",
+  "assets/protection_pixel/textures/screens/headgui.png",
+  "assets/protection_pixel/textures/screens/inventury.png",
+  "assets/protection_pixel/textures/screens/leggui.png",
+  "assets/protection_pixel/textures/screens/platerepair.png",
+  "assets/protection_pixel/textures/screens/platerepair2.png",
+  "assets/protection_pixel/textures/screens/reactor.png",
+  "assets/protection_pixel/textures/screens/reactor3.png",
+  "assets/protection_pixel/textures/screens/zong.png",
+  "assets/quark/textures/gui/container/crafter.png",
+  "assets/quark/textures/gui/container/feeding_trough.png",
+  "assets/refueled/textures/gui/gas_station_gui.png",
+  "assets/refueled/textures/gui/road_marker_gui.png",
+  "assets/refueled/textures/gui/truck_gui.png",
+  "assets/refueled/textures/gui/vehicle_gui.png",
+  "assets/refurbished_furniture/textures/gui/container/electricity_generator.png",
+  "assets/refurbished_furniture/textures/gui/container/freezer.png",
+  "assets/refurbished_furniture/textures/gui/container/microwave.png",
+  "assets/refurbished_furniture/textures/gui/container/post_box.png",
+  "assets/refurbished_furniture/textures/gui/container/recycle_bin.png",
+  "assets/refurbished_furniture/textures/gui/container/stove.png",
+  "assets/refurbished_furniture/textures/gui/container/workbench.png",
+  "assets/selling_bin/textures/gui/selling_bin/selling_bin_background.png",
+  "assets/slotmachinemod/textures/gui/slot_machine_admin_gui.png",
+  "assets/slotmachinemod/textures/gui/slot_machine_gui.png",
+  "assets/slotmachinemod/textures/gui/slot_machine_owner_storage_gui.png",
+  "assets/slotmachinemod/textures/gui/slot_machine_owner_ui_main.png",
+  "assets/starcatcher/textures/gui/rod_screen.png",
+  "assets/storagedrawers/textures/gui/drawers_1.png",
+  "assets/storagedrawers/textures/gui/drawers_2.png",
+  "assets/storagedrawers/textures/gui/drawers_4.png",
+  "assets/storagedrawers/textures/gui/drawers_comp.png",
+  "assets/storagedrawers/textures/gui/drawers_comp_2.png",
+  "assets/storagedrawers/textures/gui/framing.png",
+  "assets/vanillamusicdiscs/textures/gui/music_discs_table_gui.png",
+  "assets/voicechat/textures/gui/gui_audio_devices.png",
+  "assets/voicechat/textures/gui/gui_create_group.png",
+  "assets/voicechat/textures/gui/gui_enter_password.png",
+  "assets/voicechat/textures/gui/gui_group.png",
+  "assets/voicechat/textures/gui/gui_join_group.png",
+  "assets/voicechat/textures/gui/gui_voicechat.png",
+  "assets/voicechat/textures/gui/gui_voicechat_settings.png",
+  "assets/voicechat/textures/gui/gui_volumes.png",
+  "assets/zombie_extreme/textures/screens/birdsnest_gui.png",
+  "assets/zombie_extreme/textures/screens/cupboard_gui.png",
+  "assets/securitycraft/textures/gui/container/alarm.png",
+  "assets/securitycraft/textures/gui/container/alarm_options.png",
+  "assets/securitycraft/textures/gui/container/blank.png",
+  "assets/securitycraft/textures/gui/container/block_change_detector.png",
+  "assets/securitycraft/textures/gui/container/block_pocket_manager.png",
+  "assets/securitycraft/textures/gui/container/block_pocket_manager_confirm.png",
+  "assets/securitycraft/textures/gui/container/block_pocket_manager_storage.png",
+  "assets/securitycraft/textures/gui/container/briefcase_inventory.png",
+  "assets/securitycraft/textures/gui/container/check_passcode.png",
+  "assets/securitycraft/textures/gui/container/color_chooser.png",
+  "assets/securitycraft/textures/gui/container/customize0.png",
+  "assets/securitycraft/textures/gui/container/customize1.png",
+  "assets/securitycraft/textures/gui/container/customize2.png",
+  "assets/securitycraft/textures/gui/container/customize3.png",
+  "assets/securitycraft/textures/gui/container/customize4.png",
+  "assets/securitycraft/textures/gui/container/customize5.png",
+  "assets/securitycraft/textures/gui/container/customize6.png",
+  "assets/securitycraft/textures/gui/container/edit_module.png",
+  "assets/securitycraft/textures/gui/container/inventory_scanner_enhanced_gui.png",
+  "assets/securitycraft/textures/gui/container/inventory_scanner_gui.png",
+  "assets/securitycraft/textures/gui/container/keycard_holder.png",
+  "assets/securitycraft/textures/gui/container/keycard_reader.png",
+  "assets/securitycraft/textures/gui/container/laser_block.png",
+  "assets/securitycraft/textures/gui/container/mrat.png",
+  "assets/securitycraft/textures/gui/container/projector.png",
+  "assets/securitycraft/textures/gui/container/secure_redstone_interface.png",
+  "assets/securitycraft/textures/gui/container/secure_trading_station.png",
+  "assets/securitycraft/textures/gui/container/secure_trading_station_owner.png",
+  "assets/securitycraft/textures/gui/container/secure_trading_station_owner_storage.png",
+  "assets/securitycraft/textures/gui/container/secure_trading_station_storage.png",
+  "assets/securitycraft/textures/gui/container/sentry_icons.png",
+  "assets/securitycraft/textures/gui/container/single_lens.png",
+  "assets/securitycraft/textures/gui/container/sonic_security_system.png",
+  "assets/securitycraft/textures/gui/container/srat.png",
+  "assets/securitycraft/textures/gui/container/state_selector.png",
+  "assets/securitycraft/textures/gui/container/trophy_system.png",
+  "assets/securitycraft/textures/gui/container/universal_block_reinforcer.png",
+  "assets/trashcans/textures/energy_screen.png",
+  "assets/trashcans/textures/item_screen.png",
+  "assets/trashcans/textures/liquid_screen.png",
+  "assets/trashcans/textures/ultimate_screen.png",
+  "assets/legendarytabs/textures/gui/tab_menu_buttons.png",
+  "assets/trashslot/textures/gui/slot.png",
+  "assets/attributeslib/textures/gui/attributes_gui.png",
+  "assets/jei/textures/jei/atlas/gui/button_disabled.png",
+  "assets/jei/textures/jei/atlas/gui/button_enabled.png",
+  "assets/jei/textures/jei/atlas/gui/button_highlight.png",
+  "assets/jei/textures/jei/atlas/gui/button_pressed.png",
+  "assets/jei/textures/jei/atlas/gui/button_pressed_highlight.png",
+  "assets/jei/textures/jei/atlas/gui/search_background.png",
+  "assets/quark/textures/gui/crate.png",
+  "assets/quark/textures/misc/backpack_gui.png",
+  "assets/refurbished_furniture/textures/gui/container/door_mat.png",
+  "assets/exposure/textures/gui/item_rename.png",
+  "assets/spore/textures/gui/cabinet_gui.png",
+  "assets/buildersdelight/textures/gui/chisel_gui.png",
+  "assets/buildersdelight/textures/gui/chisel_gui_jei.png",
+  "assets/immersive_aircraft/textures/gui/container/inventory.png",
+  "assets/securitycraft_block_extend/textures/gui/chained_universal_block_reinforcer.png",
+  "assets/crittersandcompanions/textures/gui/roly_poly_chest.png",
+  "assets/itemfilters/textures/gui/filter.png",
+  "assets/undead_revamp2/textures/screens/blackpetalblock.png",
+  "assets/wormhole/textures/gui/background.png",
+  "assets/wormhole/textures/gui/select_target_screen/background.png",
+  "assets/wormhole/textures/gui/select_target_screen/background_with_device.png",
+  "assets/wormhole/textures/gui/select_target_screen/device_background.png",
+  "assets/supermartijn642corelib/textures/gui/buttons.png",
+  "assets/supermartijn642corelib/textures/gui/background.png",
+  "assets/supermartijn642corelib/textures/gui/scrollbar_background.png",
+  "assets/supermartijn642corelib/textures/gui/scroller.png",
+  "assets/supermartijn642corelib/textures/gui/slot.png",
+  "assets/spore/textures/gui/bio_haz_gui.png",
+  "assets/refurbished_furniture/textures/gui/jei.png",
+  "assets/refurbished_furniture/textures/gui/jei2.png",
+  "assets/mts/textures/guis/inventory.png",
+  "assets/mts/textures/guis/fuelpump.png",
+  "assets/mts/textures/guis/furnace.png",
+  "assets/mtsofficialpack/textures/guis/inventory_crateblue.png",
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_brown.png",
+  "assets/mtsofficialpack/textures/guis/inventory_crategreen.png",
+  "assets/mtsofficialpack/textures/guis/inventory_bellcrate.png",
+  "assets/mtsofficialpack/textures/guis/inventory_cratewhite.png",
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_green.png",
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_gray.png",
+  "assets/mtsofficialpack/textures/guis/inventory_glovebox.png",
+  "assets/mtsofficialpack/textures/guis/inventory_cratered.png",
+  "assets/mtsofficialpack/textures/guis/inventory_crateblank.png",
+  "assets/exposure/textures/gui/jei/photograph_printing.png",
+  "assets/hordes/textures/gui/jei/cure_list.png",
+  "assets/customnpcs/textures/gui/arrowbuttons.png",
+  "assets/customnpcs/textures/gui/bankchest.png",
+  "assets/customnpcs/textures/gui/bgfilled.png",
+  "assets/customnpcs/textures/gui/carpentry.png",
+  "assets/customnpcs/textures/gui/companion.png",
+  "assets/customnpcs/textures/gui/companioninv.png",
+  "assets/customnpcs/textures/gui/companion_empty.png",
+  "assets/customnpcs/textures/gui/components.png",
+  "assets/customnpcs/textures/gui/extrasmallbg.png",
+  "assets/customnpcs/textures/gui/follower.png",
+  "assets/customnpcs/textures/gui/followerhire.png",
+  "assets/customnpcs/textures/gui/info.png",
+  "assets/customnpcs/textures/gui/inventorymenu.png",
+  "assets/customnpcs/textures/gui/largebg.png",
+  "assets/customnpcs/textures/gui/menubg.png",
+  "assets/customnpcs/textures/gui/menusidebutton.png",
+  "assets/customnpcs/textures/gui/menutopbutton.png",
+  "assets/customnpcs/textures/gui/questreward.png",
+  "assets/customnpcs/textures/gui/recipes.png",
+  "assets/customnpcs/textures/gui/scroll.png",
+  "assets/customnpcs/textures/gui/slot.png",
+  "assets/customnpcs/textures/gui/smallbg.png",
+  "assets/customnpcs/textures/gui/standardbg.png",
+  "assets/customnpcs/textures/gui/tabs.png",
+  "assets/customnpcs/textures/gui/talent.png",
+  "assets/customnpcs/textures/gui/trader.png",
+  "assets/customnpcs/textures/gui/tradingblock.png"
+ ],
+ "pack_fix": {
+  "assets/selling_bin/textures/gui/selling_bin/selling_bin_background.png": [
+   {
+    "box": [
+     0,
+     0,
+     176,
+     80
+    ],
+    "keep": true
+   },
+   {
+    "box": [
+     176,
+     0,
+     256,
+     256
+    ],
+    "keep": true
+   }
+  ],
+  "assets/slotmachinemod/textures/gui/slot_machine_gui.png": [
+   {
+    "box": [
+     58,
+     28,
+     114,
+     57
+    ],
+    "keep": true
+   }
+  ],
+  "assets/attributeslib/textures/gui/attributes_gui.png": [
+   {
+    "box": [
+     131,
+     0,
+     141,
+     20
+    ],
+    "keep": true
+   },
+   {
+    "box": [
+     133,
+     22,
+     139,
+     28
+    ],
+    "light": 150,
+    "color": "#ffa032"
+   },
+   {
+    "box": [
+     133,
+     42,
+     139,
+     48
+    ],
+    "light": 150,
+    "color": "#ffb85c"
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_crateblue.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_brown.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_crategreen.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_bellcrate.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_cratewhite.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_green.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_ammocrate_gray.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_glovebox.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_cratered.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ],
+  "assets/mtsofficialpack/textures/guis/inventory_crateblank.png": [
+   {
+    "box": [
+     0,
+     0,
+     216,
+     125
+    ],
+    "keep": true
+   }
+  ]
+ },
+ "canvas": {
+  "_": "[Claude 2026-12-13] our windows (KitCanvas) in the same charcoal + amber as buttons and the launcher",
+  "panel_top": "#f71c1b1d",
+  "panel_bottom": "#f7121213",
+  "edge": "#ff34312e",
+  "header_top": "#ff2e2a26",
+  "header_bottom": "#ff221f1c",
+  "inset": "#ff111012",
+  "inset_edge": "#ff282522",
+  "row": "#ff1c1b1c",
+  "row_edge": "#ff302d2a",
+  "row_hover": "#ff262320",
+  "row_selected": "#ff2f2a24",
+  "row_hover_edge": "#ff6e6050",
+  "row_selected_edge": "#ffc8883c",
+  "text": "#ffc8c2b6",
+  "text_hi": "#ffeee6d8",
+  "text_row": "#ffd6d0c4",
+  "text_dim": "#ff8a8378",
+  "stat": "#ffb0a99c",
+  "accent": "#ffe89a3c",
+  "red": "#ffd88a7a",
+  "green": "#ff9fd08a",
+  "button_top": "#ff2a2a2e",
+  "button_bottom": "#ff1e1e22",
+  "button_edge": "#ff3a3836",
+  "button_top_hover": "#ff3a3128",
+  "button_bottom_hover": "#ff2a231c",
+  "button_edge_hover": "#ff7a5a30",
+  "button_off_top": "#ff1c1c20",
+  "button_off_bottom": "#ff17171a",
+  "button_off_edge": "#ff2a2a2e",
+  "button_text": "#ffd6d0c4",
+  "button_text_hover": "#ffffe8c4",
+  "button_text_off": "#ff6c6a66",
+  "key": "#ff3a3633",
+  "key_hover": "#ff52473a",
+  "key_text": "#ffece4d6",
+  "bar_off": "#ff4a4642",
+  "tint": "#5a4630",
+  "tint_line": "#c89a60",
+  "frame": "#e8c8a0",
+  "art": "#e0c098"
+ },
+ "label_hide_screens": [
+  "com.Harbinger.Spore.Screens.ContainerScreen"
+ ]
 }

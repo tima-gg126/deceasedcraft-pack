@@ -1,0 +1,218 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Dr.Alto",
+  "title": "Alto's Stash",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money_block",
+  "currencyItem": "apocalypsenow:money_block",
+  "currencyType": "item",
+  "currencyId": "",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "item_1",
+      "item": "refinedstorage:64k_storage_part",
+      "count": 1,
+      "price": 32,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_2",
+      "item": "refinedstorage:4096k_fluid_storage_part",
+      "count": 1,
+      "price": 32,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_3",
+      "item": "refinedstorage:network_receiver",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:highvaluemoneyblock"
+    },
+    {
+      "productId": "item_4",
+      "item": "refinedstorage:network_transmitter",
+      "count": 1,
+      "price": 32,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:highvaluemoneyblock"
+    },
+    {
+      "productId": "item_5",
+      "item": "refinedstorage:network_card",
+      "count": 1,
+      "price": 6,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_6",
+      "item": "refinedstorage:security_card",
+      "count": 1,
+      "price": 6,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "amount": 16,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_7",
+      "item": "refinedstorage:speed_upgrade",
+      "count": 1,
+      "price": 24,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_8",
+      "item": "refinedstorage:range_upgrade",
+      "count": 1,
+      "price": 24,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_9",
+      "item": "refinedstorage:crafting_upgrade",
+      "count": 1,
+      "price": 24,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "item_10",
+      "item": "refinedstorage:stack_upgrade",
+      "count": 1,
+      "price": 24,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 1,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "deceasedcraft:x_factor",
+      "count": 1,
+      "price": 12,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 1,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "",
+      "productId": "item_11",
+      "currencyType": "item",
+      "currencyItem": "spore:biomass"
+    }
+  ],
+  "sellItems": []
+}

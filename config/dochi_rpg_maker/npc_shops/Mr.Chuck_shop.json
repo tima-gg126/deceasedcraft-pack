@@ -1,0 +1,328 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Mr.Chuck_shop",
+  "title": "Mr. Chuck's Shop",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money",
+  "currencyItem": "apocalypsenow:money",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "cabbage_rolls",
+      "item": "farmersdelight:cabbage_rolls",
+      "count": 1,
+      "price": 3,
+      "stock": 12,
+      "action": "",
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "amount": 12,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "dumplings",
+      "item": "farmersdelight:dumplings",
+      "count": 1,
+      "price": 4,
+      "stock": 12,
+      "action": "",
+      "maxStock": 12,
+      "restock": {
+        "enabled": true,
+        "amount": 12,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "mutton_wrap",
+      "item": "farmersdelight:mutton_wrap",
+      "count": 1,
+      "price": 5,
+      "stock": 10,
+      "action": "",
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "amount": 10,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "stuffed_potato",
+      "item": "farmersdelight:stuffed_potato",
+      "count": 1,
+      "price": 5,
+      "stock": 10,
+      "action": "",
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "amount": 10,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "bacon_sandwich",
+      "item": "farmersdelight:bacon_sandwich",
+      "count": 1,
+      "price": 6,
+      "stock": 10,
+      "action": "",
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "amount": 10,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "hamburger",
+      "item": "farmersdelight:hamburger",
+      "count": 1,
+      "price": 6,
+      "stock": 10,
+      "action": "",
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "amount": 10,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "fish_stew",
+      "item": "farmersdelight:fish_stew",
+      "count": 1,
+      "price": 8,
+      "stock": 6,
+      "action": "",
+      "maxStock": 6,
+      "restock": {
+        "enabled": true,
+        "amount": 6,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "beef_stew",
+      "item": "farmersdelight:beef_stew",
+      "count": 1,
+      "price": 8,
+      "stock": 6,
+      "action": "",
+      "maxStock": 6,
+      "restock": {
+        "enabled": true,
+        "amount": 6,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "chicken_soup",
+      "item": "farmersdelight:chicken_soup",
+      "count": 1,
+      "price": 8,
+      "stock": 6,
+      "action": "",
+      "maxStock": 6,
+      "restock": {
+        "enabled": true,
+        "amount": 6,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "fried_rice",
+      "item": "farmersdelight:fried_rice",
+      "count": 1,
+      "price": 8,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "ratatouille",
+      "item": "farmersdelight:ratatouille",
+      "count": 1,
+      "price": 8,
+      "stock": 4,
+      "action": "",
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "amount": 4,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "steak_and_potatoes",
+      "item": "farmersdelight:steak_and_potatoes",
+      "count": 1,
+      "price": 10,
+      "stock": 2,
+      "action": "",
+      "maxStock": 2,
+      "restock": {
+        "enabled": true,
+        "amount": 2,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "melon_seeds",
+      "item": "minecraft:melon_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "beetroot_seeds",
+      "item": "minecraft:beetroot_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "cabbage_seeds",
+      "item": "farmersdelight:cabbage_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "tomato_seeds",
+      "item": "farmersdelight:tomato_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "pumpkin_seeds",
+      "item": "minecraft:pumpkin_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    },
+    {
+      "productId": "oat_seeds",
+      "item": "bakery:oat_seeds",
+      "count": 1,
+      "price": 12,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0,
+        "nextGameTime": 0
+      },
+      "currencyItem": "apocalypsenow:money"
+    }
+  ],
+  "sellItems": []
+}

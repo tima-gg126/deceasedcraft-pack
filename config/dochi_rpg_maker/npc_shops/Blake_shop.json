@@ -1,0 +1,295 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Blake_shop",
+  "title": "npc.deceasedcraft.blake.shop",
+  "titleTranslationKey": true,
+  "currency": "apocalypsenow:money_block",
+  "currencyItem": "apocalypsenow:money_block",
+  "currencyType": "item",
+  "currencyId": "",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "cable",
+      "item": "refinedstorage:cable",
+      "count": 2,
+      "price": 2,
+      "stock": 64,
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 64
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "constructor",
+      "item": "refinedstorage:constructor",
+      "count": 1,
+      "price": 4,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "destructor",
+      "item": "refinedstorage:destructor",
+      "count": 1,
+      "price": 4,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "importer",
+      "item": "refinedstorage:importer",
+      "count": 1,
+      "price": 4,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "1k_storage_part",
+      "item": "refinedstorage:1k_storage_part",
+      "count": 1,
+      "price": 6,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "4k_storage_part",
+      "item": "refinedstorage:4k_storage_part",
+      "count": 1,
+      "price": 8,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 16
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "storage_housing",
+      "item": "refinedstorage:storage_housing",
+      "count": 1,
+      "price": 2,
+      "stock": 32,
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 32
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "machine_casing",
+      "item": "refinedstorage:machine_casing",
+      "count": 1,
+      "price": 1,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "controller",
+      "item": "refinedstorage:controller",
+      "count": 1,
+      "price": 4,
+      "stock": 16,
+      "maxStock": 16,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 16
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "disk_manipulator",
+      "item": "refinedstorage:disk_manipulator",
+      "count": 1,
+      "price": 4,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "disk_drive",
+      "item": "refinedstorage:disk_drive",
+      "count": 1,
+      "price": 4,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "crafting_grid",
+      "item": "refinedstorage:crafting_grid",
+      "count": 1,
+      "price": 4,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "wireless_crafting_grid",
+      "item": "refinedstorageaddons:wireless_crafting_grid",
+      "count": 1,
+      "price": 2,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "relay",
+      "item": "refinedstorage:relay",
+      "count": 1,
+      "price": 6,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "wireless_transmitter",
+      "item": "refinedstorage:wireless_transmitter",
+      "count": 1,
+      "price": 2,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "exporter",
+      "item": "refinedstorage:exporter",
+      "count": 1,
+      "price": 4,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    }
+  ],
+  "sellItems": []
+}

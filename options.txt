@@ -209,7 +209,7 @@ key_keybind.scene1:key.keyboard.keypad.1
 key_keybind.scene2:key.keyboard.keypad.2
 key_keybind.scene3:key.keyboard.keypad.3
 key_keybind.scenereset:key.keyboard.keypad.0
-key_keybind.questlog:key.keyboard.l
+key_keybind.questlog:key.keyboard.unknown
 key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.patpat_forge_port.pat:key.mouse.4
 key_chloride.zoom:key.keyboard.unknown
@@ -307,7 +307,7 @@ key_key.immersive_aircraft.fallback_control_pull:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown
 key_key.immersive_aircraft.fallback_use:key.keyboard.unknown
 key_key.immersive_aircraft.dismount:key.keyboard.r
-key_key.immersive_aircraft.boost:key.keyboard.b
+key_key.immersive_aircraft.boost:key.keyboard.v
 key_gui.xaero_open_map:key.keyboard.m
 key_gui.xaero_open_settings:key.keyboard.right.bracket
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown
@@ -344,7 +344,7 @@ key_key.tacz.interact.desc:key.keyboard.f
 key_key.tacz.refit.desc:key.keyboard.t
 key_key.tacz.open_config.desc:key.keyboard.unknown
 key_key.tacz.shoot.desc:key.mouse.left
-key_key.tacz_dual_wield.toggle_mode:key.keyboard.unknown
+key_key.tacz_dual_wield.toggle_mode:key.keyboard.b:ALT
 key_key.tacz_dual_wield.quick_draw:key.keyboard.g:ALT
 key_key.tacz_dual_wield.offhand_fire_select:key.keyboard.unknown
 key_key.tacz_dual_wield.offhand_ammo_select:key.keyboard.unknown

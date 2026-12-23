@@ -1,0 +1,27 @@
+{
+ "_": "[Claude 2026-12-23] NPC shop messages the server sends in English (mc-kit KitChat): $n as it is, @n = item name",
+ "patterns": {
+  "^\\[system\\] received (.+) x(\\d+)\\.$": "@1 $2개를 받았습니다.",
+  "^\\[system\\] sold (.+?) x(\\d+)\\.(.*)$": "@1 $2개를 팔았습니다.",
+  "^\\[system\\] need (.+) x(\\d+)\\.$": "@1 $2개가 필요합니다.",
+  "^\\[system\\] item is out of stock\\.$": "다 팔린 물건입니다. 잠시 뒤 다시 들어옵니다.",
+  "^\\[system\\] inventory is full\\. Payment and stock were restored\\.$": "인벤토리가 가득 차서 사지 못했습니다. 돈은 돌려받았습니다.",
+  "^\\[system\\] inventory is full\\.$": "인벤토리가 가득 찼습니다.",
+  "^\\[system\\] unknown shop item\\.$": "이제 팔지 않는 물건입니다.",
+  "^\\[system\\] this shop does not sell items\\.$": "이 상점은 물건을 팔지 않습니다.",
+  "^\\[system\\] this shop does not buy items\\.$": "이 상점은 물건을 사지 않습니다.",
+  "^\\[system\\] no sell price for this item\\.$": "이 물건은 팔 수 없습니다.",
+  "^\\[system\\] cannot receive the full sale payout; inventory is full\\.$": "인벤토리가 가득 차서 돈을 받을 수 없습니다.",
+  "^\\[system\\] cannot receive the sale payout; balance limit reached\\.$": "돈을 더 가질 수 없어 팔지 못했습니다.",
+  "^\\[system\\] this NPC has no NPC shop\\.$": "이 인물은 물건을 팔지 않습니다.",
+  "^\\[system\\] shop JSON not found: .*$": "상점을 열지 못했습니다. 관리자에게 알려 주세요.",
+  "^((?:§.)*)\\[Drop Box Incoming\\]$": "$1[보급 상자가 오고 있습니다]",
+  "^((?:§.)*)\\[Go to an open filed\\]$": "$1[탁 트인 곳으로 나가세요]",
+  "^(?:§.)*\\[Ping-Wheel\\] (?:§.)*Must be in a (?:team or )?channel to ping location[\\s\\S]*$": "§e파티에 들어가야 위치를 표시할 수 있습니다.",
+  "^(?:§.)*\\[Ping-Wheel\\] (?:§.)*Unable to send ping[\\s\\S]*$": "§c위치 표시를 보내지 못했습니다.",
+  "^Current fuel (\\d+)/(\\d+)$": "남은 연료 $1/$2",
+  "^(.+) has gone idle$": "$1 님이 자리를 비웠습니다.",
+  "^(.+) is no longer idle$": "$1 님이 돌아왔습니다.",
+  "^Your voice chat client version is not compatible[\\s\\S]*$": "§c음성 채팅 버전이 서버와 다릅니다. 런처로 다시 실행해 주세요."
+ }
+}

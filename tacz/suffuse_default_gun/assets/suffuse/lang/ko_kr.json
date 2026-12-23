@@ -153,5 +153,8 @@
  "suffuse.attachment.scope_qlu11s.desc": "QLU-11 저격 유탄 발사기 전용 조준경입니다.",
  "suffuse.attachment.m7_silencer.desc": "SIG XM7 전용 소음기입니다",
  "suffuse.attachment.rm277_silencer.desc": "RM277 전용 소음기입니다.",
- "suffuse.gun.rm277.desc": "General Dynamics가 NGSW 사업에 내놓은 불펍식 소총\n혁신적인 폴리머 탄피 탄약을 썼지만\n끝내 허점 많은 SIG Sauer의 제안에 밀렸습니다."
+ "suffuse.gun.rm277.desc": "General Dynamics가 NGSW 사업에 내놓은 불펍식 소총\n혁신적인 폴리머 탄피 탄약을 썼지만\n끝내 허점 많은 SIG Sauer의 제안에 밀렸습니다.",
+ "suffuse.attachment.grip_m203.name": "M203 수직 손잡이",
+ "suffuse.attachment.grip_m203.desc": "유탄 발사기에 맞춘 전용 손잡이",
+ "suffuse.attachment.laser_an_peq_2a": "§5AN/PEQ-2 전술 레이저"
 }

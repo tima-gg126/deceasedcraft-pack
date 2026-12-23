@@ -1,16 +1,72 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/advancementplaques-common.toml"
+hash = "4a0b6779c5e94145fe5497ee266e358e5167655051750dac24e168aef8019fa6"
+
+[[files]]
 file = "config/chloride-client.toml"
 hash = "6909cda8802cc5388b2f8c1556841281b57176b75f9757ce72db22bb55b40556"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "47bd4fa09ef700543c6390e693e0afc60c30a082de553f151d22fab3581459a8"
+hash = "19a14322c4b7425f26e1944c5abfc83e4495d433a860a84f257d71756101cc51"
+
+[[files]]
+file = "config/dochi_rpg_maker/gui/dc_shop_gui.json"
+hash = "bc4eb976e6381d959840e2971773e0cf8cdff8ec926603fe00b289b0eb48f2c2"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Blake_shop.json"
+hash = "d9586f0aa43dde3e9387f95510d7306a1ff2345d3513a94b8d3257251073d3e4"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Charlie_shop.json"
+hash = "e1630c6e7c8a80fddb833d63ea11c9347e735fe276c20428fcdde416c39c02a0"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Dr.Alto.json"
+hash = "490afd326729f82b3cab213bff367fed5af79550602c4818e52ce53b04e81829"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Dr.Tyberghein_shop.json"
+hash = "59530256225d9f938a7407281981afc473574a5831c88c846d30e494697a01f4"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/EmilyCarter_shop.json"
+hash = "bf8cf36bb2d5f191d25d01dbb2847969bd3babf16c87010fb23e5957b93c9fdd"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Ford_shop.json"
+hash = "d8add9a5882bb84a32924f2679a83be39b4f4b0ee4e1412745c7cf1cbf78bb77"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/GrampsBartley_shop.json"
+hash = "f92fe896f63d2656149f0db98fb1e74b47f5a27acf43863b895f19ae2051e84b"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Jackson_shop.json"
+hash = "05e3455d0333f704d534f6d6167577a609289fb119f06138cc446af30cbddc12"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/JohnMaroon_shop.json"
+hash = "2fb8ab16c3ff9558fc70a5c15a57eaa4321da253f36b9b77c066af8a8c0d64eb"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Mr.Chuck_shop.json"
+hash = "1949d114799eef8b536b71635ab514c65f73cc7f7fead8fc5864f6c6c6a878a3"
+
+[[files]]
+file = "config/dochi_rpg_maker/npc_shops/Piko.json"
+hash = "b07ea6185cce7a573ba2d8ef6622fe72ba57a191ba3ab7d5ac1ab5d93b5ccc71"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
 hash = "ad7c7f056c7d421330ddf01f0f389de75608cba84984f8dc14a148899fea275d"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen_layout.txt"
+hash = "cb7d4a5dec9c60b47ec7c3b3e9f78696f8a52d6f4099ea771c05d76d92b788c8"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -21,12 +77,16 @@ file = "config/jei/jei-mod-id-format.ini"
 hash = "d698291ac62a57ff69e7362a2cc41572525729cf464637ea7f59738774efb8ad"
 
 [[files]]
+file = "config/mckit/chat.json"
+hash = "29f3bccfbfd2926ad5a312e476ede4299fdf5490e6261b5f2eb04b915718c306"
+
+[[files]]
 file = "config/mckit/emotes.json"
 hash = "01e7b333773c9070592214cd2c69f4d377e5c8b6e1067c7c1ec6391a7948bf0c"
 
 [[files]]
 file = "config/mckit/keyhints.json"
-hash = "1f9fba979f32c182dfac69559ec9568f3e23826856ec8c292bc94b9b97139b2c"
+hash = "725275e0ad83dbf3cf9caf8d0dfdceeea0c4d2b947b86c124509f47c3bfffd78"
 
 [[files]]
 file = "config/mckit/parts.txt"
@@ -34,11 +94,11 @@ hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
 
 [[files]]
 file = "config/mckit/text.json"
-hash = "45fb2f182c737a2dafe3a516fce10cbec786ead944945b62f8c4c3c745a09428"
+hash = "25697783535770a6482edebc3bcf0194a1568d2041823d5c83fc8df8da119173"
 
 [[files]]
 file = "config/mckit/text/hud.json"
-hash = "517bc59d6106f275de98219429fd09f04a4bfe79df470c80ac4827a989bca3bc"
+hash = "39e5c19bdcb9c01a1d4d2edf3fd2167a58ce150ae869bd81f6acb83b3f33ee09"
 
 [[files]]
 file = "config/mckit/text/mods.json"
@@ -46,27 +106,59 @@ hash = "f6c38e8e0646aa6ac23a31c0802f098476c675173f9534318b2fe2c1361c922b"
 
 [[files]]
 file = "config/mckit/text/settings.json"
-hash = "e27995c0fe114001590cb0211a38f6d41a8adada6c276024177a4f4d1f6bd671"
+hash = "7d373efbe3e165b6a56a5846d67518d481a7d66c52e3da7de6b23e403d80d9f9"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "f9bc958495c3dff7ba39cc9eb0d865b17ea19125ef4817796a6a6f6416a4eb0d"
+hash = "3183f422ba8ee743c9992388157d75ed3f75130b2cb1f04b45b9e53c56cb7c72"
 
 [[files]]
 file = "config/mckit/theme.json"
-hash = "9795762927839b90621076b5a9c1c0795ac92ca0cd794997ccb8830fc7dff802"
+hash = "b79fb6939c58c862dc70e2328f13d2f1aefb3616507974e3051bbfb688364607"
+
+[[files]]
+file = "config/mckit/vehicles.json"
+hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 
 [[files]]
 file = "config/mckit/voice.json"
 hash = "fa16119800ed4a9d3541fa29a131e268affa9619284abf52bb21b1bd6a5729f1"
 
 [[files]]
+file = "config/mts/lang/belroftmotors/ko_kr.json"
+hash = "1220e713e34c2b5fcec4b6fbd58466317b3931e9cc5798ac82eef70dbd0df4fc"
+
+[[files]]
+file = "config/mts/lang/mts/ko_kr.json"
+hash = "0e11063ec8825b9c8f817ec06f1f239c6675bbec8cce7525f369e52a193c8259"
+
+[[files]]
+file = "config/mts/lang/mtsofficialpack/ko_kr.json"
+hash = "f8f0fb6d05a5e69dd165c41fa2e85a16ec4a54eaeffab8662e81f5159bc8794f"
+
+[[files]]
+file = "config/mts/lang/oamp/ko_kr.json"
+hash = "cb1b92ed30db417af5edc61da3931efb04f157742dcfef7f88b5380e61069297"
+
+[[files]]
+file = "config/parcool-client.toml"
+hash = "fd991a2b0e612d14471c9ceb84daf99d2f082a6ab5ea5cacf0d7b015081c1014"
+
+[[files]]
 file = "config/quark-common.toml"
-hash = "2766ebcb47c06bdbaf855556c0142119ac8573048bbf0a841c71e5c3332e6d9e"
+hash = "2d83b37da34ede32eb9ac7d35ccb3fbb2c58c20b582d4ff97a35ee8c8f24b846"
+
+[[files]]
+file = "config/scholar-client.toml"
+hash = "2ccfec1b255c0b7ced250f6d2724b5ac022b9d64fa13aeba1b132951507106b6"
 
 [[files]]
 file = "config/sodiumextras-client.toml"
 hash = "3f9588bfcc6f058ed8865f800fac8f92eda86b8af75fd735b4dd67bc70ecea89"
+
+[[files]]
+file = "config/stylisheffects-client.toml"
+hash = "13ccb2d1d629880b8614e1e4c2c48143120162aad3b9d9317eb9391cfa3bb33e"
 
 [[files]]
 file = "config/theoneprobe-client.toml"
@@ -78,8 +170,12 @@ hash = "96595b377502bc6225c2c9213943973fdfa4b52f4f5372632ec8021cf147e03c"
 preserve = true
 
 [[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "164516ca2b688b391e48def0e0ddde70d54be83b41218a0df3eb8f27a660d09e"
+
+[[files]]
 file = "deceased-version.txt"
-hash = "d915cc95d6ca8f47ae297713ed46d4e5c5d99ddd29fc3c61e263bdf305f2b5b0"
+hash = "79e3f22ca37c7fdf4c29ae3648d6b008c3cb6547260a453409275470919dc674"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1297,8 +1393,8 @@ hash = "7ca58e509c5798520e84cffbd8a4a6d629c811e16656761eea2d9055b73fa21a"
 metafile = true
 
 [[files]]
-file = "mods/mckit-0.8.0.jar"
-hash = "d7bb7db731a5fe66952f5ddff966dfc67d6da761d7ca8a97400e2fe67d790185"
+file = "mods/mckit-0.8.1.jar"
+hash = "bc0e737018d2c2e966a17fabfc9f4afd89683d649f732e57e0adb36b0db67cca"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2147,7 +2243,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "a3b3be3a3e56521408d880c3c72bfedbeb01549eab8cd106a3cb3569587c7958"
+hash = "147a4028deb726dbe60f70667354b30d7952fb832d44d8e64c5e10fd21d36c79"
 preserve = true
 
 [[files]]
@@ -2162,7 +2258,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "f3ab65c85d95e42b0e0e349743dc05979017a3e5f96b68f1a93d10585a4e8513"
+hash = "eb94a738b85c80c9e305d42f0afa6e449d7ac5dd61dc22c829a42ef45add98d6"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
@@ -2270,7 +2366,7 @@ hash = "018fabae892ccc34236e6c0de3b760620a2a7408e10bdbe9aea0f6243099a8ec"
 
 [[files]]
 file = "tacz/gucci_attachments_default_gun/assets/gucci_attachments/lang/ko_kr.json"
-hash = "5df371d7cf6aa0c777402c6fbab02b6d264bc8e9e01bf316c5df6871526b0a19"
+hash = "8e1ae9037fd034a8ee62bd24fd2355f15524b4f03c63fa0b96693491227c5a5e"
 
 [[files]]
 file = "tacz/gz_default_gun/assets/gz/lang/ko_kr.json"
@@ -2278,8 +2374,8 @@ hash = "380b83edef9602acca7af519e68d649577dac2a5358f4cd56b596b701055d867"
 
 [[files]]
 file = "tacz/rebel_default_gun/assets/rebel/lang/ko_kr.json"
-hash = "8644ae38a0b06e379db24e6f252e679686fade787c30f47fa9a86a3d118faa89"
+hash = "70f1f0d89dc2e8428d82f755071e87ea94637236d389ad658691be6eae0329f1"
 
 [[files]]
 file = "tacz/suffuse_default_gun/assets/suffuse/lang/ko_kr.json"
-hash = "4ce3262c27b419d4c9c3c2ca30a3c670ddc25ed1922fbff2be4e437a170a38d2"
+hash = "aab91fc578fdd5dc654133349c85f3217104ee99f51e2d144f4bc5298ed9e13f"

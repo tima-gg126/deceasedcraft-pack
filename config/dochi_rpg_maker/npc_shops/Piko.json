@@ -1,0 +1,396 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "Piko",
+  "title": "Piko's Wares",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:highvaluemoneyblock",
+  "currencyItem": "apocalypsenow:highvaluemoneyblock",
+  "currencyType": "item",
+  "currencyId": "",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "item_4",
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:1s}]}",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 2,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:1s}]}",
+      "productId": "item_2",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 2,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:looting\",lvl:1s}]}",
+      "productId": "item_3",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 2,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:sweeping\",lvl:1s}]}",
+      "productId": "item_4_2",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"weaponthrow:throw\",lvl:1s}]}",
+      "productId": "item_5",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"weaponthrow:return\",lvl:1s}]}",
+      "productId": "item_6",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:1s}]}",
+      "productId": "item_7",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:fortune\",lvl:1s}]}",
+      "productId": "item_8",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:1s}]}",
+      "productId": "item_9",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:silk_touch\",lvl:1s}]}",
+      "productId": "item_10",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 2,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:1s}]}",
+      "productId": "item_11",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:1s}]}",
+      "productId": "item_12",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:1s}]}",
+      "productId": "item_13",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:1s}]}",
+      "productId": "item_14",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:1s}]}",
+      "productId": "item_15",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:respiration\",lvl:1s}]}",
+      "productId": "item_16",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 2,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:1s}]}",
+      "productId": "item_17",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:1s}]}",
+      "productId": "item_18",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:fire_aspect\",lvl:1s}]}",
+      "productId": "item_19",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"minecraft:knockback\",lvl:1s}]}",
+      "productId": "item_20",
+      "currencyType": "inherit"
+    },
+    {
+      "item": "minecraft:enchanted_book",
+      "count": 1,
+      "price": 1,
+      "stock": 8,
+      "maxStock": 8,
+      "restock": {
+        "enabled": true,
+        "amount": 8,
+        "intervalTicks": 8000,
+        "nextGameTime": 0
+      },
+      "action": "say Count them before dusk.",
+      "nbt": "{StoredEnchantments:[{id:\"shield_overhaul:vigor\",lvl:1s}]}",
+      "productId": "item_21",
+      "currencyType": "inherit"
+    }
+  ],
+  "sellItems": []
+}

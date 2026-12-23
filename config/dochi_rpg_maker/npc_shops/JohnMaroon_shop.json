@@ -1,0 +1,306 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "JohnMaroon_shop",
+  "title": "John's Shop",
+  "titleTranslationKey": false,
+  "currency": "create:brass_ingot",
+  "currencyItem": "create:brass_ingot",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonSubPath": "",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "money",
+      "item": "apocalypsenow:money",
+      "count": 4,
+      "price": 10,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0
+      },
+      "currencyType": "item",
+      "currencyItem": "tacz:ammo",
+      "currencyItemNbt": "{AmmoId:\"tacz:9mm\"}"
+    },
+    {
+      "productId": "money_2",
+      "item": "apocalypsenow:money",
+      "count": 4,
+      "price": 10,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0
+      },
+      "currencyType": "item",
+      "currencyItem": "tacz:ammo",
+      "currencyItemNbt": "{AmmoId:\"tacz:45acp\"}"
+    },
+    {
+      "productId": "money_3",
+      "item": "apocalypsenow:money",
+      "count": 5,
+      "price": 5,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0
+      },
+      "currencyType": "item",
+      "currencyItem": "tacz:ammo",
+      "currencyItemNbt": "{AmmoId:\"tacz:12g\"}"
+    },
+    {
+      "productId": "money_4",
+      "item": "apocalypsenow:money",
+      "count": 5,
+      "price": 10,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0
+      },
+      "currencyType": "item",
+      "currencyItem": "tacz:ammo",
+      "currencyItemNbt": "{AmmoId:\"tacz:50ae\"}"
+    },
+    {
+      "productId": "money_5",
+      "item": "apocalypsenow:money",
+      "count": 5,
+      "price": 10,
+      "stock": -1,
+      "action": "",
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "amount": 0,
+        "intervalTicks": 0
+      },
+      "currencyType": "item",
+      "currencyItem": "tacz:ammo",
+      "currencyItemNbt": "{AmmoId:\"tacz:357mag\"}"
+    },
+    {
+      "productId": "money_block",
+      "item": "apocalypsenow:money_block",
+      "count": 1,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "create:brass_ingot"
+    },
+    {
+      "productId": "money_block_3",
+      "item": "apocalypsenow:money_block",
+      "count": 1,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "minecraft:gold_ingot"
+    },
+    {
+      "productId": "money_block_7",
+      "item": "apocalypsenow:money_block",
+      "count": 2,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "immersiveengineering:ingot_aluminum"
+    },
+    {
+      "productId": "money_block_5",
+      "item": "apocalypsenow:money_block",
+      "count": 1,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "immersiveengineering:ingot_silver"
+    },
+    {
+      "productId": "money_block_9",
+      "item": "apocalypsenow:money_block",
+      "count": 2,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "minecraft:diamond"
+    },
+    {
+      "productId": "money_block_11",
+      "item": "apocalypsenow:money_block",
+      "count": 3,
+      "price": 1,
+      "stock": 64,
+      "action": "",
+      "maxStock": 64,
+      "restock": {
+        "enabled": true,
+        "amount": 64,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "minecraft:netherite_scrap"
+    },
+    {
+      "productId": "money_block_6",
+      "item": "apocalypsenow:money_block",
+      "count": 2,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_carrots"
+    },
+    {
+      "productId": "money_block_4",
+      "item": "apocalypsenow:money_block",
+      "count": 2,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_beetroot"
+    },
+    {
+      "productId": "money_block_2",
+      "item": "apocalypsenow:money_block",
+      "count": 2,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_melon"
+    },
+    {
+      "productId": "money_block_8",
+      "item": "apocalypsenow:money_block",
+      "count": 4,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_fish"
+    },
+    {
+      "productId": "money_block_10",
+      "item": "apocalypsenow:money_block",
+      "count": 4,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 8000
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_rabbit_soup"
+    },
+    {
+      "productId": "money_block_12",
+      "item": "apocalypsenow:money_block",
+      "count": 4,
+      "price": 1,
+      "stock": 32,
+      "action": "",
+      "maxStock": 32,
+      "restock": {
+        "enabled": true,
+        "amount": 32,
+        "intervalTicks": 32
+      },
+      "currencyItem": "apocalypsenow:pack_of_canned_pork"
+    }
+  ],
+  "sellItems": [],
+  "restockTimeMode": "real_ticks"
+}

@@ -10225,6 +10225,7 @@
 "By default, will be rendered above minecraft menus. Set it to 10000 to disable it completely.": "기본적으로 마인크래프트 메뉴 위에 표시됩니다. 10000으로 설정하면 완전히 끕니다.",
 "CATEGORY: Use colors based on effect category (beneficial/harmful/neutral)": "CATEGORY: 효과 분류(이로움/해로움/중립)에 따른 색을 씁니다.",
 "CHUNK: render 1 LOD for each Chunk.": "CHUNK: 청크마다 LOD 1개를 그립니다.",
+"CODE:": "암호:",
 "COMPLETE: LODs will render transparent.": "COMPLETE: LOD를 투명하게 그립니다.",
 "COPYRIGHT:": "저작권:",
 "CUSTOM: Use custom colors defined below": "CUSTOM: 아래에서 정한 사용자 색을 씁니다.",

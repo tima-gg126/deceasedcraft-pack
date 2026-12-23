@@ -1,0 +1,298 @@
+{
+  "type": "npc_shop",
+  "schemaVersion": 2,
+  "id": "EmilyCarter_shop",
+  "title": "Emily's Shop",
+  "titleTranslationKey": false,
+  "currency": "apocalypsenow:money",
+  "currencyItem": "apocalypsenow:money",
+  "currencyType": "item",
+  "currencyId": "",
+  "tradeMode": "buy_only",
+  "buyEnabled": true,
+  "sellEnabled": false,
+  "display": {
+    "itemDescription": true,
+    "itemSearchBar": true,
+    "itemListMode": "scroll"
+  },
+  "shopDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonFileName": "dc_shop_gui.json",
+    "guiJsonPath": "dc_shop_gui.json"
+  },
+  "shopGuis": {
+    "buy": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    },
+    "sell": {
+      "guiSource": "custom",
+      "guiJsonFileName": "dc_shop_gui.json",
+      "guiJsonPath": "dc_shop_gui.json"
+    }
+  },
+  "items": [
+    {
+      "productId": "ammo",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 12,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:45acp\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_2",
+      "item": "tacz:ammo",
+      "count": 15,
+      "price": 12,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:10,tag:{AmmoId:\"tacz:9mm\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_3",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 12,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:5,tag:{AmmoId:\"tacz:357mag\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_4",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 12,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:5,tag:{AmmoId:\"tacz:50ae\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "ammo_5",
+      "item": "tacz:ammo",
+      "count": 6,
+      "price": 12,
+      "stock": 10,
+      "maxStock": 10,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 10
+      },
+      "nbt": "{id:\"tacz:ammo\",Count:3,tag:{AmmoId:\"tacz:12g\"}}",
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "money",
+      "item": "apocalypsenow:money",
+      "count": 2,
+      "price": 32,
+      "stock": 100,
+      "maxStock": 100,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 100
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "minecraft:bone_meal"
+    },
+    {
+      "productId": "money_2",
+      "item": "apocalypsenow:money",
+      "count": 4,
+      "price": 16,
+      "stock": 100,
+      "maxStock": 100,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 100
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "minecraft:white_wool"
+    },
+    {
+      "productId": "money_3",
+      "item": "apocalypsenow:money",
+      "count": 4,
+      "price": 16,
+      "stock": 100,
+      "maxStock": 100,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 100
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "minecraft:leather"
+    },
+    {
+      "productId": "ingot_lead",
+      "item": "immersiveengineering:ingot_lead",
+      "count": 1,
+      "price": 8,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "gunpowder",
+      "item": "minecraft:gunpowder",
+      "count": 1,
+      "price": 8,
+      "stock": -1,
+      "maxStock": -1,
+      "restock": {
+        "enabled": false,
+        "intervalTicks": 0,
+        "nextGameTime": 0,
+        "amount": 0
+      },
+      "action": "",
+      "currencyType": "inherit"
+    },
+    {
+      "productId": "modern_kinetic_gun",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 4,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 4
+      },
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:12,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:p320\"}}",
+      "name": "P320",
+      "nameTranslationKey": false,
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "modern_kinetic_gun_2",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "price": 4,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 4
+      },
+      "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:7,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:m1911\"}}",
+      "name": "M1911",
+      "nameTranslationKey": false,
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "pistol_assembly_parts_blueprint",
+      "item": "deceasedcraft:pistol_assembly_parts_blueprint",
+      "count": 1,
+      "price": 16,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 2
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "smg_assembly_parts_blueprint",
+      "item": "deceasedcraft:smg_assembly_parts_blueprint",
+      "count": 1,
+      "price": 24,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 1
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    },
+    {
+      "productId": "item_15",
+      "item": "deceasedcraft:attachment_assembly_parts_blueprint",
+      "count": 1,
+      "price": 24,
+      "stock": 4,
+      "maxStock": 4,
+      "restock": {
+        "enabled": true,
+        "intervalTicks": 8000,
+        "nextGameTime": 0,
+        "amount": 4
+      },
+      "action": "",
+      "currencyType": "item",
+      "currencyItem": "apocalypsenow:money_block"
+    }
+  ],
+  "sellItems": []
+}

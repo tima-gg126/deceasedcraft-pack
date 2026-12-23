@@ -36,5 +36,7 @@
  "rebel.gun.lmg31b.desc": "총알을 쏟아부어라!!!",
  "rebel.ammo.20ap.name": "20ap",
  "rebel.gun.c23.name": "C23",
- "rebel.gun.92g.name": "QSZ92G"
+ "rebel.gun.92g.name": "QSZ92G",
+ "rebel.gun.105ac.desc": "BQ1 무전기로 부르는 포격이에요. 한 번에 105mm 포 5문이 쏴요. 위력이 매우 크니 조심하세요",
+ "rebel.gun.37aphe.desc": "37mm 고정포용 철갑유탄이에요. 넓은 범위를 때리기에는 알맞지 않아요"
 }
