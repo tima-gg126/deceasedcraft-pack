@@ -27,6 +27,7 @@
   "io.github.lgatodu47.screenshot_viewer.config"
  ],
  "texts": [
+  "com.wdiscute.starcatcher.tournament.StandScreen",
   "net.geforcemods.securitycraft.screen.SetPasscodeScreen",
   "com.mrcrayfish.catalogue",
   "net.minecraftforge.client.gui.ModListScreen"

@@ -9,6 +9,22 @@ file = "config/chloride-client.toml"
 hash = "6909cda8802cc5388b2f8c1556841281b57176b75f9757ce72db22bb55b40556"
 
 [[files]]
+file = "config/craftpresence.json"
+hash = "c6ded3eebff4c98c394591544f02f5a5dfc4a1a544b12b915624d73b9ae87b39"
+
+[[files]]
+file = "config/crash_assistant/config.toml"
+hash = "7f9a7edd316a187160d5d5e24520c849095a01acafcafd7eb1565531c4e0c726"
+
+[[files]]
+file = "config/crash_assistant/crash_assistant_localization_overrides/ko_kr.json"
+hash = "46102293a9deaa888aad2f7d43cd317780d52c6ae6352b800ffc1c9f0ac75f28"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "a960491663d5e65f6637f4ef9c8e2dea9ee6514e33a096ea90d7c9d7dfe4525a"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "19a14322c4b7425f26e1944c5abfc83e4495d433a860a84f257d71756101cc51"
 
@@ -73,12 +89,20 @@ file = "config/fancymenu/customization/title_screen_layout.txt"
 hash = "2c8a5a124aa0f962d668a9c5bea9d4773df828ee4509bc1692d79d22589541a2"
 
 [[files]]
+file = "config/hordes-client.toml"
+hash = "083b17e77bc380225ca6691867a4551a3cf038b50b16de4face8807a70126ac1"
+
+[[files]]
 file = "config/jei/jei-mod-id-format.ini"
 hash = "d698291ac62a57ff69e7362a2cc41572525729cf464637ea7f59738774efb8ad"
 
 [[files]]
+file = "config/mcjtylib-client.toml"
+hash = "5d43fe86a70625fd93dedd1a0531aa38f9caae3264b2ea3e3286e558d56eec5f"
+
+[[files]]
 file = "config/mckit/chat.json"
-hash = "29f3bccfbfd2926ad5a312e476ede4299fdf5490e6261b5f2eb04b915718c306"
+hash = "ed048eafb1986b1eb8db85c074afc0200edce294ce2c2bcfc92df17ab3be093a"
 
 [[files]]
 file = "config/mckit/emotes.json"
@@ -86,7 +110,7 @@ hash = "01e7b333773c9070592214cd2c69f4d377e5c8b6e1067c7c1ec6391a7948bf0c"
 
 [[files]]
 file = "config/mckit/keyhints.json"
-hash = "725275e0ad83dbf3cf9caf8d0dfdceeea0c4d2b947b86c124509f47c3bfffd78"
+hash = "cbf7c2685a3f7a2a3607639ab199f2c7f574878c983a253b782432a8fb4bb2fa"
 
 [[files]]
 file = "config/mckit/parts.txt"
@@ -94,11 +118,11 @@ hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
 
 [[files]]
 file = "config/mckit/text.json"
-hash = "25697783535770a6482edebc3bcf0194a1568d2041823d5c83fc8df8da119173"
+hash = "d2915f124d29642d73e86a7d5c338059760b6dff9eb79636c3aff415f0aad7a0"
 
 [[files]]
 file = "config/mckit/text/hud.json"
-hash = "39e5c19bdcb9c01a1d4d2edf3fd2167a58ce150ae869bd81f6acb83b3f33ee09"
+hash = "3103eb1ea3d760c9a85f0b131557b33bfbc3e04053764e3b5cc89b636e583490"
 
 [[files]]
 file = "config/mckit/text/mods.json"
@@ -106,15 +130,15 @@ hash = "f6c38e8e0646aa6ac23a31c0802f098476c675173f9534318b2fe2c1361c922b"
 
 [[files]]
 file = "config/mckit/text/settings.json"
-hash = "7d373efbe3e165b6a56a5846d67518d481a7d66c52e3da7de6b23e403d80d9f9"
+hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "3183f422ba8ee743c9992388157d75ed3f75130b2cb1f04b45b9e53c56cb7c72"
+hash = "e1586721837a8ead70718233bf7cc829b402043fd085d5ec149e79baf3736385"
 
 [[files]]
 file = "config/mckit/theme.json"
-hash = "b79fb6939c58c862dc70e2328f13d2f1aefb3616507974e3051bbfb688364607"
+hash = "ae074141b10fdcf592f6dd8fa8b5d71f9375f4e60d356c9042d3283773a40538"
 
 [[files]]
 file = "config/mckit/vehicles.json"
@@ -145,6 +169,10 @@ file = "config/parcool-client.toml"
 hash = "fd991a2b0e612d14471c9ceb84daf99d2f082a6ab5ea5cacf0d7b015081c1014"
 
 [[files]]
+file = "config/pingwheel.json"
+hash = "e120fb78b90de6100c451f1dc123b7df5d05e0ddcb954e36398e2dfc613f3b99"
+
+[[files]]
 file = "config/quark-common.toml"
 hash = "2d83b37da34ede32eb9ac7d35ccb3fbb2c58c20b582d4ff97a35ee8c8f24b846"
 
@@ -166,8 +194,12 @@ hash = "4f071b146dde667aca736e38f717e982209ef4d7f6b099a5ef21af45e031818a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "96595b377502bc6225c2c9213943973fdfa4b52f4f5372632ec8021cf147e03c"
+hash = "3c50a810edfd3fdf56ee9ce85d536baa0ca210f4b2037fb79639afe147999fbb"
 preserve = true
+
+[[files]]
+file = "config/watut-client.toml"
+hash = "ef62cbba9795b4cd74db38dbe0c8d3800badeef19b35ee90568385d852ea5c31"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
@@ -175,7 +207,7 @@ hash = "164516ca2b688b391e48def0e0ddde70d54be83b41218a0df3eb8f27a660d09e"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "79e3f22ca37c7fdf4c29ae3648d6b008c3cb6547260a453409275470919dc674"
+hash = "511a100eedfb9ea66441e5d506392dba2d8aa290f98c4c544c70ae75ec3c3396"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1394,7 +1426,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.1.jar"
-hash = "bc0e737018d2c2e966a17fabfc9f4afd89683d649f732e57e0adb36b0db67cca"
+hash = "dba79e7723843eac47c10895d07b8f3d7f51be0c52fe06ae3ac668d4c3df125d"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2258,7 +2290,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "eb94a738b85c80c9e305d42f0afa6e449d7ac5dd61dc22c829a42ef45add98d6"
+hash = "d1e894f5a189ee72cecaee46262e70b3e7485bf7306e716badd4439748389d82"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

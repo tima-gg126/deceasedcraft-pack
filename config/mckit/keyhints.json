@@ -48,6 +48,10 @@
       "위치 표시"
      ],
      [
+      "gui.xaero_pac_key_open_menu",
+      "파티"
+     ],
+     [
       "key.playerlist",
       "접속자"
      ]
@@ -190,6 +194,78 @@
     ]
    },
    {
+    "when": "riding:immersive_aircraft:biplane | riding:immersive_aircraft:bamboo_hopper",
+    "rows": [
+     [
+      "key.jump key.sneak",
+      "출력 올림·내림"
+     ],
+     [
+      "key.back key.forward",
+      "기수 올림·내림"
+     ],
+     [
+      "key.left key.right",
+      "방향"
+     ]
+    ]
+   },
+   {
+    "when": "riding:immersive_aircraft:gyrodyne",
+    "rows": [
+     [
+      "key.forward",
+      "시동·앞으로"
+     ],
+     [
+      "key.jump key.sneak",
+      "오르기·내려가기"
+     ],
+     [
+      "key.back",
+      "뒤로"
+     ],
+     [
+      "key.left key.right",
+      "방향"
+     ]
+    ]
+   },
+   {
+    "when": "riding:immersive_aircraft:airship | riding:immersive_aircraft:cargo_airship | riding:immersive_aircraft:warship | riding:immersive_aircraft:quadrocopter",
+    "rows": [
+     [
+      "key.jump key.sneak",
+      "오르기·내려가기"
+     ],
+     [
+      "key.forward key.back",
+      "앞으로·뒤로"
+     ],
+     [
+      "key.left key.right",
+      "방향"
+     ]
+    ]
+   },
+   {
+    "when": "riding:immersive_aircraft:",
+    "rows": [
+     [
+      "key.immersive_aircraft.boost",
+      "가속 (로켓)"
+     ],
+     [
+      "key.inventory",
+      "연료·부품"
+     ],
+     [
+      "key.immersive_aircraft.dismount",
+      "내리기"
+     ]
+    ]
+   },
+   {
     "when": "item:tacz:modern_kinetic_gun",
     "rows": [
      [
@@ -229,7 +305,7 @@
       "구르기"
      ]
     ],
-    "when": "!vehicle:"
+    "when": "!vehicle: & !riding:immersive_aircraft:"
    },
    {
     "rows": [
@@ -246,7 +322,7 @@
       "손 바꾸기"
      ]
     ],
-    "when": "!vehicle:"
+    "when": "!vehicle: & !riding:immersive_aircraft:"
    }
   ]
  ]

@@ -19,7 +19,9 @@
  },
  "label": "#d6d0c4",
  "label_tag": "#1e1708",
- "label_tag_screens": [
+ "label_tag_screens": ["sfiomn.legendarysurvivaloverhaul.client.screens.SewingTableScreen", "net.satisfy.bakery.client.gui.StoveGui", "net.satisfy.bakery.client.gui.CookingPotGui", 
+  "com.tacz.guns.client.gui.AmmoStorageScreen",
+  "net.satisfy.vinery.client.gui.FermentationBarrelGui",
   "CraftingScreen",
   "FurnaceScreen",
   "BlastFurnaceScreen",
@@ -35,7 +37,10 @@
   "ContainerScreen",
   "ShulkerBoxScreen",
   "InventoryScreen",
-  "CreativeModeInventoryScreen"
+  "CreativeModeInventoryScreen",
+  "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen",
+  "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen*",
+  "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackSettingsScreen*"
  ],
  "label_screens": [
   "net.minecraft.client.gui.screens.inventory.",
@@ -65,6 +70,7 @@
   "net.micaxs.slotmachine.screen.",
   "com.wdiscute.starcatcher.rod.",
   "com.jaquadro.minecraft.storagedrawers.client.gui.",
+  "com.jaquadro.minecraft.storagedrawers.inventory.",
   "net.rybastefek.vanillamusicdiscs.screen.",
   "net.satisfy.vinery.client.gui.ApplePress",
   "net.satisfy.vinery.client.gui.Basket",
@@ -81,11 +87,17 @@
   "dev.latvian.mods.itemfilters.gui.",
   "net.mcreator.undeadrevamp.client.gui.BlackpetalblockScreen",
   "com.supermartijn642.wormhole.",
+  "com.supermartijn642.core.gui.",
+  "de.maxhenkel.pipez.gui.",
+  "com.tacz.guns.client.gui.AmmoStorageScreen",
+  "betteradvancements.common.gui.",
   "com.Harbinger.Spore.Screens.ContainerScreen",
-  "noppes.npcs.client.gui.player."
+  "noppes.npcs.client.gui.player.",
+  "com.refinedmods.refinedstorage.screen.", "com.buuz135.refinedstoragerequestify.proxy.client."
  ],
  "pack": "theme-pack.zip",
- "pack_ramp": [
+ "pack_keep": ["assets/create/", "assets/createdieselgenerators/", "assets/createbigcannons/", "assets/railways/", "assets/create_"],
+  "pack_ramp": [
   [
    0,
    "#060607"
@@ -116,9 +128,30 @@
   ]
  ],
  "pack_files": [
+  "assets/bigreactors/textures/gui/jei/fluidizer.png",
+  "assets/bigreactors/textures/gui/jei/mapping.png",
+  "assets/bigreactors/textures/gui/jei/reprocessor.png",
+  "assets/bigreactors/textures/gui/multiblock/basic_background.png",
+  "assets/bigreactors/textures/gui/multiblock/basic_background_half.png",
+  "assets/bigreactors/textures/gui/multiblock/fluidizer.png",
+  "assets/bigreactors/textures/gui/multiblock/reinforced_background.png",
+  "assets/bigreactors/textures/gui/multiblock/reinforced_background_half.png",
+  "assets/bigreactors/textures/gui/multiblock/reprocessor_controller_arrow.png",
+  "assets/bigreactors/textures/gui/multiblock/reprocessor_controller_arrow_filled.png",
   "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+  "assets/minecraft/textures/gui/social_interactions.png",
+  "assets/minecraft/textures/gui/container/bundle.png",
   "assets/minecraft/textures/gui/demo_background.png",
   "assets/animal_pen/textures/gui/config_screen.png",
+  "assets/animal_pen/textures/gui/animal_selection.png",
+  "assets/animal_pen/textures/gui/cooldown_area.png",
+  "assets/pipez/textures/gui/container/extract.png",
+  "assets/pipez/textures/gui/container/filter.png",
+  "assets/storagedrawers/textures/gui/detached_tooltip.png",
+  "assets/exposure/textures/gui/item_list.png",
+  "assets/betteradvancements/textures/gui/window.png",
+  "assets/betteradvancements/textures/gui/widgets.png",
+  "assets/betteradvancements/textures/gui/tabs.png",
   "assets/cfm/textures/gui/container/freezer.png",
   "assets/cfm/textures/gui/container/post_box.png",
   "assets/cfm/textures/gui/mail_box_settings.png",
@@ -256,6 +289,28 @@
   "assets/supermartijn642corelib/textures/gui/scroller.png",
   "assets/supermartijn642corelib/textures/gui/slot.png",
   "assets/spore/textures/gui/bio_haz_gui.png",
+  "assets/quark/textures/gui/jei_influence.png",
+  "assets/exposure/textures/gui/jei/photograph_stacking.png",
+  "assets/create_sa/textures/screens/brass_drone_gui.png",
+  "assets/create_sa/textures/screens/vault_module_gui.png",
+  "assets/dcsharp/textures/screen/gui/armour_loader/base.png",
+  "assets/dcsharp/textures/screen/gui/armour_loader/disassemble.png",
+  "assets/dcsharp/textures/screen/gui/armour_loader/disassemble_chestplate.png",
+  "assets/naturalist/textures/gui/container/elephant.png",
+  "assets/belroftmotors/textures/guis/inventory_medical_cabinet.png",
+  "assets/apocalypsenow/textures/screens/suplyshelves_gui.png",
+  "assets/apocalypsenow/textures/screens/alicepack_gui.png",
+  "assets/easyshulkerboxes/textures/gui/container/inventory_tooltip.png",
+  "assets/spore/textures/gui/surgery_table_gui.png",
+  "assets/spore/textures/gui/surgery_table_recipe_gui.png",
+  "assets/spore/textures/gui/grafting_gui.png",
+  "assets/spore/textures/gui/grafting_recipe_gui.png",
+  "assets/spore/textures/gui/injection_gui.png",
+  "assets/spore/textures/gui/injection_recipe_gui.png",
+  "assets/spore/textures/gui/assimilation_gui.png",
+  "assets/spore/textures/gui/incubator_gui.png",
+  "assets/spore/textures/gui/zoaholic_gui.png",
+  "assets/spore/textures/gui/cdu_gui.png",
   "assets/refurbished_furniture/textures/gui/jei.png",
   "assets/refurbished_furniture/textures/gui/jei2.png",
   "assets/mts/textures/guis/inventory.png",
@@ -299,9 +354,40 @@
   "assets/customnpcs/textures/gui/tabs.png",
   "assets/customnpcs/textures/gui/talent.png",
   "assets/customnpcs/textures/gui/trader.png",
-  "assets/customnpcs/textures/gui/tradingblock.png"
+  "assets/customnpcs/textures/gui/tradingblock.png",
+  "assets/starcatcher/textures/gui/tackle_box/tackle_box.png",
+  "assets/wormhole/textures/gui/portal_overview_screen.png"
  ],
  "pack_fix": {
+  "assets/dcsharp/textures/screen/gui/armour_loader/base.png": [{"box": [0, 0, 256, 115], "keep": true}],
+  "assets/dcsharp/textures/screen/gui/armour_loader/disassemble.png": [{"box": [0, 0, 256, 115], "keep": true}],
+  "assets/dcsharp/textures/screen/gui/armour_loader/disassemble_chestplate.png": [{"box": [0, 0, 256, 115], "keep": true}],
+  "assets/belroftmotors/textures/guis/inventory_medical_cabinet.png": [{"box": [0, 40, 180, 90], "mute": [1, 0.45]}, {"box": [0, 40, 180, 90], "mute": [1, 0.45], "greys": true}, {"box": [192, 0, 213, 56], "mute": [1, 0.45]}, {"box": [192, 0, 213, 56], "mute": [1, 0.45], "greys": true}],
+  "assets/apocalypsenow/textures/screens/alicepack_gui.png": [{"box": [0, 0, 230, 235], "mute": [0.5, 0.5]}],
+  "assets/spore/textures/gui/cdu_gui.png": [{"box": [0, 0, 176, 84], "mute": [1.3, 0.55]}, {"box": [0, 0, 176, 84], "mute": [1.3, 0.55], "greys": true}],
+  "assets/spore/textures/gui/surgery_table_gui.png": [{"box": [0, 0, 176, 166], "mute": [0.62, 0.5], "hue": [165, 205]}, {"box": [87, 59, 111, 80], "mute": [1, 0.72], "greys": true}, {"box": [147, 53, 172, 80], "mute": [1, 0.72], "greys": true}],
+  "assets/spore/textures/gui/surgery_table_recipe_gui.png": [{"box": [0, 0, 176, 84], "mute": [0.62, 0.5], "hue": [165, 205]}, {"box": [87, 59, 111, 80], "mute": [1, 0.72], "greys": true}, {"box": [147, 53, 172, 80], "mute": [1, 0.72], "greys": true}],
+  "assets/spore/textures/gui/grafting_gui.png": [{"box": [0, 0, 176, 166], "mute": [0.62, 0.5], "hue": [165, 205]}, {"box": [86, 61, 107, 80], "mute": [1, 0.72], "greys": true}, {"box": [146, 53, 172, 80], "mute": [1, 0.72], "greys": true}],
+  "assets/spore/textures/gui/grafting_recipe_gui.png": [{"box": [0, 0, 176, 84], "mute": [0.62, 0.5], "hue": [165, 205]}, {"box": [86, 61, 107, 80], "mute": [1, 0.72], "greys": true}, {"box": [146, 53, 172, 80], "mute": [1, 0.72], "greys": true}],
+  "assets/spore/textures/gui/injection_gui.png": [{"box": [0, 0, 176, 166], "mute": [0.85, 0.62]}],
+  "assets/spore/textures/gui/injection_recipe_gui.png": [{"box": [0, 0, 176, 166], "mute": [0.85, 0.62]}],
+  "assets/spore/textures/gui/assimilation_gui.png": [{"box": [0, 0, 176, 166], "mute": [0.85, 0.62]}],
+  "assets/spore/textures/gui/incubator_gui.png": [{"box": [0, 0, 176, 84], "mute": [0.6, 0.55]}],
+  "assets/spore/textures/gui/zoaholic_gui.png": [{"box": [0, 0, 176, 84], "mute": [0.85, 0.65]}],
+  "assets/spore/textures/gui/cabinet_gui.png": [{"box": [0, 0, 176, 76], "mute": [0.6, 0.55]}],
+  "assets/spore/textures/gui/bio_haz_gui.png": [{"box": [0, 0, 176, 80], "mute": [0.6, 0.55]}],
+  "assets/refurbished_furniture/textures/gui/container/workbench.png": [
+   {
+    "box": [0, 0, 215, 130],
+    "ramp": 78
+   }
+  ],
+  "assets/refurbished_furniture/textures/gui/container/post_box.png": [
+   {
+    "box": [0, 0, 106, 172],
+    "mute": [0.55, 0.55]
+   }
+  ],
   "assets/selling_bin/textures/gui/selling_bin/selling_bin_background.png": [
    {
     "box": [
@@ -473,6 +559,17 @@
     ],
     "keep": true
    }
+  ],
+  "assets/starcatcher/textures/gui/tackle_box/tackle_box.png": [
+   {
+    "box": [
+     0,
+     0,
+     256,
+     76
+    ],
+    "keep": true
+   }
   ]
  },
  "canvas": {
@@ -520,6 +617,148 @@
   "art": "#e0c098"
  },
  "label_hide_screens": [
-  "com.Harbinger.Spore.Screens.ContainerScreen"
- ]
+  "com.Harbinger.Spore.Screens.ContainerScreen",
+  "blusunrize.immersiveengineering.client.gui.AssemblerScreen"
+ ],
+ "pack_dark": {
+  "sources": [
+   "DeceasedGUI_1.3.zip",
+   "DeceasedBackpack.zip",
+   "DeceasedRS.zip",
+   "DeceasedJEI_1.0.zip",
+   "extra-gui.zip"
+  ],
+  "saturation": 30,
+  "ramp": [
+   [
+    0,
+    "#000000"
+   ],
+   [
+    25,
+    "#131315"
+   ],
+   [
+    42,
+    "#222123"
+   ],
+   [
+    60,
+    "#323032"
+   ],
+   [
+    85,
+    "#484442"
+   ],
+   [
+    112,
+    "#5f5952"
+   ],
+   [
+    135,
+    "#746b60"
+   ],
+   [
+    170,
+    "#a09687"
+   ],
+   [
+    215,
+    "#d2cabc"
+   ],
+   [
+    255,
+    "#ffffff"
+   ]
+  ],
+  "skip": [
+   "assets/minecraft/textures/gui/demo_background.png",
+   "assets/minecraft/textures/gui/icons.png"
+  ]
+ },
+ "big_window": true,
+ "nord": {"#242933": "#171614", "#2E3440": "#1f1e1b", "#3B4252": "#2a2825", "#434C5E": "#3a3731", "#4C566A": "#4b473f",
+  "#8FBCBB": "#d8b070", "#88C0D0": "#e0a050", "#81A1C1": "#c8924a", "#5E81AC": "#8f6a38", "#D8DEE9": "#d8d2c6", "#E5E9F0": "#e6e0d4", "#ECEFF4": "#eee8dc", "#EBCB8B": "#f0b45a"},
+ "label_ink": {
+  "net.mcreator.createstuffadditions.client.gui.VaultModuleGUIScreen": {"#3f3f3f": "#d8d2c6", "#1b1b1b": "#d8d2c6"},
+  "net.mcreator.createstuffadditions.client.gui.BrassDroneGUIScreen": {"#432000": "#d8d2c6"},
+    "com.simibubi.create.content.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},
+    "com.jesz.createdieselgenerators.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},
+    "com.happysg.radar.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},
+    "rbasamoyai.createbigcannons.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},
+    "plus.dragons.createcentralkitchen.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},
+    "com.railwayteam.railways.": {"#404040": "#d8d2c6", "#505050": "#d8d2c6"},"blusunrize.lib.manual.gui.ManualScreen": {"#f78034": "#a5480c", "#555555": "#3b342b", "#00aa00": "#35701c", "#d4804a": "#a5480c", "#9c917c": "#7d705a"}, "com.mrcrayfish.furniture.refurbished.client.gui.screen.ComputerScreen": {"#59504e": "#b5a89f", "#5b5450": "#b5a89f", "#332e2d": "#756b64", "#47403e": "#b5a89f", "#222225": "#d8cec4", "#376337": "#7fb27a", "#653938": "#cf8a80", "#2f2f33": "#7d746e"}, "com.wdiscute.starcatcher.tournament.StandScreen": {"#9c897c": "#6a5546", "#9a877b": "#6a5546"}, "tech.muddykat.engineered_schematics.client.screen.SchematicsScreen": {"#666666": "#463c34"}, 
+  "com.tacz.guns.client.gui.GunSmithTableScreen": {
+   "#555555": "#d6d0c4",
+   "#444444": "#b8b0a2",
+   "#af0000": "#e0705c",
+   "#aa0000": "#e0705c"
+  }
+ },
+ "label_shift": {
+  "zombie_extreme.client.gui.BlackOpsCargoGUIScreen": [
+   1,
+   2,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.DeadBodyGUIScreen": [
+   1,
+   2,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.DecomposingBackpackGUIScreen": [
+   2,
+   2,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.FridgeGUIScreen": [
+   1,
+   -1,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.MedicalBoxGUIScreen": [
+   1,
+   -2,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.MilitaryCargoGUIScreen": [
+   1,
+   2,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.NightStandGUIScreen": [
+   3,
+   1,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.ToolBoxGUIScreen": [
+   1,
+   -1,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.TrashBucketGUIScreen": [
+   3,
+   1,
+   7,
+   72
+  ],
+  "zombie_extreme.client.gui.VendingMachineGUIScreen": [
+   1,
+   -1,
+   7,
+   72
+  ],
+  "net.satisfy.vinery.client.gui.FermentationBarrelGui": [
+   4,
+   -1
+  ]
+ }
 }
