@@ -1088,7 +1088,7 @@ element {
 
 element {
   interactable = true
-  source = Screenshots
+  source = 스크린샷
   source_mode = direct
   shadow = true
   scale = 1.0
