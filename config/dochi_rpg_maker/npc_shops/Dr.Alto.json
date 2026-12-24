@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "Dr.Alto",
-  "title": "Alto's Stash",
+  "title": "알토 박사의 은닉품",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:money_block",
   "currencyItem": "apocalypsenow:money_block",

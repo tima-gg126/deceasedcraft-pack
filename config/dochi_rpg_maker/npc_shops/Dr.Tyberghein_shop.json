@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "Dr.Tyberghein_shop",
-  "title": "Dr. Tyberghein's Shop",
+  "title": "티베르하인 박사의 상점",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:money",
   "currencyItem": "apocalypsenow:money",

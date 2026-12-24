@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "EmilyCarter_shop",
-  "title": "Emily's Shop",
+  "title": "에밀리의 상점",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:money",
   "currencyItem": "apocalypsenow:money",
@@ -216,8 +216,6 @@
         "amount": 4
       },
       "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:12,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:p320\"}}",
-      "name": "P320",
-      "nameTranslationKey": false,
       "action": "",
       "currencyType": "item",
       "currencyItem": "apocalypsenow:money_block"
@@ -236,8 +234,6 @@
         "amount": 4
       },
       "nbt": "{id:\"tacz:modern_kinetic_gun\",Count:1,tag:{GunCurrentAmmoCount:7,HasBulletInBarrel:1,Damage:0,GunFireMode:\"SEMI\",GunId:\"tacz:m1911\"}}",
-      "name": "M1911",
-      "nameTranslationKey": false,
       "action": "",
       "currencyType": "item",
       "currencyItem": "apocalypsenow:money_block"

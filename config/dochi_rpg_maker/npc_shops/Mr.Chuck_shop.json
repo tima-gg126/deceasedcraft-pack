@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "Mr.Chuck_shop",
-  "title": "Mr. Chuck's Shop",
+  "title": "처크 씨의 상점",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:money",
   "currencyItem": "apocalypsenow:money",

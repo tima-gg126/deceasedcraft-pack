@@ -1,0 +1,201 @@
+{
+  "type": "general",
+  "title": "",
+  "text": "npc.deceasedcraft.blake.dialogue",
+  "textTranslationKey": true,
+  "conditionMode": "and",
+  "conditions": [],
+  "routes": [],
+  "choice": [
+    {
+      "label": "npc.deceasedcraft.dialogue.quest",
+      "labelTranslationKey": true,
+      "actions": [
+        {
+          "type": "goto",
+          "linkMode": "internal",
+          "value": "blake_1.1"
+        }
+      ],
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb",
+          "op": "not_completed",
+          "key": "424C414B45000020"
+        }
+      ]
+    },
+    {
+      "label": "npc.deceasedcraft.blake.dialogue.response.chat",
+      "labelTranslationKey": true,
+      "actions": [
+        {
+          "type": "goto",
+          "linkMode": "internal",
+          "value": "chat_1.1"
+        }
+      ],
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb",
+          "op": "completed",
+          "key": "424C414B45000020"
+        }
+      ]
+    },
+    {
+      "label": "npc.deceasedcraft.blake.dialogue.response.trade",
+      "labelTranslationKey": true,
+      "actions": [
+        {
+          "type": "go_shop",
+          "shop": "Blake_shop",
+          "value": "Blake_shop"
+        }
+      ],
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb",
+          "op": "completed",
+          "key": "424C414B45000024"
+        }
+      ]
+    },
+    {
+      "label": "npc.deceasedcraft.dialogue.quest",
+      "labelTranslationKey": false,
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb_task",
+          "op": "completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000021",
+          "task": 0
+        },
+        {
+          "type": "ftb_task",
+          "op": "not_completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000021",
+          "task": 1
+        }
+      ],
+      "actions": [
+        {
+          "type": "goto",
+          "linkMode": "internal",
+          "value": "blake_2.1"
+        }
+      ]
+    },
+    {
+      "label": "npc.deceasedcraft.dialogue.quest",
+      "labelTranslationKey": false,
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb_task",
+          "op": "completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000022",
+          "task": 0
+        },
+        {
+          "type": "ftb_task",
+          "op": "not_completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000022",
+          "task": 1
+        }
+      ],
+      "actions": [
+        {
+          "type": "goto",
+          "linkMode": "internal",
+          "value": "blake_3.1"
+        }
+      ]
+    },
+    {
+      "label": "npc.deceasedcraft.dialogue.quest",
+      "labelTranslationKey": false,
+      "conditionMode": "and",
+      "conditions": [
+        {
+          "type": "ftb_task",
+          "op": "completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000023",
+          "task": 0
+        },
+        {
+          "type": "ftb_task",
+          "op": "not_completed",
+          "advancement": "",
+          "faction": "",
+          "key": "424C414B45000023",
+          "task": 1
+        }
+      ],
+      "actions": [
+        {
+          "type": "goto",
+          "linkMode": "internal",
+          "value": "blake_4.1"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "kind": "set",
+    "setName": "Blake",
+    "cnpcDialogId": 88,
+    "cnpcDialogTitle": "Exhausted Technician - 1-1"
+  },
+  "textFx": {
+    "image": [
+      {
+        "fxUid": "blake_88_portrait",
+        "type": "image",
+        "target": "image_1",
+        "lifecycle": "until_next",
+        "asset": {
+          "path": "textures/Blake/blake1.png"
+        },
+        "render": {
+          "crop": {
+            "enabled": false,
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "sidePadding": 0,
+          "softness": 0
+        },
+        "delay": {
+          "show": 0,
+          "hide": 0
+        }
+      }
+    ],
+    "sound": [],
+    "npc": []
+  },
+  "titleTranslationKey": false,
+  "textStyles": [],
+  "speakerMode": "npc",
+  "textAlignment": "left"
+}

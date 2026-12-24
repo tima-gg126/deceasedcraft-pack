@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "JohnMaroon_shop",
-  "title": "John's Shop",
+  "title": "존 마룬의 상점",
   "titleTranslationKey": false,
   "currency": "create:brass_ingot",
   "currencyItem": "create:brass_ingot",

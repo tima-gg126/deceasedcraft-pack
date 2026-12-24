@@ -29,6 +29,11 @@
   "^Current fuel (\\d+)/(\\d+)$": "남은 연료 $1/$2",
   "^(.+) has gone idle$": "$1 님이 자리를 비웠습니다.",
   "^(.+) is no longer idle$": "$1 님이 돌아왔습니다.",
-  "^Your voice chat client version is not compatible[\\s\\S]*$": "§c음성 채팅 버전이 서버와 다릅니다. 런처로 다시 실행해 주세요."
+  "^Your voice chat client version is not compatible[\\s\\S]*$": "§c음성 채팅 버전이 서버와 다릅니다. 런처로 다시 실행해 주세요.",
+  "^Apocalypse Mode has been enabled\\.$": "아포칼립스 난이도를 켰습니다.",
+  "^Apocalypse Mode has been disabled\\.$": "아포칼립스 난이도를 껐습니다.",
+  "^Apocalypse Mode is currently: true$": "아포칼립스 난이도: 켜짐",
+  "^Apocalypse Mode is currently: false$": "아포칼립스 난이도: 꺼짐",
+  "^You do not have permission to use this command on a dedicated server\\.$": "서버 관리자만 쓸 수 있는 명령입니다."
  }
 }

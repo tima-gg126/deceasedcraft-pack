@@ -29,6 +29,14 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "19a14322c4b7425f26e1944c5abfc83e4495d433a860a84f257d71756101cc51"
 
 [[files]]
+file = "config/dochi_rpg_maker/dialogue_sets/Blake/dialogue_set.json"
+hash = "b13182d14f64fd91950dd8bb2fe537f870e04da0e87fb5dd51d52ed89ccc46be"
+
+[[files]]
+file = "config/dochi_rpg_maker/dialogue_sets/Blake/general.json"
+hash = "83b2c4a64277a0f374d3c1f4691b3273d820056c5f7ccd8d6f64155f77273bb8"
+
+[[files]]
 file = "config/dochi_rpg_maker/gui/dc_shop_gui.json"
 hash = "bc4eb976e6381d959840e2971773e0cf8cdff8ec926603fe00b289b0eb48f2c2"
 
@@ -38,43 +46,55 @@ hash = "d9586f0aa43dde3e9387f95510d7306a1ff2345d3513a94b8d3257251073d3e4"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Charlie_shop.json"
-hash = "e1630c6e7c8a80fddb833d63ea11c9347e735fe276c20428fcdde416c39c02a0"
+hash = "0c2ae0dcaa4cf0dacdd8885d954308431ce2c70032524958f9c34b71248cae3d"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Dr.Alto.json"
-hash = "490afd326729f82b3cab213bff367fed5af79550602c4818e52ce53b04e81829"
+hash = "7e1848d1915199b807626ca5e410200dd7ef3ef159f695300eb1e09e2c1000d5"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Dr.Tyberghein_shop.json"
-hash = "59530256225d9f938a7407281981afc473574a5831c88c846d30e494697a01f4"
+hash = "b53bd37c2d35f53aa06c5297ea4d7c7c530700e8c30b206ad4b16cfe50959cf5"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/EmilyCarter_shop.json"
-hash = "bf8cf36bb2d5f191d25d01dbb2847969bd3babf16c87010fb23e5957b93c9fdd"
+hash = "387c7c2c35092574dd294161715307231bdbb6fa2d72180c53865e9892a6f7d5"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Ford_shop.json"
-hash = "d8add9a5882bb84a32924f2679a83be39b4f4b0ee4e1412745c7cf1cbf78bb77"
+hash = "4c2600603ef86a10e3920a2bb30ae8c8490de480691c80f60ff33548191e83b1"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/GrampsBartley_shop.json"
-hash = "f92fe896f63d2656149f0db98fb1e74b47f5a27acf43863b895f19ae2051e84b"
+hash = "78ee1de6564b12a56d0477f43120b79340e865dc50f89935ba9b1c819cd8048a"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Jackson_shop.json"
-hash = "05e3455d0333f704d534f6d6167577a609289fb119f06138cc446af30cbddc12"
+hash = "e1b576d98c58cac11c0fb84e838cf4a3571836b734a784d25d5a8a73a3777bb8"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/JohnMaroon_shop.json"
-hash = "2fb8ab16c3ff9558fc70a5c15a57eaa4321da253f36b9b77c066af8a8c0d64eb"
+hash = "ebcc02a536ba9dfc7259c0744ce6f6cea9c0b0c463395ffeebe598b8402a3c7f"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Mr.Chuck_shop.json"
-hash = "1949d114799eef8b536b71635ab514c65f73cc7f7fead8fc5864f6c6c6a878a3"
+hash = "afc64b2ad043bf3d1494eb71368e8b6075d9f941868d33e45f80d319048ad185"
 
 [[files]]
 file = "config/dochi_rpg_maker/npc_shops/Piko.json"
-hash = "b07ea6185cce7a573ba2d8ef6622fe72ba57a191ba3ab7d5ac1ab5d93b5ccc71"
+hash = "a988fc918e117ec5a9727fe014e05be33942e6bd0bc1f5e1ba6d016fb124e5c5"
+
+[[files]]
+file = "config/fancymenu/assets/main_menu/disconnected.jpg"
+hash = "1a525ee00ebcb4bfec2161215dcc21be9bb4ba5b8088e75d97e5b685f68e4ab7"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "3dd9777cb7aa5870823219259610e9ce32fd512ac0d5723c03fdee8d6ad3e600"
+
+[[files]]
+file = "config/fancymenu/customization/disconnected_screen_layout.txt"
+hash = "a0497c1141b9eab221490b8eed586956cc4cf6852f625605f38e7b7043fd6e6b"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
@@ -102,7 +122,7 @@ hash = "5d43fe86a70625fd93dedd1a0531aa38f9caae3264b2ea3e3286e558d56eec5f"
 
 [[files]]
 file = "config/mckit/chat.json"
-hash = "ed048eafb1986b1eb8db85c074afc0200edce294ce2c2bcfc92df17ab3be093a"
+hash = "570a4c1bb78a47acadc5ab4560f61e164493201d8c4f92d38a5e77086d7b2966"
 
 [[files]]
 file = "config/mckit/emotes.json"
@@ -122,7 +142,7 @@ hash = "d2915f124d29642d73e86a7d5c338059760b6dff9eb79636c3aff415f0aad7a0"
 
 [[files]]
 file = "config/mckit/text/hud.json"
-hash = "3103eb1ea3d760c9a85f0b131557b33bfbc3e04053764e3b5cc89b636e583490"
+hash = "45e5695c21bbe5223598debf0a6ea039464a9a361e1efe16a641d0d8c514aa70"
 
 [[files]]
 file = "config/mckit/text/mods.json"
@@ -134,7 +154,7 @@ hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "9f371bb2712b43ff6f236d2602bbdfbcd1c585d9e4abd606b95c58a783feeb3e"
+hash = "64bb1b2d05c4161695fb2bf4ff7b2c02ee6bb963219c06ffcf34c21c4d3123cf"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -147,6 +167,10 @@ hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 [[files]]
 file = "config/mckit/voice.json"
 hash = "fa16119800ed4a9d3541fa29a131e268affa9619284abf52bb21b1bd6a5729f1"
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "2a2c02daa14cc72f5c9a2034edfcf42abc2ff29cd7cc1523bf6fb52e1467bebd"
 
 [[files]]
 file = "config/mts/lang/belroftmotors/ko_kr.json"
@@ -206,8 +230,12 @@ file = "config/xaero/minimap/profiles/default.cfg"
 hash = "164516ca2b688b391e48def0e0ddde70d54be83b41218a0df3eb8f27a660d09e"
 
 [[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
+
+[[files]]
 file = "deceased-version.txt"
-hash = "a0dc8325e2fbe558e09bf7d61260ca378151b0a3f875dd8b46ecd3693e34c10b"
+hash = "027a61167f091a427fa7844dcac0c5141bafbcbdcadc7e04a93578147ab956f2"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1426,7 +1454,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.1.jar"
-hash = "b724d4e54cb7afd272dba90a5e00c51d7bcc5f37c670022c9549a6415166b3ff"
+hash = "6e63e0f4712c873d51cfc482ce57b77756ca13cc43172f7269d7f669c876ce86"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2290,7 +2318,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "abea7b0353a580483e81fa7f33bf8903b8211dd06f8dceb120f0cadc9214d43e"
+hash = "63b523427bc1b4f0f4d2237d260df3af0ce6c37527429eef4cdba825d48bd90b"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

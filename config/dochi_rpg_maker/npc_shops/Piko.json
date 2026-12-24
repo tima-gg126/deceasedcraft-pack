@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "Piko",
-  "title": "Piko's Wares",
+  "title": "피코의 물건",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:highvaluemoneyblock",
   "currencyItem": "apocalypsenow:highvaluemoneyblock",
@@ -47,7 +47,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:1s}]}",
       "currencyType": "inherit"
     },
@@ -63,7 +63,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:smite\",lvl:1s}]}",
       "productId": "item_2",
       "currencyType": "inherit"
@@ -80,7 +80,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:looting\",lvl:1s}]}",
       "productId": "item_3",
       "currencyType": "inherit"
@@ -97,7 +97,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:sweeping\",lvl:1s}]}",
       "productId": "item_4_2",
       "currencyType": "inherit"
@@ -114,7 +114,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"weaponthrow:throw\",lvl:1s}]}",
       "productId": "item_5",
       "currencyType": "inherit"
@@ -131,7 +131,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"weaponthrow:return\",lvl:1s}]}",
       "productId": "item_6",
       "currencyType": "inherit"
@@ -148,7 +148,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:unbreaking\",lvl:1s}]}",
       "productId": "item_7",
       "currencyType": "inherit"
@@ -165,7 +165,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:fortune\",lvl:1s}]}",
       "productId": "item_8",
       "currencyType": "inherit"
@@ -182,7 +182,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:efficiency\",lvl:1s}]}",
       "productId": "item_9",
       "currencyType": "inherit"
@@ -199,7 +199,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:silk_touch\",lvl:1s}]}",
       "productId": "item_10",
       "currencyType": "inherit"
@@ -216,7 +216,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:protection\",lvl:1s}]}",
       "productId": "item_11",
       "currencyType": "inherit"
@@ -233,7 +233,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:fire_protection\",lvl:1s}]}",
       "productId": "item_12",
       "currencyType": "inherit"
@@ -250,7 +250,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:blast_protection\",lvl:1s}]}",
       "productId": "item_13",
       "currencyType": "inherit"
@@ -267,7 +267,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:projectile_protection\",lvl:1s}]}",
       "productId": "item_14",
       "currencyType": "inherit"
@@ -284,7 +284,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:1s}]}",
       "productId": "item_15",
       "currencyType": "inherit"
@@ -301,7 +301,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:respiration\",lvl:1s}]}",
       "productId": "item_16",
       "currencyType": "inherit"
@@ -318,7 +318,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:feather_falling\",lvl:1s}]}",
       "productId": "item_17",
       "currencyType": "inherit"
@@ -335,7 +335,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:1s}]}",
       "productId": "item_18",
       "currencyType": "inherit"
@@ -352,7 +352,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:fire_aspect\",lvl:1s}]}",
       "productId": "item_19",
       "currencyType": "inherit"
@@ -369,7 +369,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"minecraft:knockback\",lvl:1s}]}",
       "productId": "item_20",
       "currencyType": "inherit"
@@ -386,7 +386,7 @@
         "intervalTicks": 8000,
         "nextGameTime": 0
       },
-      "action": "say Count them before dusk.",
+      "action": "say 해가 지기 전에 세어 보세요.",
       "nbt": "{StoredEnchantments:[{id:\"shield_overhaul:vigor\",lvl:1s}]}",
       "productId": "item_21",
       "currencyType": "inherit"

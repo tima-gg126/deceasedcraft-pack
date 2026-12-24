@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "GrampsBartley_shop",
-  "title": "Gramps's Shop",
+  "title": "바틀리 할아버지의 상점",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:beer",
   "currencyItem": "apocalypsenow:beer",

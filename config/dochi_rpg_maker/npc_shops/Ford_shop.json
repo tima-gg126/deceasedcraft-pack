@@ -2,7 +2,7 @@
   "type": "npc_shop",
   "schemaVersion": 2,
   "id": "Ford_shop",
-  "title": "Ford's Garage",
+  "title": "포드의 차고",
   "titleTranslationKey": false,
   "currency": "apocalypsenow:money",
   "currencyItem": "apocalypsenow:money",

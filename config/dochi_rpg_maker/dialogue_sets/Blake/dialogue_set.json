@@ -1,0 +1,614 @@
+{
+  "format": "dochi_rpg_maker.dialogue_set",
+  "version": 1,
+  "setName": "Blake",
+  "enabled": true,
+  "globals": {
+    "ftb": true,
+    "geckolib": false,
+    "shopScript": false
+  },
+  "globalCompatibility": {
+    "ftb": true,
+    "geckolib": false,
+    "shopScript": false
+  },
+  "dialogueDefaultGui": {
+    "guiSource": "custom",
+    "guiJsonSubPath": "",
+    "guiJsonFileName": "blake_sleep.json",
+    "guiJsonPath": "blake_sleep.json"
+  },
+  "nodes": {
+    "start": {
+      "type": "start",
+      "text": "",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [
+        {
+          "mode": "and",
+          "actionType": "goto",
+          "conditions": [],
+          "actions": [],
+          "linkMode": "internal",
+          "goto": "general"
+        }
+      ],
+      "choice": [],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "speakerMode": "npc",
+      "titleTranslationKey": false,
+      "title": "",
+      "textAlignment": "left"
+    },
+    "blake_1.1": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killordure.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killordure.1",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killordure.answer.1",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_1.2"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_sleep.json"
+      }
+    },
+    "blake_1.2": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killordure.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killordure.2",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killordure.answer.2",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_1.3"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_bright.json"
+      }
+    },
+    "blake_1.3": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killordure.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killordure.3",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killordure.answer.3",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_1.4"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_tired.json"
+      }
+    },
+    "blake_1.4": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killordure.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killordure.4",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killordure.answer.4",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_1.5"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_sleep.json"
+      }
+    },
+    "blake_1.5": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killordure.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killordure.5",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killordure.answer.5",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "command",
+              "command": "advancement grant @s only deceasedcraft:npcs/blake",
+              "value": "advancement grant @s only deceasedcraft:npcs/blake"
+            },
+            {
+              "type": "ftb_complete",
+              "quest": "424C414B45000020"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_lean.json"
+      }
+    },
+    "blake_2.1": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killrod.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killrod.1",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killrod.answer.1",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "ftb_complete",
+              "quest": "424C414B45000021"
+            },
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_2.2"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_tired.json"
+      }
+    },
+    "blake_2.2": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.killrod.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.killrod.2",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.killrod.answer.2",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_lean.json"
+      }
+    },
+    "blake_3.1": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.pillow.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.pillow.1",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.pillow.answer.1",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "ftb_complete",
+              "quest": "424C414B45000022"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_lean.json"
+      }
+    },
+    "blake_4.1": {
+      "type": "general",
+      "speakerMode": "custom",
+      "title": "npc.deceasedcraft.blake.quest.pillow.title",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.quest.epilogue.1",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.blake.quest.epilogue.answer.1",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "ftb_complete",
+              "quest": "424C414B45000023"
+            },
+            {
+              "type": "ftb_complete",
+              "quest": "424C414B45000024"
+            },
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left",
+      "dialogueGuiOverride": {
+        "enabled": true,
+        "guiJsonPath": "blake_pillow.json"
+      }
+    },
+    "chat_1.1": {
+      "type": "general",
+      "speakerMode": "npc",
+      "title": "",
+      "titleTranslationKey": false,
+      "text": "npc.deceasedcraft.blake.dialogue.response.chat.1",
+      "textTranslationKey": false,
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.dialogue.continue",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [],
+          "actions": [
+            {
+              "type": "close"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake"
+      },
+      "textStyles": [],
+      "textAlignment": "left"
+    },
+    "general": {
+      "type": "general",
+      "title": "",
+      "text": "npc.deceasedcraft.blake.dialogue",
+      "textTranslationKey": true,
+      "conditionMode": "and",
+      "conditions": [],
+      "routes": [],
+      "choice": [
+        {
+          "label": "npc.deceasedcraft.dialogue.quest",
+          "labelTranslationKey": true,
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_1.1"
+            }
+          ],
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb",
+              "op": "not_completed",
+              "key": "424C414B45000020"
+            }
+          ]
+        },
+        {
+          "label": "npc.deceasedcraft.blake.dialogue.response.chat",
+          "labelTranslationKey": true,
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "chat_1.1"
+            }
+          ],
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb",
+              "op": "completed",
+              "key": "424C414B45000020"
+            }
+          ]
+        },
+        {
+          "label": "npc.deceasedcraft.blake.dialogue.response.trade",
+          "labelTranslationKey": true,
+          "actions": [
+            {
+              "type": "go_shop",
+              "shop": "Blake_shop",
+              "value": "Blake_shop"
+            }
+          ],
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb",
+              "op": "completed",
+              "key": "424C414B45000024"
+            }
+          ]
+        },
+        {
+          "label": "npc.deceasedcraft.dialogue.quest",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb_task",
+              "op": "completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000021",
+              "task": 0
+            },
+            {
+              "type": "ftb_task",
+              "op": "not_completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000021",
+              "task": 1
+            }
+          ],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_2.1"
+            }
+          ]
+        },
+        {
+          "label": "npc.deceasedcraft.dialogue.quest",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb_task",
+              "op": "completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000022",
+              "task": 0
+            },
+            {
+              "type": "ftb_task",
+              "op": "not_completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000022",
+              "task": 1
+            }
+          ],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_3.1"
+            }
+          ]
+        },
+        {
+          "label": "npc.deceasedcraft.dialogue.quest",
+          "labelTranslationKey": false,
+          "conditionMode": "and",
+          "conditions": [
+            {
+              "type": "ftb_task",
+              "op": "completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000023",
+              "task": 0
+            },
+            {
+              "type": "ftb_task",
+              "op": "not_completed",
+              "advancement": "",
+              "faction": "",
+              "key": "424C414B45000023",
+              "task": 1
+            }
+          ],
+          "actions": [
+            {
+              "type": "goto",
+              "linkMode": "internal",
+              "value": "blake_4.1"
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "kind": "set",
+        "setName": "Blake",
+        "cnpcDialogId": 88,
+        "cnpcDialogTitle": "Exhausted Technician - 1-1"
+      },
+      "textFx": {
+        "image": [
+          {
+            "fxUid": "blake_88_portrait",
+            "type": "image",
+            "target": "image_1",
+            "lifecycle": "until_next",
+            "asset": {
+              "path": "textures/Blake/blake1.png"
+            },
+            "render": {
+              "crop": {
+                "enabled": false,
+                "x": 0,
+                "y": 0,
+                "w": 0,
+                "h": 0
+              },
+              "scale": 100,
+              "offsetX": 0,
+              "offsetY": 0,
+              "sidePadding": 0,
+              "softness": 0
+            },
+            "delay": {
+              "show": 0,
+              "hide": 0
+            }
+          }
+        ],
+        "sound": [],
+        "npc": []
+      },
+      "titleTranslationKey": false,
+      "textStyles": [],
+      "speakerMode": "npc",
+      "textAlignment": "left"
+    }
+  },
+  "blueprintNodePositions": {},
+  "current": "general"
+}
