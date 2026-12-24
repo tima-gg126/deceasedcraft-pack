@@ -1,9 +1,9 @@
 {
- "version": "0.3.4",
+ "version": "0.3.5",
  "minecraft": "1.20.1",
  "forge": "47.4.10",
  "memory": 7168,
- "server": null,
+ "server": "34.47.91.158",
  "base_id": "10354656",
  "base_url": "https://mediafilez.forgecdn.net/files/10354/656/DeceasedCraft_Beta_5.11.22.zip",
  "base_sha1": "f32e338ca98f620d75c4b4bf36a10ec1c0b698a0",

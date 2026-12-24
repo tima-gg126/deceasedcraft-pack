@@ -154,7 +154,7 @@ hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "64bb1b2d05c4161695fb2bf4ff7b2c02ee6bb963219c06ffcf34c21c4d3123cf"
+hash = "3c57b5cb018714fa9f8ba8d2399f97bbc254004f186ede46c048164555bdb371"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -235,7 +235,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "027a61167f091a427fa7844dcac0c5141bafbcbdcadc7e04a93578147ab956f2"
+hash = "d5d1d767be9218f02ebda081a83a2b2fede85055e910e5a94a09329966486fcc"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -2318,7 +2318,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "63b523427bc1b4f0f4d2237d260df3af0ce6c37527429eef4cdba825d48bd90b"
+hash = "5eae7a6a2cfd65a0de5d3191baefdf98c9c43717e3794dc28dab87eb98f51526"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
@@ -2404,6 +2404,11 @@ metafile = true
 file = "resourcepacks/zombie-extreme-sound-fix.pw.toml"
 hash = "417a7c2fc1ccf449958b595d5c639696b4f458e819407a41057d8e2e32774ff7"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "fb1b896a517169240ce56e0ec81523f871c9d78124d48d7293b2575e54e7fe14"
+preserve = true
 
 [[files]]
 file = "shaderpacks/bliss-v2-1-2-chocapic13-shaders-edit.pw.toml"
