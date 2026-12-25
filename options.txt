@@ -107,7 +107,7 @@ key_key.spectatorOutlines:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.f:ALT
 key_key.saveToolbarActivator:key.keyboard.unknown
 key_key.loadToolbarActivator:key.keyboard.unknown
-key_key.advancements:key.keyboard.f6
+key_key.advancements:key.keyboard.l
 key_key.hotbar.1:key.keyboard.1
 key_key.hotbar.2:key.keyboard.2
 key_key.hotbar.3:key.keyboard.3
@@ -118,7 +118,7 @@ key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_key.dungeonconfig.open:key.keyboard.unknown
-key_key.puffish_skills.open:key.keyboard.f10
+key_key.puffish_skills.open:key.keyboard.k
 key_key.entityculling.toggle:key.keyboard.unknown
 key_key.biomebeats.open_config:key.keyboard.unknown
 key_key.biomebeats.open_debug_screen:key.keyboard.unknown
@@ -149,7 +149,7 @@ key_key.whisper:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.comma
 key_key.disable_voice_chat:key.keyboard.unknown
 key_key.hide_icons:key.keyboard.unknown
-key_key.voice_chat:key.keyboard.f9
+key_key.voice_chat:key.keyboard.period
 key_key.voice_chat_settings:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.unknown
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
@@ -330,7 +330,7 @@ key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
 key_key.ftbteams.open_gui:key.keyboard.unknown
-key_key.ftbquests.quests:key.keyboard.f7
+key_key.ftbquests.quests:key.keyboard.j
 key_key.incontrol.debug_mob:key.keyboard.unknown
 key_key.tacz.unload.desc:key.keyboard.r:ALT
 key_key.tacz.aim.desc:key.mouse.right
@@ -406,7 +406,7 @@ key_fancytrinkets.key.toggle8:key.keyboard.unknown
 key_Open configuration screen:key.keyboard.p
 key_Import Packs (Developers Only):key.keyboard.unknown
 key_key.ivvehiclealign.align:key.mouse.middle
-key_key.ivvehiclealign.auto_hover:key.keyboard.k
+key_key.ivvehiclealign.auto_hover:key.keyboard.semicolon
 key_key.raws_visual_keybinder.open_screen:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_1:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_2:key.keyboard.unknown

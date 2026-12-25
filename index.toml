@@ -26,7 +26,7 @@ hash = "a960491663d5e65f6637f4ef9c8e2dea9ee6514e33a096ea90d7c9d7dfe4525a"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "19a14322c4b7425f26e1944c5abfc83e4495d433a860a84f257d71756101cc51"
+hash = "a3b6a18b7298f21760346b4db36f6eabe6a524eae85168e755bf5e9640c268a8"
 
 [[files]]
 file = "config/dochi_rpg_maker/dialogue_sets/Blake/dialogue_set.json"
@@ -130,7 +130,7 @@ hash = "01e7b333773c9070592214cd2c69f4d377e5c8b6e1067c7c1ec6391a7948bf0c"
 
 [[files]]
 file = "config/mckit/keyhints.json"
-hash = "cbf7c2685a3f7a2a3607639ab199f2c7f574878c983a253b782432a8fb4bb2fa"
+hash = "0e6da17756965b08e4a7a8e764ac249ace7a8874da761764c8f4142c8cc05f25"
 
 [[files]]
 file = "config/mckit/parts.txt"
@@ -158,7 +158,7 @@ hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "57f375727408c647e99945da0ee3a21e0f4de5899bcda6cbc69d28a63bc0db30"
+hash = "50f707d34c9e5dbfa8cd6ad9c4597a9e4274206eedcc65b176fa81b6f3e091ae"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -170,7 +170,7 @@ hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "6d7ff4be0be7debf12dc50067f10057f5d85815ef89e542bc291bc2c893cbbbb"
+hash = "2e376439ec341f14ae018b8aa4796b9336702e6a59d6c42b91f61d84baac9807"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -243,7 +243,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "6d7ff4be0be7debf12dc50067f10057f5d85815ef89e542bc291bc2c893cbbbb"
+hash = "2e376439ec341f14ae018b8aa4796b9336702e6a59d6c42b91f61d84baac9807"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -2311,7 +2311,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "147a4028deb726dbe60f70667354b30d7952fb832d44d8e64c5e10fd21d36c79"
+hash = "054a8c1534ac96ad5df1ab82119c46f02a3a9bf15f85a71a0bc4ef7bd2df8da6"
 preserve = true
 
 [[files]]
@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "2a86318bccd78cd988c6c8271188498b53911e7759778bf731d38985d2485c0d"
+hash = "98eb5ffd4b4113dfb4f6a74970f7185bc2a3c095b86be21d68d67a914790d182"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

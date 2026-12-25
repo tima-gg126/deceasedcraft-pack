@@ -21,7 +21,7 @@
      ],
      [
       "key.puffish_skills.open",
-      "기술"
+      "스킬"
      ],
      [
       "key.legendarysurvivaloverhaul.body_health",
@@ -152,6 +152,10 @@
      [
       "mts:AIRCRAFT_ARCADE",
       "쉬운 조종"
+     ],
+     [
+      "key.ivvehiclealign.auto_hover",
+      "제자리 비행 (헬기)"
      ],
      [
       "mts:AIRCRAFT_CHANGEVIEW",
