@@ -137,6 +137,10 @@ file = "config/mckit/parts.txt"
 hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
 
 [[files]]
+file = "config/mckit/report.json"
+hash = "f9000c0fa041d475c141381287deb6b7ef6d99d5da934c83ccfe5ff6f2835cb9"
+
+[[files]]
 file = "config/mckit/text.json"
 hash = "d2915f124d29642d73e86a7d5c338059760b6dff9eb79636c3aff415f0aad7a0"
 
@@ -154,7 +158,7 @@ hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "3c57b5cb018714fa9f8ba8d2399f97bbc254004f186ede46c048164555bdb371"
+hash = "57f375727408c647e99945da0ee3a21e0f4de5899bcda6cbc69d28a63bc0db30"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -163,6 +167,10 @@ hash = "ae074141b10fdcf592f6dd8fa8b5d71f9375f4e60d356c9042d3283773a40538"
 [[files]]
 file = "config/mckit/vehicles.json"
 hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
+
+[[files]]
+file = "config/mckit/version.txt"
+hash = "6d7ff4be0be7debf12dc50067f10057f5d85815ef89e542bc291bc2c893cbbbb"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -235,7 +243,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "d5d1d767be9218f02ebda081a83a2b2fede85055e910e5a94a09329966486fcc"
+hash = "6d7ff4be0be7debf12dc50067f10057f5d85815ef89e542bc291bc2c893cbbbb"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1453,8 +1461,8 @@ hash = "7ca58e509c5798520e84cffbd8a4a6d629c811e16656761eea2d9055b73fa21a"
 metafile = true
 
 [[files]]
-file = "mods/mckit-0.8.1.jar"
-hash = "6e63e0f4712c873d51cfc482ce57b77756ca13cc43172f7269d7f669c876ce86"
+file = "mods/mckit-0.8.2.jar"
+hash = "19519a5c0bdf28c10a336932a01fa5b815adb7e0214aa5715d7dbf69a3ced0fe"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2318,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "5eae7a6a2cfd65a0de5d3191baefdf98c9c43717e3794dc28dab87eb98f51526"
+hash = "2a86318bccd78cd988c6c8271188498b53911e7759778bf731d38985d2485c0d"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
