@@ -158,7 +158,7 @@ hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "50f707d34c9e5dbfa8cd6ad9c4597a9e4274206eedcc65b176fa81b6f3e091ae"
+hash = "31a417768783f7a22f5d06707cd40105938fb9ea1c4d5a617b302c0c3af56d62"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -170,7 +170,7 @@ hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "2e376439ec341f14ae018b8aa4796b9336702e6a59d6c42b91f61d84baac9807"
+hash = "ad5adcac95aff5c3ad7deea82369f78901765729dbc12933056cad1483e27f39"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -243,7 +243,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "2e376439ec341f14ae018b8aa4796b9336702e6a59d6c42b91f61d84baac9807"
+hash = "ad5adcac95aff5c3ad7deea82369f78901765729dbc12933056cad1483e27f39"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1462,7 +1462,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "19519a5c0bdf28c10a336932a01fa5b815adb7e0214aa5715d7dbf69a3ced0fe"
+hash = "2af5b5b2d7b368ae7f36ef2c07fc0abf42b84f4779e4fc9b3fe7f6419ad4eda0"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2326,7 +2326,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "98eb5ffd4b4113dfb4f6a74970f7185bc2a3c095b86be21d68d67a914790d182"
+hash = "0602433f1ec34aec52cf65bbaf4a3191b06b0eba7daea10695fc0ba71e00a873"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
