@@ -162,7 +162,7 @@ hash = "d10d98d3ac5d5c076e78ac2cfc3cb3120f76b4a2d66cb15e20f701014a88af59"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "011b5142744de1868ae5eedc40992b4d0fcf4768936550bb3ae6c279ea18bca1"
+hash = "df92bfdbe425b1de612c02c90e338c0b686b601efd2d22ff112ebc0027cd52ec"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -174,7 +174,7 @@ hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "986489ec745f6b45b3e46d0c11e947631c79c6703097e1a5d25624b11a8bec60"
+hash = "9c9a2728fbc8f59e74b3ae5a1223a13f641f61d677aa5f892d1b0d7ab5e9cf6e"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -247,7 +247,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "986489ec745f6b45b3e46d0c11e947631c79c6703097e1a5d25624b11a8bec60"
+hash = "9c9a2728fbc8f59e74b3ae5a1223a13f641f61d677aa5f892d1b0d7ab5e9cf6e"
 
 [[files]]
 file = "kubejs/assets/apocalypsenow/lang/ko_kr.json"
@@ -1546,7 +1546,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "aedd424623b6ef023d27fc79f868b0f30598659da608de08c4233f999e63b3df"
+hash = "7182911e0e70945106258ee74956d2356e1ad495c4ca2fe21c8817452a369c80"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2410,7 +2410,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "442e82c4eec27bd85af07f312bcd32cf7ef83681dcdda75758d583d8de1f59d2"
+hash = "6b44e7c83a08eaf802185559f42bd29a644dbdfa572d57788e83d299172d903b"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
