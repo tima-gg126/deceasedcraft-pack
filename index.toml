@@ -137,6 +137,10 @@ file = "config/mckit/parts.txt"
 hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
 
 [[files]]
+file = "config/mckit/quests.json"
+hash = "57c039dead52c542d3b3bf1ca79b46a1d83cd0a87eab6e6034cdf8cf0c5d3d82"
+
+[[files]]
 file = "config/mckit/report.json"
 hash = "f9000c0fa041d475c141381287deb6b7ef6d99d5da934c83ccfe5ff6f2835cb9"
 
@@ -154,11 +158,11 @@ hash = "f6c38e8e0646aa6ac23a31c0802f098476c675173f9534318b2fe2c1361c922b"
 
 [[files]]
 file = "config/mckit/text/settings.json"
-hash = "5a208b1eddeffda177f4a156df4057ec7b6d9514216c6315423635212389ddbf"
+hash = "d10d98d3ac5d5c076e78ac2cfc3cb3120f76b4a2d66cb15e20f701014a88af59"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "eeb3cdeeff8cd556d0dcc15894701e6aee021a6126ad6bf9edc614ec2063cb22"
+hash = "011b5142744de1868ae5eedc40992b4d0fcf4768936550bb3ae6c279ea18bca1"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -170,7 +174,7 @@ hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "19754aefd27e92de8c47211fbc5bb30d95e85a61128529c448e75c47e7c0db8d"
+hash = "986489ec745f6b45b3e46d0c11e947631c79c6703097e1a5d25624b11a8bec60"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -186,11 +190,11 @@ hash = "1220e713e34c2b5fcec4b6fbd58466317b3931e9cc5798ac82eef70dbd0df4fc"
 
 [[files]]
 file = "config/mts/lang/mts/ko_kr.json"
-hash = "0e11063ec8825b9c8f817ec06f1f239c6675bbec8cce7525f369e52a193c8259"
+hash = "21a3e561e0c7864764f327473d3ff8c1c56812a62a38044f319a94d48b460a9a"
 
 [[files]]
 file = "config/mts/lang/mtsofficialpack/ko_kr.json"
-hash = "f8f0fb6d05a5e69dd165c41fa2e85a16ec4a54eaeffab8662e81f5159bc8794f"
+hash = "12ad71023114a5591d46f89ae4db4cf6163ef5299635e8f7b5eaa5626bc5651b"
 
 [[files]]
 file = "config/mts/lang/oamp/ko_kr.json"
@@ -243,7 +247,87 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "19754aefd27e92de8c47211fbc5bb30d95e85a61128529c448e75c47e7c0db8d"
+hash = "986489ec745f6b45b3e46d0c11e947631c79c6703097e1a5d25624b11a8bec60"
+
+[[files]]
+file = "kubejs/assets/apocalypsenow/lang/ko_kr.json"
+hash = "59bd840109de15b776d15de22a5960706fdc2a5543d509e5e220bed23d2b3a94"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/aluminum_armor_plate.json"
+hash = "6cfce0b496ef821cd82bbd630347c5d1242bd9a3d87bb84efa13731a3982c643"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/brass_armor_plate.json"
+hash = "7e4295b564b7fb7753fbfb02963c6cee907e919bdee8f94a88776bfe33297531"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/centro_carbide_armor_plate.json"
+hash = "c55f3ef09e6f820f7879ec06f21053d088ecc5cca68ce829d0ffedb6ff2c729c"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/cloggrum_armor_plate.json"
+hash = "7c9f2e4b717f9e74f725d71c2ea655fec3b118707491f83c9984d441eaa4a0d7"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/constantan_armor_plate.json"
+hash = "863ac4156b7b3b0422fe2482f0243a13a17fb7587b74f67879501b67d41a6822"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/electrum_armor_plate.json"
+hash = "73d27cb753805238cb12352440504ecd38de857b6f8de38d0d6f3a62d62c187b"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/froststeel_armor_plate.json"
+hash = "9464c153f02f5fa2ef1bb8857a3fe8d2692123a3cb772dfa95b9dbd168e2bc42"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/gold_armor_plate.json"
+hash = "7a56c6c0634780cdbffc117abbec5f949e0d059f8010c1b6e0e1b1ccba5eee86"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/incomplete_falconnestas_chestplate.json"
+hash = "dae77e2af0a7ecfa844354a5955fae20b3075e5c6178b6a1fa3b2513d2a9d3e8"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/incomplete_plagueas_helmet.json"
+hash = "a551800d7134f02387cf4f4b46df0efdf9e9e3992bbe41ebc1d1124c0901616e"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/incomplete_wingsofprismas_chestplate.json"
+hash = "61b8127a876b9499c39843ef017ef1673935886a17662cafe17d34c9f49db9e5"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/iron_armor_plate.json"
+hash = "86d8cf2f3af8c81357d9c28719b16601e9486ee33ecc0327ec35ae934a011589"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/lead_armor_plate.json"
+hash = "f6e84dacc1a21854dce62c024345503312483a201b7bd4ca857b403f6bea80c0"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/netherite_armor_plate.json"
+hash = "2080f8c02a47f5437186efe8d02519f2bbf3d76eaedd80976c98f4a6cc29bbb8"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/nickel_armor_plate.json"
+hash = "48c0f2bd05ec55fadb033b0b7dd31db0b9c0753257b7417918ef611c79d0d508"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/silver_armor_plate.json"
+hash = "aef778bc9f4b9539a398be36140f33166a67e8b5336a234ce4a4e1db0feadd18"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/steel_armor_plate.json"
+hash = "9ccbb87e8d6abcbe2503ce791bec40757161acc52404908851ed4c4f6b5ac062"
+
+[[files]]
+file = "kubejs/assets/deceasedcraft/models/item/uranium_armor_plate.json"
+hash = "ee0d2fd49e05779f99f8c4555cdf8c83b1e9acd4840d0e198c2702d9740ec783"
+
+[[files]]
+file = "kubejs/client_scripts/kr_same_names.js"
+hash = "2a9815b731f157919a9a87391702ce5dd3184b8d27826daafb27bd2f132f0b03"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1462,7 +1546,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "b8a818366dcab0f872985bbc5b958adace25f7a318465b691b58bc8e5ed9f492"
+hash = "aedd424623b6ef023d27fc79f868b0f30598659da608de08c4233f999e63b3df"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2326,7 +2410,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "23d71a1b562a4d81bff217586ed5dcad795a2f20224cfd37c54da2a28e8eff62"
+hash = "442e82c4eec27bd85af07f312bcd32cf7ef83681dcdda75758d583d8de1f59d2"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
