@@ -213,7 +213,7 @@ key_keybind.questlog:key.keyboard.unknown
 key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.patpat_forge_port.pat:key.mouse.4
 key_chloride.zoom:key.keyboard.unknown
-key_key.ssrcamerafixes.shoulder_cycle:key.keyboard.o
+key_key.ssrcamerafixes.shoulder_cycle:key.keyboard.o:ALT
 key_create_radar.key.binocular.use:key.keyboard.v
 key_create_radar.key.binocular.fire:key.mouse.left
 key_key.ponder.ponder:key.keyboard.w
@@ -469,5 +469,7 @@ onboardAccessibility:false
 key_key.emotecraft.debug:key.keyboard.unknown
 key_key.emotecraft.fastchoose:key.keyboard.unknown
 key_key.emotecraft.stop:key.keyboard.unknown
+key_key.mckit.building:key.keyboard.u
 key_key.mckit.emote:key.keyboard.g
+key_key.mckit.fishing:key.keyboard.o
 key_key.mckit.hints:key.keyboard.f4

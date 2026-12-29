@@ -1,0 +1,12 @@
+{
+  "commonMaterialLists": [
+    [
+      "tags:plates/steel:4",
+      "mts:mtsofficialpack.screws:4",
+      "immersiveengineering:circuit_board:1",
+      "tags:dyes/white:1",
+      "tags:dyes/green:1",
+      "minecraft:glass_pane:1"
+    ]
+  ]
+}

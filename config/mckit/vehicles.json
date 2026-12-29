@@ -164,6 +164,10 @@
   "Switch it off before maneuvering or landing.": "§0방향을 바꾸거나 착륙하기 전에 끄세요.",
   "The §6AUTOPILOT§f switch makes the plane fly level.": "§4자동 조종§0은 비행기를 수평으로 유지합니다.",
   "Switch it off for any manouver.": "§0방향을 바꿀 때는 끄세요.",
-  "§6[[keybind.aircraft.flaps_u]] / [[keybind.aircraft.flaps_d]]§f raise / lower the flaps.": "§6[[keybind.aircraft.flaps_u]] / [[keybind.aircraft.flaps_d]]§0 플랩 올리기 / 내리기"
+  "§6[[keybind.aircraft.flaps_u]] / [[keybind.aircraft.flaps_d]]§f raise / lower the flaps.": "§6[[keybind.aircraft.flaps_u]] / [[keybind.aircraft.flaps_d]]§0 플랩 올리기 / 내리기",
+  "MTS Official Vehicle Pack": "MTS 공식 차량 팩",
+  "MTS Official Automobile Pack": "MTS 공식 자동차 팩",
+  "Belroft Motors Pack": "벨로프트 모터스 팩",
+  "Immersive Vehicles (formerly MTS)": "이머시브 비히클"
  }
 }

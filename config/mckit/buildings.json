@@ -1,0 +1,6 @@
+{
+ "namespace": "deceasedcraft",
+ "title": "deceasedcraft.advancement.title.",
+ "registered": "deceasedcraft.building_catalog.registered",
+ "retired": "deceasedcraft:building_catalog"
+}

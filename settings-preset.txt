@@ -1,7 +1,10 @@
-id=keys-standard-2+73053b48+packs-82dfec78+opts-c69f793a+shader-1+voice-1+voicehud-57a367
+id=keys-standard-2+fadbea4f+packs-82dfec78+opts-c69f793a+shader-1+voice-1+voicehud-57a367
 [options.txt]
 key_key.advancements:key.keyboard.l
 key_key.ftbquests.quests:key.keyboard.j
 key_key.ivvehiclealign.auto_hover:key.keyboard.semicolon
+key_key.mckit.building:key.keyboard.u
+key_key.mckit.fishing:key.keyboard.o
 key_key.puffish_skills.open:key.keyboard.k
+key_key.ssrcamerafixes.shoulder_cycle:key.keyboard.o:ALT
 key_key.voice_chat:key.keyboard.period

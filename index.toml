@@ -26,7 +26,7 @@ hash = "a960491663d5e65f6637f4ef9c8e2dea9ee6514e33a096ea90d7c9d7dfe4525a"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "a3b6a18b7298f21760346b4db36f6eabe6a524eae85168e755bf5e9640c268a8"
+hash = "daa0289deb4260c6f2c50debf700961beb2cc22859381ccf47dfc380fffb130b"
 
 [[files]]
 file = "config/dochi_rpg_maker/dialogue_sets/Blake/dialogue_set.json"
@@ -121,6 +121,14 @@ file = "config/mcjtylib-client.toml"
 hash = "5d43fe86a70625fd93dedd1a0531aa38f9caae3264b2ea3e3286e558d56eec5f"
 
 [[files]]
+file = "config/mckit/books.json"
+hash = "3c763b91d1717080893dc0c567a5a68ac2b23ac5d2ce157b168b74962930cbc7"
+
+[[files]]
+file = "config/mckit/buildings.json"
+hash = "3e978a67847eac6fb1b4d7330eab631d6ba286994257e8cbc1f0ad6040a7f339"
+
+[[files]]
 file = "config/mckit/chat.json"
 hash = "570a4c1bb78a47acadc5ab4560f61e164493201d8c4f92d38a5e77086d7b2966"
 
@@ -130,7 +138,7 @@ hash = "01e7b333773c9070592214cd2c69f4d377e5c8b6e1067c7c1ec6391a7948bf0c"
 
 [[files]]
 file = "config/mckit/keyhints.json"
-hash = "0e6da17756965b08e4a7a8e764ac249ace7a8874da761764c8f4142c8cc05f25"
+hash = "1242cefda1bc1a51de6660244a658ee14758a3ea98a699ae7f887b1bbe08bdc2"
 
 [[files]]
 file = "config/mckit/parts.txt"
@@ -150,7 +158,7 @@ hash = "d2915f124d29642d73e86a7d5c338059760b6dff9eb79636c3aff415f0aad7a0"
 
 [[files]]
 file = "config/mckit/text/hud.json"
-hash = "45e5695c21bbe5223598debf0a6ea039464a9a361e1efe16a641d0d8c514aa70"
+hash = "18d0bd1db4a2c089bad1fa44a5c3f84800549817ffe8091f9540a648c795a0c9"
 
 [[files]]
 file = "config/mckit/text/mods.json"
@@ -162,7 +170,7 @@ hash = "d10d98d3ac5d5c076e78ac2cfc3cb3120f76b4a2d66cb15e20f701014a88af59"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "d1022fe44674487a34595e81badfccff7ed99dce6fb7f3abc328b7c65c1ffacc"
+hash = "b925ca8e3573359c1759409bc04ae573f5f6db8c60a507cca5b6012d1e35bcc4"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -170,11 +178,11 @@ hash = "ae074141b10fdcf592f6dd8fa8b5d71f9375f4e60d356c9042d3283773a40538"
 
 [[files]]
 file = "config/mckit/vehicles.json"
-hash = "9bdc06920f704b5d648b96703f80536e6240eb37f6dbd0a8112020cce5628f39"
+hash = "f6c349bafc05305dd73a97b1c2b6c8522538a3611ff65ddc68b91944c761bb72"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "674321dc05c5db36c4fe5c42ad6c138ae7eba5c67dd6b40321316589b6c2f9b8"
+hash = "304ee74090c149b24dd0a0c279da94cdff8469db1dda00a60560626a54c4cfec"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -183,6 +191,34 @@ hash = "fa16119800ed4a9d3541fa29a131e268affa9619284abf52bb21b1bd6a5729f1"
 [[files]]
 file = "config/midnightlib.json"
 hash = "2a2c02daa14cc72f5c9a2034edfcf42abc2ff29cd7cc1523bf6fb52e1467bebd"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/instrument_aircraft_trim.json"
+hash = "a0d026043b28fa2d4327ffb89dbc6e087b00a7c6f4e8f3fdc981f68c2e1b4596"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/pole_crossingsignal.json"
+hash = "9c9a5f4a9d5abf73288c5f504baad887151af56e29b8476ea7c1817cb27fdfc1"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/pole_flashingsignal_red.json"
+hash = "23d39264cd48830e31fc6be46e37b30022ad7723a387f6cb7e0fe011435d2ef8"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/pole_flashingsignal_yellow.json"
+hash = "c045f4aeb27a52e9cc78bcff789a57633f5212dadc403f4b1297e60d7e12428c"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/pole_streetlight.json"
+hash = "8bfabcfa13cd10dbd7e8b26a734c6dea9bf0c629f42128779109fbdc8c3f99db"
+
+[[files]]
+file = "config/mts/craftingoverrides/mtsofficialpack/pole_trafficsignal.json"
+hash = "794262134cd4303560849667aa72db4ec27619e7c7d78db47680a4863377ac23"
+
+[[files]]
+file = "config/mts/craftingoverrides/oamp/vwbus.json"
+hash = "38a52190fb7c1e03f86b5b1a68e0950fcf8e8a1e7d84c447d73e8145730cd884"
 
 [[files]]
 file = "config/mts/lang/belroftmotors/ko_kr.json"
@@ -247,11 +283,11 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "674321dc05c5db36c4fe5c42ad6c138ae7eba5c67dd6b40321316589b6c2f9b8"
+hash = "304ee74090c149b24dd0a0c279da94cdff8469db1dda00a60560626a54c4cfec"
 
 [[files]]
 file = "kubejs/assets/apocalypsenow/lang/ko_kr.json"
-hash = "59bd840109de15b776d15de22a5960706fdc2a5543d509e5e220bed23d2b3a94"
+hash = "39304b638b83f15ff9643cda9019c443d7d8d3ebdab33b58c3b6a2f64347c75f"
 
 [[files]]
 file = "kubejs/assets/deceasedcraft/models/item/aluminum_armor_plate.json"
@@ -327,7 +363,7 @@ hash = "ee0d2fd49e05779f99f8c4555cdf8c83b1e9acd4840d0e198c2702d9740ec783"
 
 [[files]]
 file = "kubejs/client_scripts/kr_same_names.js"
-hash = "2a9815b731f157919a9a87391702ce5dd3184b8d27826daafb27bd2f132f0b03"
+hash = "0924a900f343a575cfa6bf0fbb75da6090c0e6a118cc4b1e11290609e9f9a4b2"
 
 [[files]]
 file = "mods/1-16-5-1-20-1-belroft-motors-mk-17-5.pw.toml"
@@ -1546,7 +1582,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "9f0fe929ef3270cfdde439d288f7d384a5dbd81116eaf1aa06c0608c45bfce75"
+hash = "b68ad6a3fd0ca32e38f3c71f1f14d4f66a31108aacc6bdf96f8e42894d12e1ef"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2395,7 +2431,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "054a8c1534ac96ad5df1ab82119c46f02a3a9bf15f85a71a0bc4ef7bd2df8da6"
+hash = "031ffabb297d4f0be2a238da13e38860e997b87be9b6b4c4981cb59cc2447af8"
 preserve = true
 
 [[files]]
@@ -2410,7 +2446,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "84824d4f8f23bd072183a854d246f069408aefdd1632bd75b0cb1075a39b2846"
+hash = "3e83b69d02782df08ccf225d760fa8da31ae50f38c54fdb7890f6704fc95b25a"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
@@ -2535,4 +2571,4 @@ hash = "70f1f0d89dc2e8428d82f755071e87ea94637236d389ad658691be6eae0329f1"
 
 [[files]]
 file = "tacz/suffuse_default_gun/assets/suffuse/lang/ko_kr.json"
-hash = "aab91fc578fdd5dc654133349c85f3217104ee99f51e2d144f4bc5298ed9e13f"
+hash = "7b39ffe190ca1f7fb428736d4268773edf9e6d4cbdcd97576b5933150f9b7351"

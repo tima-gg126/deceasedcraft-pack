@@ -1,0 +1,87 @@
+[
+ {
+  "name": "낚시 도감",
+  "about": "잡은 물고기와 이 근처에서 잡히는 물고기, 낚시하는 법과 장비",
+  "icon": "starcatcher:starcatcher_guide",
+  "open": "starcatcher"
+ },
+ {
+  "name": "음식 책",
+  "about": "지금까지 먹어 본 음식과 다음 체력까지 남은 가짓수",
+  "icon": "solcarrot:food_book",
+  "open": "food",
+  "quests": [
+   "7DE11DC0814007B7"
+  ]
+ },
+ {
+  "name": "파쿠르 안내서",
+  "about": "벽 타기, 구르기, 집라인 같은 몸놀림",
+  "icon": "patchouli:guide_book",
+  "book": "parcool:parcool_guide",
+  "open": "patchouli parcool:parcool_guide",
+  "quests": [
+   "0ADB273B086B45AE"
+  ]
+ },
+ {
+  "name": "동물 우리 안내서",
+  "about": "동물을 우리 하나에 모아 기르고 재료 얻기",
+  "icon": "patchouli:guide_book",
+  "book": "animal_pen:guide_book",
+  "open": "patchouli animal_pen:guide_book",
+  "quests": [
+   "06C9A5C4349B3C54"
+  ]
+ },
+ {
+  "name": "자동차 설명서",
+  "about": "차를 조립하고 연료를 넣고 운전하는 법",
+  "icon": "mts:mts.handbook_car",
+  "open": "vehicle mts handbook_car",
+  "quests": [
+   "47A75BABD36B8507"
+  ]
+ },
+ {
+  "name": "비행기 설명서",
+  "about": "비행기와 헬리콥터의 이륙, 조종, 착륙",
+  "icon": "mts:mts.handbook_plane",
+  "open": "vehicle mts handbook_plane",
+  "quests": [
+   "1A5112BB810D113E"
+  ]
+ },
+ {
+  "name": "스카이호크 설명서",
+  "about": "스카이호크 비행기의 조종석과 비행 순서",
+  "icon": "mts:mtsofficialpack.manual_skyhawk",
+  "open": "vehicle mtsofficialpack manual_skyhawk"
+ },
+ {
+  "name": "엔지니어의 설명서",
+  "about": "코크스 오븐, 용광로, 전력, 큰 기계 짓는 모양",
+  "icon": "immersiveengineering:manual",
+  "open": "engineer",
+  "quests": [
+   "342E245EB682A6A2"
+  ]
+ },
+ {
+  "name": "시큐리티크래프트 설명서",
+  "about": "비밀번호 문, 감시 카메라, 지뢰 같은 보안 장치",
+  "icon": "securitycraft:sc_manual",
+  "open": "security"
+ },
+ {
+  "name": "원자로 안내서",
+  "about": "원자로와 터빈 짓기, 연료와 냉각",
+  "icon": "patchouli:guide_book",
+  "book": "bigreactors:erguide",
+  "open": "patchouli bigreactors:erguide",
+  "quests": [
+   "1256A9DA47EE3A51",
+   "41830E0BC8BA2245"
+  ]
+ }
+]

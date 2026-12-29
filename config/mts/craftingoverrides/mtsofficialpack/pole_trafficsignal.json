@@ -1,0 +1,17 @@
+{
+  "commonMaterialLists": [
+    [
+      "tags:dyes/red:1",
+      "tags:dyes/yellow:1",
+      "tags:dyes/lime:1",
+      "tags:dusts/glowstone:3",
+      "tags:wires/copper:2",
+      "tags:plates/steel:4"
+    ]
+  ],
+  "extraMaterialLists": {
+    "": [
+      []
+    ]
+  }
+}

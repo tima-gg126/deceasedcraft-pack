@@ -26,6 +26,10 @@
      [
       "key.legendarysurvivaloverhaul.body_health",
       "몸 상태"
+     ],
+     [
+      "key.mckit.building",
+      "건물 확인"
      ]
     ]
    },
@@ -266,6 +270,15 @@
      [
       "key.immersive_aircraft.dismount",
       "내리기"
+     ]
+    ]
+   },
+   {
+    "when": "item:starcatcher: | item:minecraft:fishing_rod",
+    "rows": [
+     [
+      "key.mckit.fishing",
+      "낚시 도감"
      ]
     ]
    },

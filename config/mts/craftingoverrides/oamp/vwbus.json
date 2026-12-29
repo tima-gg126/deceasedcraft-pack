@@ -1,0 +1,27 @@
+{
+  "commonMaterialLists": [
+    [
+      "tags:plates/steel:32",
+      "tags:rods/steel:16",
+      "immersiveengineering:component_steel:8",
+      "tags:plates/aluminum:16",
+      "tags:ingots/iron:16",
+      "tags:wires/copper:16",
+      "mts:mtsofficialpack.screws:30",
+      "createbigcannons:recoil_spring:4",
+      "minecraft:glass_pane:19",
+      "minecraft:tripwire_hook:3",
+      "minecraft:lever:1",
+      "mts:mtsofficialpack.headlight:2",
+      "mts:oamp.enginevwbus:1"
+    ]
+  ],
+  "extraMaterialLists": {
+    "_yellow": [
+      [
+        "tags:dyes/yellow:2",
+        "tags:dyes/white:2"
+      ]
+    ]
+  }
+}

@@ -128,7 +128,7 @@ key_keybind.questlog:key.keyboard.unknown:NONE
 key_key.hypertube.tube_escape:key.keyboard.left.shift:NONE
 key_key.patpat_forge_port.pat:key.mouse.4:NONE
 key_chloride.zoom:key.keyboard.unknown:NONE
-key_key.ssrcamerafixes.shoulder_cycle:key.keyboard.o:NONE
+key_key.ssrcamerafixes.shoulder_cycle:key.keyboard.o:ALT
 key_create_radar.key.binocular.use:key.keyboard.v:NONE
 key_create_radar.key.binocular.fire:key.mouse.left:NONE
 key_key.ponder.ponder:key.keyboard.w:NONE

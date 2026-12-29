@@ -1,0 +1,14 @@
+{
+  "commonMaterialLists": [
+    [
+      "tags:dusts/glowstone:2",
+      "tags:wires/copper:1",
+      "tags:plates/steel:2"
+    ]
+  ],
+  "extraMaterialLists": {
+    "": [
+      []
+    ]
+  }
+}
