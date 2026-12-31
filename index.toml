@@ -170,7 +170,7 @@ hash = "d10d98d3ac5d5c076e78ac2cfc3cb3120f76b4a2d66cb15e20f701014a88af59"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "7410899eaed9208d909897250860c4528e45e500d0e978e5d5a4fbcc47bc58e5"
+hash = "c675c3c02e66a6fbf0765b102aa055aef40ae951b474b771943303cb602b460c"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -182,7 +182,7 @@ hash = "f6c349bafc05305dd73a97b1c2b6c8522538a3611ff65ddc68b91944c761bb72"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "c35a6984b68a5544f2703aa58b716f118178ae6e4c9ec6f67698dc518efe63a1"
+hash = "b8a6c4cd9e419b086b9c9321e1b727f039264d78cc8cac9680528d9b3d0637e7"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -279,7 +279,7 @@ hash = "164516ca2b688b391e48def0e0ddde70d54be83b41218a0df3eb8f27a660d09e"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "7f51e96494d1af178d28eb6e5f998384334bbec0910d36766dc2dd9ec4e4e6c3"
+hash = "152285496f7593a2821ddf8a5e7e7088a988095e518375ed99faf83e256e05e1"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
@@ -287,7 +287,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "c35a6984b68a5544f2703aa58b716f118178ae6e4c9ec6f67698dc518efe63a1"
+hash = "b8a6c4cd9e419b086b9c9321e1b727f039264d78cc8cac9680528d9b3d0637e7"
 
 [[files]]
 file = "kubejs/assets/apocalypsenow/lang/ko_kr.json"
@@ -1586,7 +1586,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "f0cc32f680e17175b467029195f559895f423377237945072d6be0cf74ad31ab"
+hash = "48dfe8c08ca0847c68bc947ffac965dd6a1ee7958b2a7009909ca8fc6ff3596e"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2450,7 +2450,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "22fe12db2a9d311927d28932a5f239c82d3936254293ab126dcbfd19f686dedd"
+hash = "9192aa7e0512e51aa05c16b35338005bdcbcc21ac1b2cb319704f7b1ef57de3a"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"
