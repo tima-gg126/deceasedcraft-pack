@@ -26,7 +26,7 @@ hash = "a960491663d5e65f6637f4ef9c8e2dea9ee6514e33a096ea90d7c9d7dfe4525a"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "daa0289deb4260c6f2c50debf700961beb2cc22859381ccf47dfc380fffb130b"
+hash = "3916309c33f07368c810326d47c9a0ddd8eda0ce7266451a992b8c6b9cc9970b"
 
 [[files]]
 file = "config/dochi_rpg_maker/dialogue_sets/Blake/dialogue_set.json"
@@ -141,10 +141,6 @@ file = "config/mckit/keyhints.json"
 hash = "1242cefda1bc1a51de6660244a658ee14758a3ea98a699ae7f887b1bbe08bdc2"
 
 [[files]]
-file = "config/mckit/parts.txt"
-hash = "cee3fc5889625b8eb17146c6357875f4c5a75c989f4ac8d3e3083d343c5cd297"
-
-[[files]]
 file = "config/mckit/quests.json"
 hash = "57c039dead52c542d3b3bf1ca79b46a1d83cd0a87eab6e6034cdf8cf0c5d3d82"
 
@@ -170,7 +166,7 @@ hash = "d10d98d3ac5d5c076e78ac2cfc3cb3120f76b4a2d66cb15e20f701014a88af59"
 
 [[files]]
 file = "config/mckit/theme-pack.zip"
-hash = "5f366b8f699505b2b7e71c1e235e499e69b7516ba460a6c30edd89d6e7fb535d"
+hash = "6caf68c1d1e5b2670b4cdf95d857f293e888840a881b55a0d8847743deb2c59b"
 
 [[files]]
 file = "config/mckit/theme.json"
@@ -182,7 +178,7 @@ hash = "f6c349bafc05305dd73a97b1c2b6c8522538a3611ff65ddc68b91944c761bb72"
 
 [[files]]
 file = "config/mckit/version.txt"
-hash = "f10b28764dafdbc681282d8f201ea36dfb94bacf2aa726411ea1d55923260bb0"
+hash = "227deafaf1bbae5a0de2f8e2504c533352f92edf1ac636c921d1472b39e046d2"
 
 [[files]]
 file = "config/mckit/voice.json"
@@ -287,7 +283,7 @@ hash = "787a6fe3a0f74bc5693c937377fc5675326ea8569ae0b70f049f0cc3f26110fb"
 
 [[files]]
 file = "deceased-version.txt"
-hash = "f10b28764dafdbc681282d8f201ea36dfb94bacf2aa726411ea1d55923260bb0"
+hash = "227deafaf1bbae5a0de2f8e2504c533352f92edf1ac636c921d1472b39e046d2"
 
 [[files]]
 file = "kubejs/assets/apocalypsenow/lang/ko_kr.json"
@@ -1586,7 +1582,7 @@ metafile = true
 
 [[files]]
 file = "mods/mckit-0.8.2.jar"
-hash = "48dfe8c08ca0847c68bc947ffac965dd6a1ee7958b2a7009909ca8fc6ff3596e"
+hash = "30f239a144f3e636326551c9cf05b6b424b6d7c1bcda11a11c4ea77ef23c2ceb"
 
 [[files]]
 file = "mods/mct-rs-mixin-1-20-1-1-1-0-b452-release.pw.toml"
@@ -2435,7 +2431,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "031ffabb297d4f0be2a238da13e38860e997b87be9b6b4c4981cb59cc2447af8"
+hash = "7fe96887feceee5ef62eaad0aed4a1b4f2e83ae4e07fd789c40a3e4c1b5dfff6"
 preserve = true
 
 [[files]]
@@ -2450,7 +2446,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/DeceasedCraft-Korean.zip"
-hash = "c1a8392eb4c90056055b1fed55cf5050c8a62c5ea1c0d84a6ffe61515f4fc0d9"
+hash = "07ee7fcab86d4b1cada2b45a680b72025987b9535c5b8560c5f052131c98eab5"
 
 [[files]]
 file = "resourcepacks/better-spiders.pw.toml"

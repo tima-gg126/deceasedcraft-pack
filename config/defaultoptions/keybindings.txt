@@ -11,7 +11,7 @@ key_key.drop:key.keyboard.q:NONE
 key_key.inventory:key.keyboard.tab:NONE
 key_key.chat:key.keyboard.enter:NONE
 key_key.playerlist:key.keyboard.grave.accent:NONE
-key_key.pickItem:key.mouse.middle:NONE
+key_key.pickItem:key.mouse.5:NONE
 key_key.command:key.keyboard.slash:NONE
 key_key.socialInteractions:key.keyboard.unknown:NONE
 key_key.screenshot:key.keyboard.f2:NONE
@@ -180,7 +180,7 @@ key_physicsmod.keybinding.debug:key.keyboard.unknown:NONE
 key_keybinds.bettercombat.feint:key.keyboard.unknown:NONE
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown:NONE
 key_key.immersiveengineering.magnetEquip:key.keyboard.s:NONE
-key_key.immersiveengineering.railgunZoom:key.mouse.middle:NONE
+key_key.immersiveengineering.railgunZoom:key.mouse.5:NONE
 key_key.immersiveengineering.chemthrowerSwitch:key.keyboard.unknown:NONE
 key_key.engtoolup.openManualEntry:key.keyboard.w:NONE
 key_key.mount_jump:key.keyboard.unknown:NONE
@@ -253,7 +253,7 @@ key_key.tacz.reload.desc:key.keyboard.r:NONE
 key_key.tacz.inspect.desc:key.keyboard.i:NONE
 key_key.tacz.fire_select.desc:key.keyboard.e:NONE
 key_key.tacz.melee.desc:key.keyboard.v:NONE
-key_key.tacz.zoom.desc:key.mouse.middle:NONE
+key_key.tacz.zoom.desc:key.mouse.5:NONE
 key_key.tacz.interact.desc:key.keyboard.f:NONE
 key_key.tacz.refit.desc:key.keyboard.t:NONE
 key_key.tacz.open_config.desc:key.keyboard.unknown:NONE
@@ -268,7 +268,7 @@ key_key.lrtactical.sp_attack.desc:key.mouse.right:NONE
 key_tacztweaks.key.reduceSensitivity:key.keyboard.unknown:NONE
 key_tacztweaks.key.tiltGun:key.keyboard.unknown:NONE
 key_key.dochi_warfare.mercenary_status:key.keyboard.unknown:NONE
-key_key.pingwheel.ping_location:key.mouse.5:NONE
+key_key.pingwheel.ping_location:key.mouse.middle:NONE
 key_key.pingwheel.open_settings:key.keyboard.unknown:NONE
 key_create.keyinfo.toolmenu:key.keyboard.left.alt:NONE
 key_create.keyinfo.toolbelt:key.keyboard.left.alt:NONE
@@ -319,7 +319,7 @@ key_fancytrinkets.key.toggle7:key.keyboard.unknown:NONE
 key_fancytrinkets.key.toggle8:key.keyboard.unknown:NONE
 key_Open configuration screen:key.keyboard.p:NONE
 key_Import Packs (Developers Only):key.keyboard.unknown:NONE
-key_key.ivvehiclealign.align:key.mouse.middle:NONE
+key_key.ivvehiclealign.align:key.mouse.5:NONE
 key_key.ivvehiclealign.auto_hover:key.keyboard.semicolon:NONE
 key_key.raws_visual_keybinder.open_screen:key.keyboard.unknown:NONE
 key_key.raws_visual_keybinder.switch_to_preset_1:key.keyboard.unknown:NONE

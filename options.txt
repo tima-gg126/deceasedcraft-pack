@@ -96,7 +96,7 @@ key_key.drop:key.keyboard.q
 key_key.inventory:key.keyboard.tab
 key_key.chat:key.keyboard.enter
 key_key.playerlist:key.keyboard.grave.accent
-key_key.pickItem:key.mouse.middle
+key_key.pickItem:key.mouse.5
 key_key.command:key.keyboard.slash
 key_key.socialInteractions:key.keyboard.unknown
 key_key.screenshot:key.keyboard.f2
@@ -265,7 +265,7 @@ key_physicsmod.keybinding.debug:key.keyboard.unknown
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_key.immersiveengineering.magnetEquip:key.keyboard.s
-key_key.immersiveengineering.railgunZoom:key.mouse.middle
+key_key.immersiveengineering.railgunZoom:key.mouse.5
 key_key.immersiveengineering.chemthrowerSwitch:key.keyboard.unknown
 key_key.engtoolup.openManualEntry:key.keyboard.w
 key_key.mount_jump:key.keyboard.unknown
@@ -339,7 +339,7 @@ key_key.tacz.reload.desc:key.keyboard.r
 key_key.tacz.inspect.desc:key.keyboard.i
 key_key.tacz.fire_select.desc:key.keyboard.e
 key_key.tacz.melee.desc:key.keyboard.v
-key_key.tacz.zoom.desc:key.mouse.middle
+key_key.tacz.zoom.desc:key.mouse.5
 key_key.tacz.interact.desc:key.keyboard.f
 key_key.tacz.refit.desc:key.keyboard.t
 key_key.tacz.open_config.desc:key.keyboard.unknown
@@ -354,7 +354,7 @@ key_key.lrtactical.sp_attack.desc:key.mouse.right
 key_tacztweaks.key.reduceSensitivity:key.keyboard.unknown
 key_tacztweaks.key.tiltGun:key.keyboard.unknown
 key_key.dochi_warfare.mercenary_status:key.keyboard.unknown
-key_key.pingwheel.ping_location:key.mouse.5
+key_key.pingwheel.ping_location:key.mouse.middle
 key_key.pingwheel.open_settings:key.keyboard.unknown
 key_create.keyinfo.toolmenu:key.keyboard.left.alt
 key_create.keyinfo.toolbelt:key.keyboard.left.alt
@@ -405,7 +405,7 @@ key_fancytrinkets.key.toggle7:key.keyboard.unknown
 key_fancytrinkets.key.toggle8:key.keyboard.unknown
 key_Open configuration screen:key.keyboard.p
 key_Import Packs (Developers Only):key.keyboard.unknown
-key_key.ivvehiclealign.align:key.mouse.middle
+key_key.ivvehiclealign.align:key.mouse.5
 key_key.ivvehiclealign.auto_hover:key.keyboard.semicolon
 key_key.raws_visual_keybinder.open_screen:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_1:key.keyboard.unknown
